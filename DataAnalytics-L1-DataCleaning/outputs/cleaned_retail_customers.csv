@@ -1,0 +1,1171 @@
+Customer_ID,Full_Name,Gender,Age,City,Region,Signup_Date,Membership_Tier,Items_Purchased,Total_Spend,Satisfaction_Score
+C-2370,Customer_2370,Non-Binary,47,Chicago,Midwest,2024-11-08,Gold,4,262.75,3.6
+C-2284,Customer_2284,Female,41,New York,South,2024-04-04,Bronze,8,85.5,5.0
+C-2052,Customer_2052,Female,21,Chicago,South,2024-02-22,Platinum,3,227.2,3.8
+C-2410,Customer_2410,Male,18,New York,Midwest,2024-06-08,Basic,8,410.77,4.0
+C-2866,Customer_2866,Female,32,Chicago,Midwest,2024-10-09,Bronze,3,462.15,2.3
+C-2035,Customer_2035,Female,23,Miami,West,2024-09-16,Gold,9,126.56,3.4
+C-2566,Customer_2566,Female,36,New York,Midwest,2024-05-09,Platinum,1,103.37,2.2
+C-2669,Customer_2669,Female,36,Chicago,Northeast,2024-12-29,Bronze,2,128.21,3.2
+C-2359,Customer_2359,Male,31,Houston,West,2024-05-06,Gold,7,191.4,4.5
+C-2587,Customer_2587,Non-Binary,32,Chicago,West,2024-09-14,Basic,3,444.83,3.6
+C-2413,Customer_2413,Female,21,Seattle,Northeast,2024-02-12,Basic,9,331.5,3.9
+C-2962,Customer_2962,Female,28,Houston,Midwest,2024-08-16,Gold,4,150.68,3.2
+C-2894,Customer_2894,Female,56,Miami,Midwest,2024-03-17,Silver,8,498.62,2.7
+C-3154,Customer_3154,Male,48,Miami,Midwest,2024-02-08,Silver,5,237.31,4.9
+C-2838,Customer_2838,Female,40,New York,Midwest,2024-01-10,Platinum,8,273.96,5.0
+C-3064,Customer_3064,Female,36,Chicago,South,2024-04-08,Basic,4,294.1,3.8
+C-3124,Customer_3124,Female,19,Miami,South,2024-12-11,Gold,4,71.5,3.2
+C-3003,Customer_3003,Female,58,New York,South,2024-11-08,Silver,7,403.18,3.1
+C-2264,Customer_2264,Female,26,New York,South,2024-09-04,Gold,5,148.2,3.2
+C-2692,Customer_2692,Male,27,New York,South,2024-09-04,Bronze,2,293.8,5.0
+C-2610,Customer_2610,Female,32,New York,Midwest,2024-07-09,Platinum,9,253.79,3.8
+C-3198,Customer_3198,Female,49,Los Angeles,Midwest,2024-12-31,Gold,2,140.98,4.1
+C-2142,Customer_2142,Male,29,Miami,Midwest,2024-10-27,Platinum,5,403.22,3.1
+C-2706,Customer_2706,Male,28,New York,Midwest,2024-10-16,Silver,7,114.01,5.0
+C-2701,Customer_2701,Male,51,Houston,Northeast,2024-11-13,Bronze,1,377.54,3.3
+C-2833,Customer_2833,Female,50,New York,Northeast,2024-05-01,Silver,3,562.15,2.9
+C-2901,Customer_2901,Female,55,Los Angeles,Northeast,2024-02-08,Silver,9,525.21,4.0
+C-2558,Customer_2558,Female,47,Seattle,Midwest,2024-01-30,Silver,8,541.01,4.2
+C-2317,Customer_2317,Male,34,Chicago,Northeast,2024-10-15,Platinum,3,149.72,2.8
+C-2419,Customer_2419,Male,51,Seattle,West,2024-01-10,Gold,9,35.43,3.8
+C-2504,Customer_2504,Female,29,Seattle,South,2024-11-28,Platinum,3,97.7,3.3
+C-3158,Customer_3158,Male,57,Miami,Midwest,2024-01-30,Silver,9,284.49,3.4
+C-3070,Customer_3070,Male,39,Houston,Midwest,2024-11-01,Gold,1,226.35,3.6
+C-2723,Customer_2723,Male,36,Miami,West,2024-07-17,Silver,3,187.99,2.6
+C-2719,Customer_2719,Male,38,Miami,West,2024-04-24,Gold,1,79.98,4.3
+C-2529,Customer_2529,Female,30,Miami,Northeast,2024-06-24,Silver,2,265.04,3.7
+C-2229,Customer_2229,Female,55,Los Angeles,Northeast,2024-03-19,Bronze,2,438.98,3.7
+C-2592,Customer_2592,Male,37,New York,South,2024-11-02,Gold,8,111.4,4.2
+C-2665,Customer_2665,Female,23,Houston,Northeast,2024-05-11,Silver,5,244.39,3.9
+C-2509,Customer_2509,Male,32,Houston,Northeast,2024-04-20,Silver,8,202.6,3.8
+C-2511,Customer_2511,Male,19,Seattle,West,2024-02-20,Gold,2,261.34,3.9
+C-2114,Customer_2114,Female,42,New York,Midwest,2024-12-08,Silver,2,329.16,2.2
+C-2110,Customer_2110,Female,35,Chicago,Midwest,2024-08-14,Silver,4,204.91,4.8
+C-3187,Customer_3187,Male,40,New York,West,2024-07-03,Bronze,9,333.59,3.1
+C-2171,Customer_2171,Female,36,Los Angeles,West,2024-11-23,Bronze,4,397.3,4.1
+C-2129,Customer_2129,Male,36,Los Angeles,Northeast,2024-10-04,Silver,4,423.14,3.8
+C-2208,Customer_2208,Male,22,Miami,South,2024-08-22,Gold,9,134.3,3.7
+C-2364,Customer_2364,Female,39,New York,South,2024-04-20,Basic,6,162.9,4.4
+C-2028,Customer_2028,Male,38,Houston,South,2024-01-29,Platinum,9,138.6,4.7
+C-3139,Customer_3139,Female,32,Houston,West,2024-08-05,Platinum,4,348.36,3.1
+C-2458,Customer_2458,Female,39,Miami,Midwest,2024-04-28,Gold,9,232.1,3.6
+C-2273,Customer_2273,Male,36,Miami,Northeast,2024-07-04,Platinum,4,150.12,3.4
+C-2688,Customer_2688,Female,23,New York,South,2024-07-14,Gold,6,148.9,3.0
+C-2368,Customer_2368,Male,23,Houston,South,2024-02-11,Platinum,2,228.0,3.0
+C-2946,Customer_2946,Male,35,New York,Midwest,2024-05-07,Bronze,4,467.36,1.5
+C-2881,Customer_2881,Male,37,Houston,Northeast,2024-08-09,Gold,5,310.86,3.8
+C-2398,Customer_2398,Female,36,Miami,Midwest,2024-10-05,Basic,9,432.95,4.0
+C-2111,Customer_2111,Female,32,New York,West,2024-09-17,Basic,2,116.06,4.9
+C-3136,Customer_3136,Female,46,New York,South,2024-03-03,Platinum,4,172.9,2.6
+C-2977,Customer_2977,Female,36,Miami,Northeast,2024-12-01,Silver,8,246.92,4.9
+C-2064,Customer_2064,Female,44,Miami,South,2024-12-24,Platinum,5,138.3,4.8
+C-3088,Customer_3088,Female,29,Houston,South,2024-07-27,Bronze,9,439.7,3.1
+C-2432,Customer_2432,Female,30,Los Angeles,South,2024-03-21,Bronze,2,85.3,3.4
+C-2519,Customer_2519,Male,27,Houston,West,2024-05-13,Platinum,9,229.36,3.8
+C-2047,Customer_2047,Female,19,Los Angeles,West,2024-09-10,Silver,8,165.08,2.9
+C-3026,Customer_3026,Female,30,Miami,Midwest,2024-04-14,Platinum,1,301.71,4.0
+C-2390,Customer_2390,Female,40,Miami,Midwest,2024-10-05,Gold,9,588.85,3.6
+C-2206,Customer_2206,Female,40,Chicago,Midwest,2024-07-19,Gold,3,447.36,3.9
+C-2813,Customer_2813,Female,52,Miami,Northeast,2024-12-31,Platinum,6,287.87,3.1
+C-2661,Customer_2661,Male,45,Chicago,Northeast,2024-07-20,Silver,3,319.06,2.4
+C-2253,Customer_2253,Female,47,Houston,Northeast,2024-03-17,Gold,3,331.11,3.9
+C-2658,Customer_2658,Male,36,Los Angeles,Midwest,2024-07-17,Platinum,2,309.49,4.0
+C-2489,Customer_2489,Female,45,Chicago,Northeast,2024-01-08,Platinum,8,586.78,3.3
+C-2802,Customer_2802,Female,36,Los Angeles,Midwest,2024-08-28,Gold,4,153.71,2.3
+C-2792,Customer_2792,Female,43,Miami,South,2024-03-08,Bronze,4,109.4,2.5
+C-2642,Customer_2642,Female,36,Houston,Midwest,2024-10-23,Platinum,6,404.27,3.8
+C-2591,Customer_2591,Female,32,Houston,West,2024-01-07,Silver,6,106.24,4.0
+C-2290,Customer_2290,Female,32,Miami,Midwest,2024-05-09,Silver,1,400.12,3.3
+C-2707,Customer_2707,Female,33,New York,West,2024-03-23,Bronze,1,157.16,4.6
+C-2960,Customer_2960,Female,26,New York,South,2024-11-08,Silver,8,220.8,3.7
+C-2840,Customer_2840,Male,37,Miami,South,2024-08-09,Gold,6,162.7,3.8
+C-2680,Customer_2680,Female,19,Houston,South,2024-07-11,Silver,6,264.2,3.3
+C-2190,Customer_2190,Female,31,Houston,Midwest,2024-06-01,Silver,5,103.49,5.0
+C-2791,Customer_2791,Female,47,Houston,West,2024-02-05,Silver,6,597.64,3.5
+C-2205,Customer_2205,Female,47,Chicago,Northeast,2024-08-14,Gold,9,493.42,4.5
+C-2173,Customer_2173,Male,44,Chicago,Northeast,2024-12-21,Silver,9,220.36,3.5
+C-2061,Customer_2061,Female,43,New York,Northeast,2024-05-27,Bronze,7,318.34,2.6
+C-2796,Customer_2796,Male,45,New York,South,2024-10-11,Silver,5,388.2,2.1
+C-2464,Customer_2464,Female,36,New York,South,2024-09-16,Gold,5,107.1,3.4
+C-3042,Customer_3042,Female,22,Chicago,Midwest,2024-08-30,Gold,9,249.47,4.0
+C-2147,Customer_2147,Female,29,Chicago,West,2024-11-21,Platinum,8,104.52,3.9
+C-2570,Customer_2570,Male,49,Los Angeles,Midwest,2024-01-22,Bronze,5,122.33,4.7
+C-2595,Customer_2595,Female,23,Los Angeles,West,2024-09-05,Silver,1,220.14,4.5
+C-2783,Customer_2783,Female,35,Houston,West,2024-11-26,Platinum,9,176.41,4.6
+C-2975,Customer_2975,Male,37,Houston,West,2024-04-04,Gold,8,151.68,4.2
+C-2598,Customer_2598,Non-Binary,32,Seattle,Midwest,2024-04-24,Basic,6,235.05,5.0
+C-3051,Customer_3051,Male,21,Los Angeles,West,2024-06-24,Gold,8,72.59,3.6
+C-2541,Customer_2541,Female,30,Miami,Northeast,2024-12-18,Silver,1,256.23,4.1
+C-2572,Customer_2572,Female,36,Chicago,South,2024-08-07,Bronze,1,190.6,3.5
+C-2689,Customer_2689,Male,43,Houston,Northeast,2024-02-25,Platinum,4,251.96,3.5
+C-3183,Customer_3183,Female,33,Chicago,West,2024-07-09,Silver,2,547.94,3.7
+C-2306,Customer_2306,Male,44,Los Angeles,Midwest,2024-08-18,Platinum,1,126.4,4.0
+C-2010,Customer_2010,Female,36,Los Angeles,Midwest,2024-04-24,Silver,2,129.79,3.8
+C-2890,Customer_2890,Male,21,New York,Midwest,2024-06-11,Bronze,9,384.88,3.1
+C-2054,Customer_2054,Female,49,Houston,Midwest,2024-10-17,Bronze,1,209.29,2.4
+C-2675,Customer_2675,Female,37,New York,West,2024-05-08,Gold,8,121.06,3.9
+C-3053,Customer_3053,Female,39,Chicago,Northeast,2024-06-30,Silver,9,423.32,4.1
+C-2421,Customer_2421,Female,24,New York,Northeast,2024-01-09,Gold,4,139.5,5.0
+C-3065,Customer_3065,Female,36,Houston,Northeast,2024-04-22,Gold,7,340.4,4.8
+C-2362,Customer_2362,Female,29,New York,Northeast,2024-04-17,Gold,8,467.88,2.8
+C-2041,Customer_2041,Female,18,Seattle,Northeast,2024-05-27,Bronze,4,302.79,3.8
+C-2784,Customer_2784,Male,33,Chicago,South,2024-02-22,Silver,8,151.0,4.0
+C-2876,Customer_2876,Female,36,Seattle,South,2024-06-01,Gold,9,106.9,4.2
+C-3199,Customer_3199,Male,54,Houston,West,2024-04-15,Gold,5,216.09,3.3
+C-2563,Customer_2563,Male,35,Houston,West,2024-01-08,Platinum,1,176.29,4.2
+C-2842,Customer_2842,Female,30,New York,Midwest,2024-07-20,Bronze,2,491.32,4.6
+C-2084,Customer_2084,Female,36,Seattle,South,2024-06-11,Gold,3,208.5,4.7
+C-3078,Customer_3078,Female,32,New York,Midwest,2024-10-31,Silver,2,277.99,3.7
+C-2645,Customer_2645,Male,49,Miami,Northeast,2024-11-19,Bronze,8,190.63,3.6
+C-2944,Customer_2944,Female,36,Los Angeles,South,2024-05-15,Gold,4,281.1,2.9
+C-2888,Customer_2888,Male,23,Chicago,South,2024-08-20,Platinum,5,274.6,4.1
+C-2099,Customer_2099,Female,27,Miami,West,2024-10-06,Basic,4,280.27,3.6
+C-2565,Customer_2565,Female,31,New York,Northeast,2024-02-11,Platinum,4,118.48,4.2
+C-3115,Customer_3115,Female,18,Houston,West,2024-12-09,Gold,3,180.73,3.1
+C-2397,Customer_2397,Male,42,New York,Northeast,2024-08-15,Gold,4,461.82,4.6
+C-2889,Customer_2889,Female,46,Miami,Northeast,2024-02-07,Gold,6,327.26,4.6
+C-2982,Customer_2982,Male,36,Los Angeles,Midwest,2024-05-27,Silver,8,283.85,3.2
+C-2664,Customer_2664,Female,39,New York,South,2024-03-30,Platinum,4,235.3,3.2
+C-2644,Customer_2644,Female,44,Los Angeles,South,2024-06-02,Platinum,9,353.5,4.1
+C-2463,Customer_2463,Female,27,New York,West,2024-10-24,Gold,9,380.59,4.8
+C-2999,Customer_2999,Female,33,New York,West,2024-12-02,Bronze,6,301.61,2.2
+C-2740,Customer_2740,Female,41,New York,South,2024-08-05,Bronze,9,206.1,2.4
+C-2641,Customer_2641,Male,41,New York,Northeast,2024-01-08,Silver,7,140.04,3.7
+C-2055,Customer_2055,Female,23,New York,West,2024-04-13,Gold,4,308.57,4.8
+C-2677,Customer_2677,Male,36,New York,Northeast,2024-12-31,Silver,8,211.76,4.4
+C-2666,Customer_2666,Male,31,Los Angeles,Midwest,2024-07-30,Gold,7,95.92,4.2
+C-2494,Customer_2494,Male,55,Los Angeles,Midwest,2024-05-10,Platinum,4,221.71,5.0
+C-2327,Customer_2327,Male,43,Chicago,West,2024-10-08,Bronze,7,241.76,3.1
+C-2152,Customer_2152,Male,50,Seattle,South,2024-11-01,Gold,8,219.5,4.1
+C-3178,Customer_3178,Female,30,Chicago,Midwest,2024-04-23,Platinum,6,250.12,4.2
+C-2098,Customer_2098,Male,26,New York,Midwest,2024-03-06,Gold,1,183.75,2.8
+C-2271,Customer_2271,Female,46,New York,West,2024-02-11,Silver,7,404.13,3.3
+C-2599,Customer_2599,Female,24,Miami,West,2024-10-20,Platinum,8,318.97,4.6
+C-2455,Customer_2455,Female,36,Miami,West,2024-03-03,Silver,1,162.58,4.0
+C-2693,Customer_2693,Non-Binary,36,Houston,Northeast,2024-12-31,Bronze,8,287.67,4.1
+C-2013,Customer_2013,Female,36,Chicago,Northeast,2024-01-29,Silver,1,440.67,4.1
+C-2281,Customer_2281,Male,39,Houston,Northeast,2024-06-08,Bronze,4,500.23,4.9
+C-2774,Customer_2774,Male,37,Houston,Midwest,2024-09-10,Bronze,2,187.25,3.8
+C-2834,Customer_2834,Male,32,New York,Midwest,2024-05-10,Gold,6,334.89,3.0
+C-2978,Customer_2978,Non-Binary,34,Houston,Midwest,2024-07-16,Platinum,1,94.99,3.8
+C-2493,Customer_2493,Male,37,Houston,Northeast,2024-10-01,Gold,9,25.45,5.0
+C-2014,Customer_2014,Male,28,Miami,Northeast,2024-02-02,Basic,6,201.07,3.4
+C-2632,Customer_2632,Female,36,New York,South,2024-10-02,Platinum,2,82.4,5.0
+C-2564,Customer_2564,Male,36,Seattle,South,2024-03-11,Bronze,9,121.4,3.5
+C-2180,Customer_2180,Male,50,New York,South,2024-04-03,Bronze,8,437.2,2.9
+C-2934,Customer_2934,Male,39,Miami,Midwest,2024-11-30,Gold,4,456.24,5.0
+C-2021,Customer_2021,Female,21,New York,Northeast,2024-08-12,Bronze,8,246.53,5.0
+C-2721,Customer_2721,Male,22,Chicago,Northeast,2024-02-15,Silver,9,525.03,2.9
+C-2778,Customer_2778,Male,36,Chicago,Midwest,2024-10-12,Silver,4,215.04,3.8
+C-2386,Customer_2386,Male,29,New York,Midwest,2024-08-12,Basic,1,184.62,3.7
+C-2902,Customer_2902,Non-Binary,27,Miami,Midwest,2024-09-08,Bronze,7,115.69,3.5
+C-2745,Customer_2745,Non-Binary,25,Seattle,Northeast,2024-10-10,Platinum,1,225.28,3.6
+C-2790,Customer_2790,Female,38,Chicago,Midwest,2024-11-19,Platinum,6,267.08,3.5
+C-2505,Customer_2505,Male,45,Los Angeles,Northeast,2024-06-19,Gold,8,147.84,3.8
+C-2375,Customer_2375,Female,36,Chicago,West,2024-06-30,Platinum,6,317.62,4.1
+C-2547,Customer_2547,Female,26,Los Angeles,West,2024-09-06,Gold,4,178.8,4.9
+C-2479,Customer_2479,Male,43,Los Angeles,West,2024-09-07,Bronze,2,152.03,3.8
+C-2018,Customer_2018,Female,36,Miami,Midwest,2024-04-16,Bronze,1,381.05,3.8
+C-2586,Customer_2586,Female,36,New York,Midwest,2024-04-06,Gold,9,132.13,2.9
+C-2286,Customer_2286,Female,28,Chicago,Midwest,2024-10-16,Bronze,6,332.47,4.9
+C-2899,Customer_2899,Male,36,Chicago,West,2024-04-06,Platinum,6,394.67,3.9
+C-2307,Customer_2307,Female,29,New York,West,2024-02-22,Silver,2,115.58,3.2
+C-2116,Customer_2116,Male,36,Houston,South,2024-03-06,Silver,5,428.9,4.1
+C-2949,Customer_2949,Male,48,New York,Northeast,2024-02-05,Gold,7,308.55,2.8
+C-2285,Customer_2285,Female,34,Miami,Northeast,2024-02-12,Basic,4,38.9,3.1
+C-2514,Customer_2514,Male,30,Houston,Midwest,2024-11-12,Basic,8,418.28,2.2
+C-2474,Customer_2474,Female,23,Chicago,Midwest,2024-07-03,Bronze,9,103.72,4.6
+C-3013,Customer_3013,Female,28,New York,Northeast,2024-08-24,Platinum,9,214.86,3.7
+C-2705,Customer_2705,Male,38,Los Angeles,Northeast,2024-05-08,Platinum,1,79.96,2.9
+C-2141,Customer_2141,Female,47,New York,Northeast,2024-01-17,Bronze,5,189.47,4.4
+C-2907,Customer_2907,Non-Binary,19,Seattle,West,2024-09-14,Platinum,9,351.41,3.3
+C-2597,Customer_2597,Female,24,New York,Northeast,2024-06-15,Platinum,1,439.3,3.1
+C-2800,Customer_2800,Male,33,Miami,South,2024-05-21,Gold,9,528.5,4.5
+C-2569,Customer_2569,Male,39,New York,Northeast,2024-03-01,Gold,1,435.68,3.8
+C-3135,Customer_3135,Male,36,Miami,West,2024-02-22,Bronze,7,550.65,4.5
+C-2704,Customer_2704,Non-Binary,35,Los Angeles,South,2024-07-14,Platinum,2,81.5,3.5
+C-2415,Customer_2415,Male,49,Seattle,West,2024-03-02,Gold,9,369.85,4.3
+C-3066,Customer_3066,Male,50,Miami,Midwest,2024-05-22,Bronze,8,581.32,3.8
+C-2165,Customer_2165,Male,36,New York,Northeast,2024-02-13,Gold,9,252.43,2.6
+C-2380,Customer_2380,Female,22,Chicago,South,2024-08-25,Bronze,4,327.8,3.2
+C-2109,Customer_2109,Male,39,Los Angeles,Northeast,2024-11-03,Silver,5,287.09,3.5
+C-2686,Customer_2686,Female,38,Houston,Midwest,2024-01-12,Gold,4,128.7,5.0
+C-2789,Customer_2789,Male,47,Miami,Midwest,2024-06-28,Bronze,7,184.18,3.4
+C-3021,Customer_3021,Female,36,Seattle,Northeast,2024-10-25,Bronze,2,262.68,3.8
+C-2100,Customer_2100,Female,45,Miami,South,2024-04-28,Basic,8,382.9,3.8
+C-2535,Customer_2535,Male,40,Chicago,West,2024-07-30,Gold,5,160.9,3.7
+C-2265,Customer_2265,Male,50,Chicago,Northeast,2024-05-29,Bronze,1,175.35,3.0
+C-2510,Customer_2510,Non-Binary,36,Los Angeles,Midwest,2024-03-20,Gold,7,211.86,3.9
+C-2263,Customer_2263,Male,36,Houston,West,2024-09-10,Basic,7,181.88,4.9
+C-2254,Customer_2254,Female,23,New York,Midwest,2024-03-18,Gold,7,141.32,3.5
+C-2221,Customer_2221,Male,20,Chicago,Northeast,2024-06-16,Platinum,4,299.68,4.2
+C-2412,Customer_2412,Female,45,Chicago,South,2024-08-05,Basic,8,304.2,4.6
+C-3119,Customer_3119,Female,37,Los Angeles,West,2024-10-01,Gold,5,119.71,4.3
+C-2217,Customer_2217,Male,29,New York,Northeast,2024-09-13,Silver,5,123.61,3.1
+C-3058,Customer_3058,Female,35,Miami,Midwest,2024-07-16,Bronze,8,175.93,4.3
+C-3102,Customer_3102,Female,31,Miami,Midwest,2024-08-31,Gold,5,136.54,4.3
+C-2667,Customer_2667,Female,19,Los Angeles,West,2024-04-27,Gold,3,305.01,3.8
+C-2309,Customer_2309,Female,36,Chicago,Northeast,2024-12-20,Gold,3,362.75,4.7
+C-2927,Customer_2927,Female,19,Houston,West,2024-11-10,Gold,7,338.62,2.9
+C-2524,Customer_2524,Female,48,Los Angeles,South,2024-08-12,Platinum,1,381.1,5.0
+C-2024,Customer_2024,Male,53,Los Angeles,South,2024-08-28,Gold,1,184.6,1.9
+C-2953,Customer_2953,Male,28,New York,Northeast,2024-06-01,Silver,1,165.03,4.8
+C-3025,Customer_3025,Female,46,Miami,Northeast,2024-05-05,Basic,4,597.64,3.2
+C-2279,Customer_2279,Non-Binary,55,New York,West,2024-08-21,Gold,3,384.9,3.3
+C-2588,Customer_2588,Female,43,New York,South,2024-03-23,Basic,4,171.2,3.7
+C-2187,Customer_2187,Male,49,Houston,West,2024-12-02,Gold,2,319.8,4.0
+C-2542,Customer_2542,Female,36,New York,Midwest,2024-03-30,Silver,5,136.81,3.8
+C-3014,Customer_3014,Female,36,Chicago,Midwest,2024-10-24,Gold,2,208.48,3.8
+C-2996,Customer_2996,Male,24,Seattle,South,2024-09-27,Bronze,4,126.8,3.8
+C-3163,Customer_3163,Male,30,Houston,West,2024-06-18,Gold,8,377.14,4.1
+C-2124,Customer_2124,Female,23,New York,South,2024-12-04,Bronze,8,193.8,4.3
+C-2699,Customer_2699,Non-Binary,41,Miami,West,2024-10-11,Bronze,2,144.3,5.0
+C-2957,Customer_2957,Female,34,Los Angeles,Northeast,2024-08-20,Silver,7,54.62,5.0
+C-3063,Customer_3063,Male,39,Miami,West,2024-05-17,Gold,8,415.96,3.8
+C-2335,Customer_2335,Female,34,Miami,West,2024-06-01,Platinum,1,210.18,4.4
+C-2596,Customer_2596,Male,36,Seattle,South,2024-10-30,Silver,3,254.7,4.4
+C-2620,Customer_2620,Female,24,New York,South,2024-04-30,Silver,5,152.1,3.6
+C-3018,Customer_3018,Non-Binary,62,Houston,Midwest,2024-12-07,Gold,1,263.95,3.5
+C-2935,Customer_2935,Male,54,Miami,West,2024-01-01,Bronze,3,332.37,4.0
+C-2232,Customer_2232,Male,26,Houston,South,2024-06-01,Platinum,6,251.4,5.0
+C-2148,Customer_2148,Female,36,Los Angeles,South,2024-09-24,Bronze,5,478.4,4.2
+C-2954,Customer_2954,Female,48,Los Angeles,Midwest,2024-05-21,Gold,1,230.67,3.9
+C-2168,Customer_2168,Non-Binary,36,New York,South,2024-11-25,Bronze,3,278.2,3.9
+C-2225,Customer_2225,Female,47,New York,Northeast,2024-11-06,Silver,9,174.66,4.0
+C-3128,Customer_3128,Male,36,New York,South,2024-09-13,Platinum,8,133.2,4.1
+C-2409,Customer_2409,Female,47,Seattle,Northeast,2024-10-16,Bronze,3,155.29,4.6
+C-2634,Customer_2634,Male,33,Chicago,Midwest,2024-07-08,Gold,4,290.77,3.6
+C-2172,Customer_2172,Female,18,Chicago,South,2024-01-28,Basic,7,141.0,4.5
+C-2169,Customer_2169,Male,33,Miami,Northeast,2024-03-09,Silver,7,258.39,5.0
+C-2238,Customer_2238,Female,56,Chicago,Midwest,2024-03-17,Gold,4,67.06,3.2
+C-2337,Customer_2337,Male,27,Chicago,Northeast,2024-01-17,Platinum,6,319.35,3.6
+C-2735,Customer_2735,Male,36,Los Angeles,West,2024-12-14,Silver,3,304.71,3.0
+C-2649,Customer_2649,Female,36,New York,Northeast,2024-12-24,Platinum,4,561.39,2.9
+C-2126,Customer_2126,Female,39,New York,Midwest,2024-09-17,Platinum,3,295.61,3.7
+C-2472,Customer_2472,Male,36,Chicago,South,2024-09-28,Silver,4,164.3,3.2
+C-2475,Customer_2475,Female,42,Seattle,West,2024-08-12,Gold,2,259.42,3.5
+C-3092,Customer_3092,Female,33,Houston,South,2024-12-02,Gold,3,162.7,4.5
+C-2772,Customer_2772,Female,23,Houston,South,2024-02-14,Silver,2,112.0,3.9
+C-2858,Customer_2858,Female,32,Seattle,Midwest,2024-02-22,Gold,6,211.72,4.0
+C-2043,Customer_2043,Male,30,Miami,West,2024-03-14,Bronze,5,342.38,4.2
+C-2797,Customer_2797,Male,28,Chicago,Northeast,2024-10-12,Silver,5,220.6,4.1
+C-3011,Customer_3011,Male,42,Houston,West,2024-05-16,Gold,6,298.33,3.1
+C-2133,Customer_2133,Male,48,Chicago,Northeast,2024-01-21,Bronze,7,144.73,2.6
+C-2351,Customer_2351,Female,39,Miami,West,2024-05-10,Platinum,2,404.83,4.8
+C-2039,Customer_2039,Male,46,Los Angeles,West,2024-02-28,Bronze,6,156.22,2.2
+C-3103,Customer_3103,Male,19,Miami,West,2024-03-17,Silver,3,324.0,3.3
+C-2715,Customer_2715,Female,36,Miami,West,2024-12-31,Bronze,9,348.58,3.8
+C-2738,Customer_2738,Female,43,Chicago,Midwest,2024-04-23,Gold,5,229.47,3.2
+C-3086,Customer_3086,Non-Binary,33,Los Angeles,Midwest,2024-03-05,Bronze,5,144.44,4.0
+C-2167,Customer_2167,Male,39,Chicago,West,2024-12-02,Silver,5,277.04,4.4
+C-3052,Customer_3052,Male,44,Houston,South,2024-12-22,Silver,3,136.1,2.9
+C-2072,Customer_2072,Female,27,Houston,South,2024-05-15,Platinum,8,304.8,4.0
+C-2549,Customer_2549,Female,23,Los Angeles,Northeast,2024-11-02,Silver,2,273.67,3.2
+C-2730,Customer_2730,Male,40,Miami,Midwest,2024-05-27,Gold,8,197.0,4.3
+C-2970,Customer_2970,Male,32,Chicago,Midwest,2024-07-24,Gold,8,166.44,3.7
+C-3164,Customer_3164,Male,26,Houston,South,2024-03-31,Gold,4,276.5,4.6
+C-2938,Customer_2938,Male,19,New York,Midwest,2024-07-23,Silver,1,262.44,3.6
+C-2864,Customer_2864,Female,32,Houston,Midwest,2024-12-07,Gold,5,140.1,2.7
+C-2005,Customer_2005,Female,33,Seattle,Northeast,2024-01-22,Silver,4,263.2,2.8
+C-2622,Customer_2622,Male,32,Los Angeles,Midwest,2024-02-04,Bronze,9,404.07,3.6
+C-3073,Customer_3073,Non-Binary,36,Chicago,Northeast,2024-12-09,Platinum,3,446.42,3.7
+C-2452,Customer_2452,Female,42,Los Angeles,South,2024-10-10,Platinum,3,416.7,3.4
+C-2400,Customer_2400,Female,22,New York,South,2024-09-12,Bronze,8,241.9,4.5
+C-2770,Customer_2770,Male,36,Chicago,Midwest,2024-05-21,Silver,9,184.16,4.3
+C-2319,Customer_2319,Female,42,Houston,West,2024-05-29,Bronze,8,597.64,3.2
+C-2968,Customer_2968,Female,43,Los Angeles,South,2024-02-05,Platinum,6,110.2,2.4
+C-2431,Customer_2431,Male,42,Miami,West,2024-12-20,Gold,4,221.68,3.6
+C-2821,Customer_2821,Male,27,Miami,Northeast,2024-03-14,Silver,8,196.66,4.9
+C-2095,Customer_2095,Female,25,New York,West,2024-05-18,Bronze,6,158.12,3.3
+C-2096,Customer_2096,Female,30,New York,South,2024-10-02,Basic,3,363.5,5.0
+C-2352,Customer_2352,Female,33,New York,South,2024-11-08,Gold,5,122.4,3.8
+C-2326,Customer_2326,Female,50,Houston,Midwest,2024-10-18,Gold,2,210.05,4.2
+C-2656,Customer_2656,Male,29,Chicago,South,2024-04-10,Silver,5,519.5,4.1
+C-3150,Customer_3150,Female,38,Seattle,Midwest,2024-09-08,Bronze,1,232.98,4.7
+C-2768,Customer_2768,Female,36,Houston,South,2024-05-08,Bronze,7,297.8,5.0
+C-2059,Customer_2059,Male,35,Chicago,West,2024-11-19,Gold,7,223.67,3.1
+C-2446,Customer_2446,Female,36,New York,Midwest,2024-01-13,Gold,3,285.56,3.8
+C-2726,Customer_2726,Male,31,Chicago,Midwest,2024-01-25,Bronze,3,425.95,3.3
+C-2278,Customer_2278,Female,40,Los Angeles,Midwest,2024-03-13,Silver,3,597.64,3.6
+C-2025,Customer_2025,Male,36,New York,Northeast,2024-03-07,Gold,4,302.76,3.6
+C-2755,Customer_2755,Female,28,Los Angeles,West,2024-05-06,Bronze,8,82.1,4.0
+C-2373,Customer_2373,Non-Binary,39,New York,Northeast,2024-10-24,Platinum,3,199.32,2.3
+C-2245,Customer_2245,Female,38,Miami,Northeast,2024-11-08,Gold,4,520.32,3.5
+C-2026,Customer_2026,Female,19,Miami,Midwest,2024-12-05,Bronze,3,298.32,4.0
+C-2223,Customer_2223,Male,35,Seattle,West,2024-08-18,Silver,9,331.34,3.4
+C-2732,Customer_2732,Female,30,Los Angeles,South,2024-10-15,Platinum,2,186.3,4.1
+C-2106,Customer_2106,Female,36,Los Angeles,Midwest,2024-03-13,Platinum,5,285.04,4.0
+C-3099,Customer_3099,Female,30,New York,West,2024-03-02,Basic,2,124.2,3.4
+C-2131,Customer_2131,Female,37,New York,West,2024-12-09,Gold,6,298.36,3.3
+C-2883,Customer_2883,Male,40,New York,West,2024-11-05,Bronze,2,227.83,4.9
+C-2994,Customer_2994,Non-Binary,32,Houston,Midwest,2024-11-18,Bronze,8,300.05,3.0
+C-2545,Customer_2545,Male,40,Miami,Northeast,2024-05-25,Silver,5,146.58,3.8
+C-2728,Customer_2728,Female,19,Chicago,South,2024-03-21,Gold,8,356.2,3.4
+C-2076,Customer_2076,Male,50,New York,South,2024-04-19,Bronze,2,248.4,4.4
+C-2963,Customer_2963,Male,36,New York,West,2024-12-14,Bronze,4,304.3,3.1
+C-3083,Customer_3083,Female,25,New York,West,2024-10-23,Bronze,7,352.62,4.3
+C-2713,Customer_2713,Non-Binary,34,Miami,Northeast,2024-11-02,Basic,5,381.12,3.7
+C-2408,Customer_2408,Male,20,Miami,South,2024-01-10,Gold,7,219.4,3.3
+C-3006,Customer_3006,Female,33,Chicago,Midwest,2024-10-24,Silver,4,371.63,4.4
+C-2447,Customer_2447,Female,25,New York,West,2024-03-14,Silver,4,279.79,5.0
+C-3152,Customer_3152,Male,32,Chicago,South,2024-11-30,Bronze,3,453.2,3.7
+C-2200,Customer_2200,Female,52,New York,South,2024-06-11,Gold,9,198.3,3.6
+C-2880,Customer_2880,Male,29,Miami,South,2024-12-16,Silver,7,397.0,4.5
+C-2135,Customer_2135,Female,36,New York,West,2024-10-05,Gold,6,571.15,3.2
+C-2378,Customer_2378,Female,31,Chicago,Midwest,2024-07-14,Platinum,5,181.09,3.1
+C-2260,Customer_2260,Female,18,Seattle,South,2024-12-30,Gold,4,264.2,3.0
+C-2618,Customer_2618,Male,29,Los Angeles,Midwest,2024-09-30,Silver,3,156.88,3.1
+C-2004,Customer_2004,Female,36,Chicago,South,2024-12-24,Silver,4,507.0,2.9
+C-2211,Customer_2211,Male,26,Miami,West,2024-07-19,Bronze,4,597.64,3.3
+C-2197,Customer_2197,Male,42,Los Angeles,Northeast,2024-04-11,Gold,9,102.96,4.3
+C-2993,Customer_2993,Female,36,Miami,Northeast,2024-05-06,Bronze,1,281.1,4.4
+C-2501,Customer_2501,Male,43,New York,Northeast,2024-08-18,Silver,6,354.83,3.5
+C-2604,Customer_2604,Female,39,Houston,South,2024-09-13,Silver,2,144.4,3.9
+C-2027,Customer_2027,Non-Binary,55,Miami,West,2024-11-18,Platinum,6,117.76,3.6
+C-2325,Customer_2325,Male,39,Los Angeles,Northeast,2024-09-18,Bronze,3,203.66,5.0
+C-3169,Customer_3169,Male,38,Miami,Northeast,2024-12-10,Platinum,8,315.04,5.0
+C-2518,Customer_2518,Female,43,Los Angeles,Midwest,2024-05-15,Bronze,3,249.22,2.7
+C-3144,Customer_3144,Female,49,Chicago,South,2024-01-07,Silver,3,280.2,4.6
+C-2356,Customer_2356,Male,36,Seattle,South,2024-01-20,Silver,9,102.9,3.8
+C-2062,Customer_2062,Male,36,Houston,Midwest,2024-05-17,Silver,7,137.03,2.6
+C-2703,Customer_2703,Non-Binary,51,Houston,West,2024-10-21,Bronze,2,304.16,3.3
+C-3186,Customer_3186,Female,27,Houston,Midwest,2024-04-28,Silver,1,156.17,2.7
+C-2340,Customer_2340,Female,34,Los Angeles,South,2024-03-15,Basic,2,349.7,3.4
+C-2737,Customer_2737,Male,38,Chicago,Northeast,2024-01-20,Platinum,9,156.37,4.7
+C-2736,Customer_2736,Male,24,Chicago,South,2024-07-23,Gold,2,266.8,3.9
+C-2652,Customer_2652,Female,27,Houston,South,2024-11-16,Silver,1,153.4,3.5
+C-3184,Customer_3184,Non-Binary,30,Miami,South,2024-08-03,Gold,3,188.3,4.4
+C-3096,Customer_3096,Male,37,New York,South,2024-06-10,Bronze,6,193.0,4.5
+C-2527,Customer_2527,Female,47,New York,West,2024-06-25,Gold,9,182.4,3.8
+C-2484,Customer_2484,Female,25,Los Angeles,South,2024-03-15,Gold,8,215.3,4.6
+C-2877,Customer_2877,Male,31,Chicago,Northeast,2024-09-16,Bronze,3,582.85,3.3
+C-2906,Customer_2906,Female,36,Miami,Northeast,2024-07-13,Gold,3,208.08,3.4
+C-2009,Customer_2009,Female,19,Chicago,Northeast,2024-03-05,Platinum,1,470.74,3.3
+C-2751,Customer_2751,Male,30,Los Angeles,West,2024-09-01,Bronze,3,94.75,3.4
+C-2621,Customer_2621,Female,46,Houston,Northeast,2024-04-26,Silver,7,149.29,5.0
+C-3056,Customer_3056,Female,22,Miami,South,2024-05-22,Platinum,3,292.4,4.8
+C-2301,Customer_2301,Female,39,Miami,Northeast,2024-08-29,Platinum,7,328.73,4.9
+C-2672,Customer_2672,Male,33,New York,Northeast,2024-07-23,Gold,9,222.2,4.2
+C-2836,Customer_2836,Male,46,Seattle,South,2024-04-22,Silver,3,257.3,2.9
+C-2128,Customer_2128,Female,24,Seattle,South,2024-02-18,Platinum,5,122.9,3.3
+C-2075,Customer_2075,Male,35,Houston,West,2024-04-15,Basic,9,171.14,4.1
+C-3106,Customer_3106,Female,34,Los Angeles,Midwest,2024-02-11,Silver,2,177.75,5.0
+C-2884,Customer_2884,Female,35,Houston,South,2024-11-19,Gold,7,524.3,2.3
+C-2058,Customer_2058,Female,36,Chicago,Midwest,2024-10-03,Platinum,1,383.7,3.2
+C-3040,Customer_3040,Male,51,New York,South,2024-08-09,Gold,1,536.4,4.5
+C-2507,Customer_2507,Female,22,Houston,West,2024-09-12,Bronze,7,597.64,5.0
+C-2844,Customer_2844,Female,36,Los Angeles,South,2024-11-16,Bronze,2,205.2,3.2
+C-2298,Customer_2298,Non-Binary,52,Los Angeles,Midwest,2024-03-25,Gold,8,309.45,3.7
+C-2531,Customer_2531,Female,34,Seattle,West,2024-05-17,Basic,1,276.74,4.0
+C-2218,Customer_2218,Female,36,Chicago,West,2024-08-22,Silver,4,161.12,2.8
+C-2050,Customer_2050,Female,29,Houston,Midwest,2024-12-04,Basic,1,270.33,4.6
+C-2923,Customer_2923,Female,20,Los Angeles,West,2024-11-18,Bronze,7,156.38,3.5
+C-2345,Customer_2345,Female,33,Houston,Northeast,2024-01-06,Basic,2,177.69,4.5
+C-2485,Customer_2485,Male,32,New York,Northeast,2024-09-18,Silver,1,597.64,2.8
+C-2762,Customer_2762,Non-Binary,36,Chicago,Midwest,2024-11-18,Silver,5,446.06,4.3
+C-2698,Customer_2698,Male,36,Miami,Midwest,2024-12-23,Bronze,7,572.14,3.4
+C-2557,Customer_2557,Female,41,Chicago,Northeast,2024-01-12,Gold,2,183.4,3.8
+C-2717,Customer_2717,Male,38,Seattle,Northeast,2024-03-28,Gold,6,236.08,3.8
+C-2873,Customer_2873,Male,31,Los Angeles,Northeast,2024-02-26,Gold,2,202.22,4.2
+C-2537,Customer_2537,Female,32,New York,Northeast,2024-02-24,Gold,6,483.58,5.0
+C-2267,Customer_2267,Male,35,New York,West,2024-06-20,Gold,8,234.98,4.9
+C-2007,Customer_2007,Male,36,Chicago,West,2024-10-11,Gold,6,126.13,3.3
+C-2448,Customer_2448,Male,36,Los Angeles,South,2024-11-21,Silver,3,139.0,3.5
+C-2123,Customer_2123,Female,41,Houston,West,2024-12-05,Gold,8,407.48,3.7
+C-2682,Customer_2682,Female,29,Houston,Midwest,2024-06-11,Bronze,3,88.01,3.4
+C-2139,Customer_2139,Female,26,Houston,West,2024-09-21,Silver,5,164.54,4.1
+C-2164,Customer_2164,Female,45,New York,South,2024-07-22,Basic,1,250.2,2.2
+C-2749,Customer_2749,Female,57,Los Angeles,Northeast,2024-01-06,Gold,3,181.68,2.9
+C-3082,Customer_3082,Male,36,Houston,Midwest,2024-12-01,Basic,4,371.38,4.8
+C-3085,Customer_3085,Male,37,Los Angeles,Northeast,2024-11-26,Platinum,3,382.58,3.4
+C-2044,Customer_2044,Male,36,Chicago,South,2024-03-11,Gold,8,275.7,3.4
+C-2782,Customer_2782,Female,34,Houston,Midwest,2024-11-01,Gold,8,451.2,4.2
+C-2769,Customer_2769,Male,32,Miami,Northeast,2024-06-16,Platinum,8,338.59,3.6
+C-2320,Customer_2320,Male,42,Chicago,South,2024-12-06,Silver,8,306.8,3.7
+C-2816,Customer_2816,Female,36,New York,South,2024-12-13,Gold,9,83.1,4.5
+C-2811,Customer_2811,Male,34,New York,West,2024-09-25,Gold,9,224.15,2.9
+C-2841,Customer_2841,Male,49,New York,Northeast,2024-08-20,Platinum,6,286.57,4.9
+C-2295,Customer_2295,Female,36,Chicago,West,2024-01-21,Silver,3,304.94,3.2
+C-2453,Customer_2453,Female,34,New York,Northeast,2024-06-19,Bronze,4,158.34,2.9
+C-2695,Customer_2695,Female,27,New York,West,2024-10-26,Platinum,1,597.64,4.6
+C-2619,Customer_2619,Female,34,Houston,West,2024-09-22,Silver,1,208.86,4.8
+C-2700,Customer_2700,Male,39,Los Angeles,South,2024-09-07,Gold,5,344.5,4.6
+C-2869,Customer_2869,Non-Binary,44,Seattle,Northeast,2024-01-13,Gold,9,222.04,4.2
+C-3035,Customer_3035,Female,40,Los Angeles,West,2024-09-20,Gold,8,237.46,4.5
+C-2709,Customer_2709,Male,36,Los Angeles,Northeast,2024-11-30,Silver,9,254.9,4.1
+C-2714,Customer_2714,Female,46,Los Angeles,Midwest,2024-10-06,Gold,5,124.39,4.3
+C-3068,Customer_3068,Male,25,Chicago,South,2024-09-14,Basic,7,190.0,4.7
+C-3131,Customer_3131,Female,52,Los Angeles,West,2024-03-23,Bronze,7,524.67,3.5
+C-2663,Customer_2663,Male,40,Los Angeles,West,2024-07-30,Gold,2,94.38,3.6
+C-2922,Customer_2922,Male,36,Miami,Midwest,2024-10-05,Bronze,3,356.4,4.0
+C-2138,Customer_2138,Female,44,Chicago,Midwest,2024-09-03,Gold,5,84.63,4.2
+C-2427,Customer_2427,Female,36,Los Angeles,West,2024-02-22,Gold,3,253.73,4.5
+C-2867,Customer_2867,Female,36,New York,West,2024-03-28,Silver,9,98.27,4.2
+C-2186,Customer_2186,Female,36,New York,Midwest,2024-03-17,Gold,6,176.37,3.9
+C-2428,Customer_2428,Female,25,Miami,South,2024-06-14,Silver,4,193.3,3.0
+C-2681,Customer_2681,Female,36,Seattle,Northeast,2024-11-07,Bronze,6,452.81,5.0
+C-3171,Customer_3171,Male,36,Chicago,West,2024-10-17,Bronze,6,149.11,3.4
+C-2579,Customer_2579,Female,28,New York,West,2024-11-12,Silver,8,160.94,5.0
+C-2607,Customer_2607,Male,43,New York,West,2024-05-18,Bronze,2,163.69,4.5
+C-3161,Customer_3161,Female,51,New York,Northeast,2024-10-19,Bronze,9,183.61,3.4
+C-2523,Customer_2523,Male,47,Houston,West,2024-12-14,Platinum,7,491.23,4.2
+C-2328,Customer_2328,Female,35,Los Angeles,South,2024-11-29,Bronze,1,360.4,3.5
+C-2318,Customer_2318,Male,27,Chicago,Midwest,2024-06-27,Platinum,8,305.8,2.9
+C-2887,Customer_2887,Female,32,Seattle,West,2024-06-09,Silver,3,336.63,2.4
+C-2653,Customer_2653,Male,51,Los Angeles,Northeast,2024-10-25,Bronze,8,153.66,4.0
+C-2548,Customer_2548,Female,50,Houston,South,2024-06-10,Gold,8,135.5,2.9
+C-2747,Customer_2747,Female,36,New York,West,2024-02-28,Bronze,5,172.36,4.7
+C-2981,Customer_2981,Female,25,Miami,Northeast,2024-01-19,Gold,3,129.9,3.0
+C-2499,Customer_2499,Female,22,Miami,West,2024-08-30,Gold,9,316.34,3.7
+C-2512,Customer_2512,Female,34,New York,West,2024-06-08,Gold,8,250.0,3.8
+C-2801,Customer_2801,Non-Binary,44,New York,Northeast,2024-01-25,Silver,5,233.83,3.8
+C-2149,Customer_2149,Female,35,New York,Northeast,2024-02-01,Gold,2,98.42,3.7
+C-2965,Customer_2965,Female,44,New York,Northeast,2024-08-17,Bronze,5,304.63,3.5
+C-2986,Customer_2986,Female,30,Los Angeles,Midwest,2024-03-07,Gold,7,597.64,4.2
+C-2552,Customer_2552,Male,19,Miami,South,2024-09-08,Platinum,6,405.2,2.5
+C-2780,Customer_2780,Female,36,Los Angeles,South,2024-04-26,Silver,4,20.0,5.0
+C-3041,Customer_3041,Male,52,Seattle,Northeast,2024-01-19,Platinum,2,138.75,4.0
+C-2366,Customer_2366,Female,54,New York,Midwest,2024-12-31,Gold,6,142.4,4.7
+C-3188,Customer_3188,Female,27,Miami,South,2024-10-16,Basic,3,123.8,4.7
+C-2468,Customer_2468,Female,29,New York,South,2024-11-20,Bronze,1,379.3,3.8
+C-2859,Customer_2859,Male,31,Miami,West,2024-05-07,Gold,3,72.76,2.4
+C-2832,Customer_2832,Female,20,Chicago,South,2024-06-25,Silver,1,313.6,3.8
+C-2870,Customer_2870,Female,24,Miami,Midwest,2024-02-17,Platinum,2,373.12,2.4
+C-2233,Customer_2233,Female,36,Seattle,Northeast,2024-03-07,Gold,2,137.97,4.2
+C-2904,Customer_2904,Female,36,Chicago,South,2024-06-24,Silver,2,293.8,3.9
+C-2668,Customer_2668,Female,42,Houston,South,2024-01-14,Platinum,8,131.2,3.0
+C-2829,Customer_2829,Female,40,Miami,Northeast,2024-05-17,Bronze,9,79.89,4.4
+C-2433,Customer_2433,Male,42,Los Angeles,Northeast,2024-02-24,Silver,3,271.64,3.8
+C-2532,Customer_2532,Male,33,Los Angeles,Northeast,2024-12-18,Gold,7,75.9,5.0
+C-2159,Customer_2159,Male,36,Miami,West,2024-10-09,Gold,4,172.15,4.0
+C-2316,Customer_2316,Male,39,New York,South,2024-11-17,Gold,1,230.9,4.0
+C-2257,Customer_2257,Non-Binary,22,Miami,Northeast,2024-09-20,Gold,5,515.02,4.4
+C-2779,Customer_2779,Female,31,Houston,West,2024-05-24,Silver,6,43.96,3.9
+C-2097,Customer_2097,Non-Binary,36,Houston,Northeast,2024-09-15,Gold,4,597.64,2.9
+C-3197,Customer_3197,Female,30,Seattle,Northeast,2024-12-10,Platinum,4,190.0,4.7
+C-2490,Customer_2490,Female,42,Miami,Midwest,2024-06-05,Silver,7,484.98,3.8
+C-2385,Customer_2385,Male,32,New York,Northeast,2024-08-31,Silver,8,219.49,4.6
+C-2612,Customer_2612,Female,47,New York,South,2024-06-07,Bronze,3,522.0,3.5
+C-2178,Customer_2178,Male,44,Houston,Midwest,2024-10-02,Platinum,2,240.54,4.1
+C-2526,Customer_2526,Female,38,Miami,Midwest,2024-06-16,Bronze,6,243.15,4.3
+C-2329,Customer_2329,Female,21,Miami,Northeast,2024-03-16,Basic,9,101.97,3.3
+C-2315,Customer_2315,Male,40,Houston,West,2024-05-13,Gold,2,106.38,3.4
+C-2416,Customer_2416,Female,50,Seattle,South,2024-03-24,Gold,7,252.1,5.0
+C-2358,Customer_2358,Female,26,Chicago,Midwest,2024-09-27,Basic,7,99.6,4.2
+C-2348,Customer_2348,Male,29,Miami,South,2024-05-28,Platinum,3,192.3,3.6
+C-2937,Customer_2937,Female,53,New York,Northeast,2024-08-31,Gold,2,137.06,3.9
+C-2299,Customer_2299,Female,50,New York,West,2024-06-01,Bronze,9,172.0,2.4
+C-2456,Customer_2456,Female,28,Los Angeles,South,2024-02-10,Gold,7,367.1,4.4
+C-2573,Customer_2573,Female,41,Chicago,Northeast,2024-11-29,Gold,4,178.47,3.5
+C-2819,Customer_2819,Female,31,Los Angeles,West,2024-07-27,Platinum,4,329.24,5.0
+C-2733,Customer_2733,Female,39,New York,Northeast,2024-10-30,Gold,1,165.1,2.3
+C-2831,Customer_2831,Male,20,Chicago,West,2024-05-11,Gold,3,241.48,3.0
+C-2976,Customer_2976,Male,39,Los Angeles,South,2024-03-14,Basic,1,240.3,4.2
+C-2250,Customer_2250,Female,47,New York,Midwest,2024-08-29,Bronze,3,232.55,4.5
+C-2818,Customer_2818,Male,46,Seattle,Midwest,2024-11-07,Gold,6,108.55,4.2
+C-2016,Customer_2016,Female,30,Los Angeles,South,2024-03-21,Silver,8,46.1,3.0
+C-3028,Customer_3028,Male,34,New York,South,2024-03-31,Silver,4,229.8,3.9
+C-2160,Customer_2160,Female,36,Houston,South,2024-02-11,Silver,5,140.2,3.8
+C-2603,Customer_2603,Male,28,Los Angeles,West,2024-08-29,Silver,8,143.84,3.8
+C-2744,Customer_2744,Non-Binary,36,New York,West,2024-06-29,Bronze,7,119.7,5.0
+C-3167,Customer_3167,Female,24,Houston,West,2024-05-30,Platinum,4,31.6,3.0
+C-2361,Customer_2361,Female,37,Houston,Northeast,2024-05-02,Gold,1,57.09,2.8
+C-2049,Customer_2049,Male,36,New York,Northeast,2024-09-01,Bronze,7,300.84,4.8
+C-2203,Customer_2203,Male,37,Houston,West,2024-08-23,Bronze,1,201.73,4.7
+C-2331,Customer_2331,Female,25,Los Angeles,West,2024-12-28,Gold,1,157.45,5.0
+C-2611,Customer_2611,Male,34,Chicago,West,2024-01-26,Silver,4,112.04,4.2
+C-2925,Customer_2925,Male,40,Seattle,Northeast,2024-02-18,Bronze,8,267.88,3.9
+C-2113,Customer_2113,Female,32,Chicago,Northeast,2024-11-27,Silver,8,80.33,3.1
+C-2339,Customer_2339,Female,51,New York,West,2024-08-23,Silver,7,230.18,4.9
+C-3122,Customer_3122,Male,52,Miami,Midwest,2024-12-26,Bronze,1,386.4,4.2
+C-2308,Customer_2308,Male,31,Houston,South,2024-08-27,Gold,1,572.6,3.2
+C-2670,Customer_2670,Male,39,Los Angeles,Midwest,2024-02-03,Platinum,4,427.12,4.8
+C-2423,Customer_2423,Female,51,Los Angeles,West,2024-04-15,Gold,5,56.86,4.4
+C-2417,Customer_2417,Female,36,Miami,Northeast,2024-07-13,Bronze,1,62.9,3.8
+C-2972,Customer_2972,Male,31,New York,South,2024-02-06,Silver,6,595.5,5.0
+C-2411,Customer_2411,Female,56,New York,West,2024-08-22,Platinum,3,116.79,4.3
+C-3126,Customer_3126,Female,37,Los Angeles,Midwest,2024-12-01,Gold,1,213.49,5.0
+C-2807,Customer_2807,Female,34,Los Angeles,West,2024-08-02,Basic,7,221.55,5.0
+C-2659,Customer_2659,Male,36,New York,West,2024-06-25,Bronze,3,312.56,4.9
+C-2396,Customer_2396,Female,32,Los Angeles,South,2024-02-29,Bronze,5,583.9,4.4
+C-2798,Customer_2798,Female,34,Los Angeles,Midwest,2024-02-28,Bronze,2,308.87,3.1
+C-2460,Customer_2460,Female,30,Los Angeles,South,2024-06-25,Silver,5,476.8,4.5
+C-2984,Customer_2984,Female,21,New York,South,2024-01-03,Basic,2,247.8,4.3
+C-2697,Customer_2697,Male,21,New York,Northeast,2024-08-17,Bronze,3,314.21,1.5
+C-2450,Customer_2450,Male,44,Los Angeles,Midwest,2024-07-08,Silver,5,274.19,3.6
+C-2650,Customer_2650,Male,18,Chicago,Midwest,2024-10-28,Gold,2,572.51,2.1
+C-2081,Customer_2081,Female,34,Miami,Northeast,2024-12-17,Gold,6,96.28,4.1
+C-2657,Customer_2657,Male,31,Los Angeles,Northeast,2024-08-17,Bronze,9,415.84,5.0
+C-2216,Customer_2216,Female,28,Chicago,South,2024-03-18,Bronze,4,140.8,4.3
+C-2636,Customer_2636,Male,47,Los Angeles,South,2024-10-03,Gold,3,106.8,5.0
+C-2031,Customer_2031,Male,34,New York,West,2024-03-01,Basic,8,218.26,2.6
+C-2243,Customer_2243,Female,38,Seattle,West,2024-02-26,Silver,1,284.83,4.0
+C-3166,Customer_3166,Female,22,Houston,Midwest,2024-03-29,Gold,9,221.56,2.9
+C-2210,Customer_2210,Female,21,Miami,Midwest,2024-06-07,Gold,9,70.02,3.8
+C-2651,Customer_2651,Female,27,Los Angeles,West,2024-08-23,Bronze,3,163.99,5.0
+C-2436,Customer_2436,Male,29,Houston,South,2024-03-12,Bronze,3,447.0,3.4
+C-3179,Customer_3179,Male,31,Seattle,West,2024-06-09,Platinum,8,140.94,3.1
+C-3123,Customer_3123,Male,34,Chicago,West,2024-02-18,Gold,2,314.02,4.0
+C-2404,Customer_2404,Female,36,Houston,South,2024-05-07,Platinum,2,136.4,2.7
+C-2839,Customer_2839,Male,39,New York,West,2024-01-27,Silver,6,219.17,3.9
+C-2363,Customer_2363,Female,36,Houston,West,2024-07-28,Bronze,7,258.35,4.4
+C-2272,Customer_2272,Female,30,Chicago,South,2024-06-15,Gold,6,405.7,4.1
+C-2467,Customer_2467,Male,59,New York,West,2024-07-07,Platinum,9,226.51,3.4
+C-2440,Customer_2440,Non-Binary,31,New York,South,2024-06-03,Platinum,3,252.8,4.1
+C-2793,Customer_2793,Male,45,Los Angeles,Northeast,2024-05-01,Gold,2,315.81,3.8
+C-3095,Customer_3095,Male,36,Miami,West,2024-10-10,Silver,1,298.51,3.2
+C-3172,Customer_3172,Male,32,Chicago,South,2024-11-11,Bronze,2,295.9,2.4
+C-3062,Customer_3062,Male,36,Chicago,Midwest,2024-12-03,Platinum,6,283.23,3.8
+C-2958,Customer_2958,Male,36,Los Angeles,Midwest,2024-06-27,Platinum,3,128.43,4.3
+C-2443,Customer_2443,Female,35,Seattle,West,2024-02-23,Gold,3,424.07,4.9
+C-2300,Customer_2300,Male,50,New York,South,2024-09-16,Bronze,3,579.0,4.4
+C-2376,Customer_2376,Male,21,Miami,South,2024-03-09,Silver,6,137.1,4.5
+C-2678,Customer_2678,Female,35,Los Angeles,Midwest,2024-06-09,Platinum,3,94.51,4.6
+C-2820,Customer_2820,Female,46,Houston,South,2024-02-26,Bronze,9,319.4,3.7
+C-2624,Customer_2624,Female,27,New York,South,2024-06-10,Silver,6,139.0,4.1
+C-2473,Customer_2473,Female,37,Chicago,Northeast,2024-05-19,Basic,7,177.06,5.0
+C-2940,Customer_2940,Male,25,Miami,South,2024-07-19,Bronze,4,207.5,4.6
+C-3116,Customer_3116,Female,37,New York,South,2024-06-17,Gold,9,196.3,3.5
+C-2389,Customer_2389,Female,28,Miami,Northeast,2024-03-06,Silver,2,127.15,2.6
+C-2023,Customer_2023,Male,30,Miami,West,2024-02-23,Gold,4,93.8,3.6
+C-2928,Customer_2928,Male,35,Houston,South,2024-01-18,Platinum,1,200.1,5.0
+C-2930,Customer_2930,Male,37,New York,Midwest,2024-03-18,Silver,8,293.84,4.5
+C-2424,Customer_2424,Male,46,Chicago,South,2024-03-03,Gold,1,252.4,3.7
+C-3012,Customer_3012,Male,24,Chicago,South,2024-11-04,Basic,5,183.0,4.1
+C-2759,Customer_2759,Female,37,Chicago,West,2024-07-02,Basic,7,163.55,5.0
+C-2725,Customer_2725,Female,37,Houston,Northeast,2024-12-16,Gold,3,190.01,3.3
+C-2143,Customer_2143,Male,20,Houston,West,2024-05-11,Gold,8,349.28,3.0
+C-2051,Customer_2051,Male,41,Los Angeles,West,2024-09-21,Silver,5,251.94,3.4
+C-2886,Customer_2886,Male,39,Seattle,Midwest,2024-11-06,Silver,4,196.16,3.6
+C-2956,Customer_2956,Female,30,Miami,South,2024-03-11,Gold,3,328.2,4.5
+C-2082,Customer_2082,Female,45,New York,Midwest,2024-05-18,Basic,7,125.11,4.5
+C-2483,Customer_2483,Female,28,Houston,West,2024-02-01,Gold,7,234.26,3.1
+C-2322,Customer_2322,Non-Binary,52,Houston,Midwest,2024-08-30,Basic,1,302.13,4.8
+C-3023,Customer_3023,Non-Binary,38,Miami,West,2024-08-10,Gold,1,348.46,4.8
+C-2734,Customer_2734,Male,40,Los Angeles,Midwest,2024-07-10,Bronze,1,200.59,4.6
+C-3175,Customer_3175,Female,36,Chicago,West,2024-02-11,Platinum,2,88.99,5.0
+C-2067,Customer_2067,Male,40,Miami,West,2024-03-03,Silver,9,209.02,3.8
+C-3080,Customer_3080,Female,33,Chicago,South,2024-07-19,Bronze,6,276.5,4.6
+C-2574,Customer_2574,Male,35,Los Angeles,Midwest,2024-02-14,Gold,9,39.31,3.7
+C-2942,Customer_2942,Male,35,Chicago,Midwest,2024-08-17,Bronze,5,193.88,4.5
+C-2418,Customer_2418,Female,35,New York,Midwest,2024-10-24,Silver,9,421.76,1.8
+C-2757,Customer_2757,Male,26,Chicago,Northeast,2024-10-20,Silver,7,196.3,5.0
+C-2065,Customer_2065,Male,31,New York,Northeast,2024-05-17,Platinum,9,394.57,3.4
+C-2964,Customer_2964,Female,36,Chicago,South,2024-07-06,Platinum,7,162.9,4.8
+C-2955,Customer_2955,Female,36,New York,West,2024-10-17,Gold,5,289.15,2.8
+C-2743,Customer_2743,Female,28,New York,West,2024-02-05,Gold,5,337.73,4.7
+C-2492,Customer_2492,Female,24,Los Angeles,South,2024-03-01,Platinum,9,214.0,3.4
+C-2748,Customer_2748,Female,33,New York,South,2024-01-28,Bronze,4,120.4,5.0
+C-2849,Customer_2849,Female,28,Houston,Northeast,2024-10-20,Platinum,6,214.86,4.9
+C-2066,Customer_2066,Female,45,Houston,Midwest,2024-05-02,Bronze,1,346.59,4.5
+C-3036,Customer_3036,Female,41,Chicago,South,2024-05-21,Gold,7,200.5,5.0
+C-3043,Customer_3043,Female,39,New York,West,2024-03-05,Gold,6,249.62,4.9
+C-2766,Customer_2766,Female,30,New York,Midwest,2024-10-11,Gold,8,307.28,3.4
+C-2297,Customer_2297,Female,52,Chicago,Northeast,2024-04-12,Basic,6,389.38,4.6
+C-2420,Customer_2420,Female,31,Chicago,South,2024-05-27,Bronze,7,212.4,4.7
+C-2439,Customer_2439,Male,43,Miami,West,2024-03-02,Bronze,8,249.9,2.5
+C-2262,Customer_2262,Male,36,Chicago,Midwest,2024-08-27,Silver,3,174.04,4.4
+C-2741,Customer_2741,Female,45,Miami,Northeast,2024-09-05,Silver,7,196.16,3.4
+C-2282,Customer_2282,Non-Binary,25,Chicago,Midwest,2024-06-11,Gold,4,326.06,4.1
+C-2674,Customer_2674,Male,39,Miami,Midwest,2024-03-08,Platinum,5,597.64,4.0
+C-2189,Customer_2189,Male,36,Los Angeles,Northeast,2024-11-08,Bronze,3,162.74,3.4
+C-2850,Customer_2850,Female,36,Chicago,Midwest,2024-02-21,Silver,5,201.72,3.0
+C-2252,Customer_2252,Female,48,Houston,South,2024-11-07,Basic,7,151.5,3.2
+C-2799,Customer_2799,Female,41,Miami,West,2024-11-11,Platinum,7,207.3,3.5
+C-3181,Customer_3181,Male,28,Chicago,Northeast,2024-10-19,Gold,3,596.87,3.6
+C-2515,Customer_2515,Male,32,Chicago,West,2024-02-29,Platinum,5,322.16,4.4
+C-2633,Customer_2633,Female,28,Miami,Northeast,2024-02-03,Platinum,9,101.47,4.4
+C-2488,Customer_2488,Female,25,Los Angeles,South,2024-03-11,Bronze,4,219.1,3.9
+C-2274,Customer_2274,Male,48,Chicago,Midwest,2024-12-18,Basic,5,196.93,4.2
+C-3017,Customer_3017,Female,28,Los Angeles,Northeast,2024-03-12,Gold,4,200.11,4.4
+C-3109,Customer_3109,Female,42,Chicago,Northeast,2024-12-27,Bronze,7,343.95,3.8
+C-2449,Customer_2449,Male,36,Houston,Northeast,2024-04-08,Basic,4,423.94,4.0
+C-2908,Customer_2908,Male,31,New York,South,2024-09-25,Bronze,4,382.4,4.1
+C-3047,Customer_3047,Female,24,New York,West,2024-08-30,Platinum,1,397.36,4.3
+C-2991,Customer_2991,Male,44,Houston,West,2024-03-14,Platinum,7,215.53,4.5
+C-3081,Customer_3081,Female,35,Miami,Northeast,2024-04-13,Bronze,7,127.76,4.7
+C-2150,Customer_2150,Female,36,Seattle,Midwest,2024-03-11,Basic,5,120.06,3.8
+C-2219,Customer_2219,Female,28,Los Angeles,West,2024-02-21,Gold,9,142.72,4.0
+C-2240,Customer_2240,Male,21,New York,South,2024-10-26,Silver,3,178.1,4.7
+C-2794,Customer_2794,Female,37,Chicago,Midwest,2024-01-18,Gold,4,257.34,3.6
+C-2193,Customer_2193,Male,31,Los Angeles,Northeast,2024-03-26,Gold,7,260.86,3.9
+C-2192,Customer_2192,Female,22,Seattle,South,2024-05-30,Gold,1,242.8,5.0
+C-2627,Customer_2627,Male,38,New York,West,2024-01-07,Basic,3,163.98,4.1
+C-2639,Customer_2639,Male,47,Houston,West,2024-08-22,Gold,7,367.7,3.1
+C-2643,Customer_2643,Non-Binary,35,Houston,West,2024-02-03,Silver,4,168.1,3.0
+C-2753,Customer_2753,Non-Binary,36,Los Angeles,Northeast,2024-08-14,Gold,6,238.08,3.9
+C-2638,Customer_2638,Male,37,Los Angeles,Midwest,2024-03-23,Silver,7,315.81,3.8
+C-2998,Customer_2998,Female,35,New York,Midwest,2024-10-11,Basic,4,502.48,5.0
+C-2756,Customer_2756,Male,43,New York,South,2024-06-18,Silver,7,234.4,3.8
+C-2583,Customer_2583,Female,34,Chicago,West,2024-04-12,Silver,2,178.53,3.2
+C-2752,Customer_2752,Female,31,Chicago,South,2024-01-10,Bronze,5,232.4,4.5
+C-2628,Customer_2628,Male,36,Seattle,South,2024-01-11,Gold,6,487.1,3.4
+C-3145,Customer_3145,Male,45,Houston,Northeast,2024-10-30,Gold,6,279.62,3.3
+C-2324,Customer_2324,Female,24,Houston,South,2024-10-10,Gold,1,342.9,3.5
+C-3125,Customer_3125,Male,50,Miami,Northeast,2024-09-18,Silver,8,321.8,3.6
+C-2914,Customer_2914,Female,33,New York,Midwest,2024-06-18,Gold,8,211.97,4.5
+C-2926,Customer_2926,Female,36,New York,Midwest,2024-08-09,Platinum,8,342.37,3.3
+C-2438,Customer_2438,Non-Binary,23,Miami,Midwest,2024-03-19,Silver,9,321.7,4.4
+C-3142,Customer_3142,Female,25,Los Angeles,Midwest,2024-12-02,Gold,7,156.49,2.3
+C-2948,Customer_2948,Male,49,Los Angeles,South,2024-05-25,Platinum,6,212.2,4.2
+C-2342,Customer_2342,Male,36,Chicago,Midwest,2024-08-08,Bronze,9,270.69,2.7
+C-2003,Customer_2003,Non-Binary,25,Houston,West,2024-04-27,Silver,7,86.4,3.6
+C-2230,Customer_2230,Female,36,Los Angeles,Midwest,2024-03-24,Gold,9,229.62,3.3
+C-3110,Customer_3110,Female,27,Houston,Midwest,2024-07-26,Bronze,7,294.37,3.8
+C-3191,Customer_3191,Female,35,New York,West,2024-10-21,Platinum,9,170.26,3.4
+C-2077,Customer_2077,Female,34,Miami,Northeast,2024-03-01,Silver,2,331.73,3.2
+C-3140,Customer_3140,Female,33,Houston,South,2024-11-22,Gold,9,146.0,3.1
+C-2372,Customer_2372,Female,43,Houston,South,2024-01-30,Basic,1,552.2,3.1
+C-2181,Customer_2181,Non-Binary,36,Los Angeles,Northeast,2024-11-02,Gold,1,372.09,4.5
+C-2578,Customer_2578,Male,48,Chicago,Midwest,2024-03-09,Silver,4,295.71,4.3
+C-3173,Customer_3173,Female,40,New York,Northeast,2024-02-27,Silver,7,317.45,3.8
+C-2863,Customer_2863,Female,33,Los Angeles,West,2024-06-03,Gold,2,357.14,3.9
+C-3057,Customer_3057,Female,19,New York,Northeast,2024-01-22,Gold,8,186.4,5.0
+C-3048,Customer_3048,Female,36,Chicago,South,2024-04-08,Bronze,8,137.9,3.7
+C-3050,Customer_3050,Male,28,Miami,Midwest,2024-02-14,Gold,6,356.9,4.1
+C-2590,Customer_2590,Female,28,Houston,Midwest,2024-11-26,Basic,5,146.35,4.8
+C-2825,Customer_2825,Female,39,Los Angeles,Northeast,2024-06-14,Bronze,3,503.43,3.2
+C-3019,Customer_3019,Female,54,Miami,West,2024-10-03,Gold,9,161.96,3.6
+C-2312,Customer_2312,Female,43,New York,South,2024-03-02,Platinum,8,289.3,3.4
+C-2951,Customer_2951,Male,32,Chicago,West,2024-11-05,Platinum,8,381.5,4.0
+C-2038,Customer_2038,Male,46,New York,Midwest,2024-11-22,Gold,1,240.53,3.7
+C-2354,Customer_2354,Male,44,Houston,Midwest,2024-07-06,Silver,9,212.46,4.5
+C-3132,Customer_3132,Male,31,Chicago,South,2024-04-14,Platinum,3,81.9,3.1
+C-2237,Customer_2237,Female,36,New York,Northeast,2024-04-05,Platinum,4,263.71,4.3
+C-3000,Customer_3000,Male,36,Chicago,South,2024-12-26,Gold,5,159.9,3.4
+C-2500,Customer_2500,Male,57,Seattle,South,2024-04-10,Silver,7,178.2,4.9
+C-2554,Customer_2554,Female,36,Miami,South,2024-06-13,Platinum,2,144.07,4.4
+C-2056,Customer_2056,Male,33,Los Angeles,South,2024-11-14,Bronze,5,202.6,4.7
+C-2303,Customer_2303,Female,36,New York,West,2024-07-23,Bronze,9,174.31,5.0
+C-2287,Customer_2287,Female,43,New York,West,2024-09-06,Gold,5,118.24,4.7
+C-2856,Customer_2856,Female,26,New York,South,2024-11-19,Silver,9,84.3,3.8
+C-2220,Customer_2220,Male,47,Miami,South,2024-08-10,Silver,1,117.2,4.2
+C-2861,Customer_2861,Female,28,New York,Northeast,2024-03-13,Gold,5,344.84,2.4
+C-2388,Customer_2388,Female,49,Houston,South,2024-09-05,Basic,7,255.8,3.8
+C-2786,Customer_2786,Male,38,Chicago,Midwest,2024-05-24,Gold,9,240.25,4.0
+C-2391,Customer_2391,Male,28,Houston,West,2024-04-16,Bronze,4,293.31,2.5
+C-2353,Customer_2353,Male,22,New York,Northeast,2024-09-17,Gold,2,150.19,2.8
+C-2236,Customer_2236,Male,44,New York,South,2024-07-23,Gold,1,335.9,3.4
+C-3045,Customer_3045,Male,36,New York,Northeast,2024-12-29,Gold,9,57.55,4.1
+C-2481,Customer_2481,Female,52,Chicago,Northeast,2024-01-23,Platinum,6,409.5,3.9
+C-2568,Customer_2568,Male,41,Los Angeles,South,2024-08-28,Silver,7,352.0,4.1
+C-2117,Customer_2117,Male,34,Los Angeles,Northeast,2024-05-28,Gold,3,255.74,4.3
+C-2929,Customer_2929,Female,38,Chicago,Northeast,2024-02-11,Silver,3,263.35,3.9
+C-2654,Customer_2654,Non-Binary,23,Chicago,Midwest,2024-05-08,Silver,3,120.36,3.9
+C-3129,Customer_3129,Female,40,Seattle,Northeast,2024-01-02,Gold,3,322.39,3.4
+C-3143,Customer_3143,Non-Binary,21,Houston,West,2024-03-15,Gold,5,294.51,2.9
+C-2817,Customer_2817,Female,36,New York,Northeast,2024-10-02,Silver,9,134.43,4.0
+C-2830,Customer_2830,Female,37,Seattle,Midwest,2024-04-30,Bronze,5,388.84,3.3
+C-2121,Customer_2121,Non-Binary,43,Chicago,Northeast,2024-08-05,Gold,1,323.08,4.1
+C-2875,Customer_2875,Female,31,Houston,West,2024-10-21,Basic,5,466.11,5.0
+C-3054,Customer_3054,Female,33,Los Angeles,Midwest,2024-11-25,Gold,7,166.44,3.0
+C-2826,Customer_2826,Non-Binary,35,Los Angeles,Midwest,2024-12-09,Platinum,5,131.91,2.6
+C-2063,Customer_2063,Non-Binary,36,Miami,West,2024-02-03,Bronze,8,404.64,3.7
+C-3149,Customer_3149,Female,37,Chicago,Northeast,2024-01-14,Bronze,1,152.73,3.2
+C-2454,Customer_2454,Non-Binary,27,Miami,Midwest,2024-06-21,Platinum,9,81.66,4.0
+C-2516,Customer_2516,Female,36,Houston,South,2024-11-24,Silver,2,206.7,4.7
+C-2571,Customer_2571,Female,36,New York,West,2024-10-18,Bronze,2,273.5,3.4
+C-2224,Customer_2224,Male,42,Seattle,South,2024-08-21,Gold,7,301.1,4.1
+C-2614,Customer_2614,Female,44,Miami,Midwest,2024-04-24,Platinum,3,307.6,5.0
+C-2222,Customer_2222,Male,26,New York,Midwest,2024-01-28,Bronze,8,121.08,3.9
+C-3049,Customer_3049,Male,31,Miami,Northeast,2024-12-28,Basic,1,547.5,4.8
+C-2466,Customer_2466,Male,21,Los Angeles,Midwest,2024-09-04,Gold,9,157.14,2.1
+C-2053,Customer_2053,Non-Binary,24,Chicago,Northeast,2024-09-08,Platinum,5,150.75,3.8
+C-3130,Customer_3130,Male,52,Miami,Midwest,2024-11-06,Silver,7,482.1,3.1
+C-2486,Customer_2486,Female,36,Chicago,Midwest,2024-07-02,Platinum,7,105.94,3.8
+C-2985,Customer_2985,Female,18,Seattle,Northeast,2024-02-24,Silver,1,484.62,4.9
+C-2156,Customer_2156,Female,49,Miami,South,2024-12-12,Gold,5,106.8,3.9
+C-2983,Customer_2983,Female,31,Miami,West,2024-09-21,Gold,5,138.43,4.4
+C-3200,Customer_3200,Male,31,Los Angeles,South,2024-01-24,Gold,7,244.9,3.4
+C-2249,Customer_2249,Male,31,New York,Northeast,2024-11-13,Silver,5,280.57,4.2
+C-2442,Customer_2442,Male,36,Miami,Midwest,2024-04-06,Bronze,9,291.72,4.6
+C-3120,Customer_3120,Male,24,Chicago,South,2024-02-16,Bronze,7,597.64,3.7
+C-3133,Customer_3133,Female,35,Miami,Northeast,2024-05-20,Bronze,9,261.03,3.8
+C-2543,Customer_2543,Male,36,Houston,West,2024-11-08,Silver,9,315.65,3.8
+C-2702,Customer_2702,Female,26,Los Angeles,Midwest,2024-01-03,Basic,4,191.54,3.9
+C-2118,Customer_2118,Male,36,Miami,Midwest,2024-07-17,Basic,9,338.66,4.1
+C-2795,Customer_2795,Male,43,Miami,Midwest,2024-05-07,Platinum,2,85.15,3.8
+C-2629,Customer_2629,Male,45,Miami,Northeast,2024-03-27,Gold,5,597.64,2.4
+C-2761,Customer_2761,Female,39,Houston,Northeast,2024-07-15,Gold,2,59.66,3.9
+C-3147,Customer_3147,Non-Binary,36,Chicago,West,2024-01-17,Bronze,6,296.0,4.3
+C-2292,Customer_2292,Female,37,Houston,South,2024-03-09,Bronze,8,532.9,3.9
+C-3076,Customer_3076,Female,44,Los Angeles,South,2024-03-08,Bronze,5,597.64,4.9
+C-2382,Customer_2382,Female,36,New York,South,2024-02-28,Gold,5,297.39,4.7
+C-3196,Customer_3196,Female,39,Miami,South,2024-08-03,Gold,2,331.1,3.9
+C-2871,Customer_2871,Female,36,Los Angeles,West,2024-12-27,Platinum,3,462.42,3.5
+C-2201,Customer_2201,Female,27,Los Angeles,Northeast,2024-06-17,Basic,6,276.1,2.6
+C-3039,Customer_3039,Male,36,Houston,West,2024-09-24,Platinum,6,195.06,2.8
+C-3174,Customer_3174,Male,41,Miami,Midwest,2024-10-03,Silver,8,68.65,3.3
+C-2758,Customer_2758,Male,22,Seattle,Midwest,2024-02-06,Gold,7,269.47,2.3
+C-3009,Customer_3009,Female,57,Seattle,Northeast,2024-11-21,Basic,3,197.17,4.2
+C-2506,Customer_2506,Female,44,Houston,Midwest,2024-02-29,Platinum,8,133.85,4.5
+C-2349,Customer_2349,Non-Binary,36,Los Angeles,Northeast,2024-04-29,Gold,1,78.21,3.6
+C-3180,Customer_3180,Male,40,Seattle,South,2024-02-24,Silver,2,296.9,3.8
+C-2341,Customer_2341,Female,36,Chicago,Northeast,2024-04-23,Platinum,3,106.02,3.8
+C-2616,Customer_2616,Female,25,Miami,South,2024-02-14,Silver,3,283.3,3.5
+C-2155,Customer_2155,Female,27,Miami,West,2024-07-17,Silver,3,89.03,3.9
+C-3141,Customer_3141,Female,27,Chicago,Northeast,2024-10-24,Platinum,3,199.2,5.0
+C-2814,Customer_2814,Non-Binary,47,Chicago,Midwest,2024-08-08,Bronze,6,218.13,2.6
+C-2078,Customer_2078,Female,20,Miami,Midwest,2024-11-29,Gold,7,145.86,5.0
+C-2288,Customer_2288,Non-Binary,36,Houston,South,2024-04-26,Bronze,7,488.0,3.7
+C-2323,Customer_2323,Non-Binary,46,Los Angeles,West,2024-07-26,Gold,8,154.74,3.8
+C-2879,Customer_2879,Female,37,Houston,West,2024-02-11,Basic,7,264.99,2.9
+C-2878,Customer_2878,Male,44,Los Angeles,Midwest,2024-10-20,Gold,2,220.29,3.3
+C-3107,Customer_3107,Non-Binary,32,Houston,West,2024-11-30,Gold,6,390.23,4.6
+C-2083,Customer_2083,Female,36,Houston,West,2024-03-06,Bronze,8,290.48,3.0
+C-2846,Customer_2846,Female,36,Miami,Midwest,2024-02-23,Silver,5,355.8,3.2
+C-2465,Customer_2465,Male,35,Los Angeles,Northeast,2024-06-30,Bronze,6,221.68,3.1
+C-2862,Customer_2862,Male,38,Seattle,Midwest,2024-07-20,Gold,1,206.07,3.9
+C-3024,Customer_3024,Female,32,Los Angeles,South,2024-11-09,Silver,5,510.9,4.4
+C-2334,Customer_2334,Male,25,Miami,Midwest,2024-05-22,Platinum,8,139.49,3.9
+C-2011,Customer_2011,Non-Binary,51,Los Angeles,West,2024-04-27,Bronze,9,309.23,3.6
+C-2739,Customer_2739,Female,24,Miami,West,2024-03-11,Silver,1,430.18,4.6
+C-2471,Customer_2471,Male,45,Los Angeles,West,2024-05-05,Silver,9,244.76,3.8
+C-2033,Customer_2033,Male,48,Miami,Northeast,2024-08-27,Basic,3,291.96,3.4
+C-2903,Customer_2903,Female,48,Chicago,West,2024-06-13,Gold,1,480.89,4.0
+C-2414,Customer_2414,Male,35,Seattle,Midwest,2024-08-23,Gold,8,159.67,3.8
+C-2581,Customer_2581,Male,40,Miami,Midwest,2024-12-14,Platinum,8,144.66,4.3
+C-2383,Customer_2383,Female,36,Miami,West,2024-12-04,Platinum,3,162.58,3.5
+C-2882,Customer_2882,Female,35,Miami,Midwest,2024-09-13,Silver,3,254.92,2.3
+C-3029,Customer_3029,Female,36,Houston,Northeast,2024-01-21,Bronze,3,107.72,5.0
+C-3170,Customer_3170,Female,48,Miami,Midwest,2024-05-31,Basic,9,406.83,2.9
+C-2896,Customer_2896,Male,43,New York,South,2024-05-28,Silver,9,166.4,3.6
+C-3194,Customer_3194,Female,32,Los Angeles,Midwest,2024-01-14,Gold,7,312.6,4.0
+C-2379,Customer_2379,Female,39,Chicago,West,2024-10-17,Platinum,2,213.14,4.3
+C-2090,Customer_2090,Non-Binary,42,New York,Midwest,2024-11-25,Gold,9,141.84,4.8
+C-3168,Customer_3168,Female,44,Miami,South,2024-11-01,Platinum,2,159.3,2.5
+C-2602,Customer_2602,Female,31,Miami,Midwest,2024-12-20,Bronze,1,386.76,3.7
+C-2214,Customer_2214,Female,49,Seattle,Midwest,2024-04-21,Gold,1,594.27,3.1
+C-2333,Customer_2333,Female,46,New York,Northeast,2024-07-26,Silver,2,420.43,2.2
+C-2134,Customer_2134,Female,36,New York,Midwest,2024-03-09,Gold,6,244.61,3.6
+C-2347,Customer_2347,Female,53,Chicago,West,2024-01-15,Bronze,7,443.08,4.3
+C-2919,Customer_2919,Female,36,New York,West,2024-06-03,Silver,9,491.38,3.6
+C-2008,Customer_2008,Male,49,Houston,South,2024-03-06,Platinum,5,286.7,4.2
+C-2900,Customer_2900,Male,41,Chicago,South,2024-08-08,Gold,8,253.1,3.5
+C-2321,Customer_2321,Female,28,Miami,Northeast,2024-10-01,Bronze,8,301.43,3.7
+C-3079,Customer_3079,Male,54,New York,West,2024-03-03,Platinum,1,176.44,5.0
+C-2188,Customer_2188,Female,36,New York,South,2024-05-31,Gold,1,88.9,4.3
+C-2635,Customer_2635,Female,36,Los Angeles,West,2024-05-06,Basic,3,335.03,3.8
+C-2553,Customer_2553,Male,41,New York,Northeast,2024-12-21,Gold,8,406.99,4.1
+C-2305,Customer_2305,Male,36,New York,Northeast,2024-10-31,Bronze,3,547.41,5.0
+C-2032,Customer_2032,Female,25,Houston,South,2024-01-31,Platinum,4,58.7,5.0
+C-2892,Customer_2892,Male,30,Chicago,South,2024-10-10,Platinum,6,350.9,3.7
+C-2685,Customer_2685,Male,36,New York,Northeast,2024-01-24,Silver,6,434.06,3.9
+C-3111,Customer_3111,Female,40,Chicago,West,2024-08-25,Gold,9,310.71,2.8
+C-2241,Customer_2241,Female,54,Miami,Northeast,2024-06-26,Gold,1,427.41,3.1
+C-2068,Customer_2068,Female,46,Chicago,South,2024-04-17,Silver,9,221.1,4.5
+C-2175,Customer_2175,Non-Binary,36,New York,West,2024-04-23,Gold,5,140.48,5.0
+C-2767,Customer_2767,Female,45,Houston,West,2024-01-27,Platinum,7,196.93,3.3
+C-2246,Customer_2246,Female,42,New York,Midwest,2024-03-01,Gold,6,352.69,3.8
+C-2057,Customer_2057,Female,32,Los Angeles,Midwest,2024-07-18,Gold,6,199.11,2.1
+C-2631,Customer_2631,Female,36,Seattle,West,2024-06-26,Platinum,5,215.0,5.0
+C-2584,Customer_2584,Female,41,Miami,South,2024-11-17,Basic,3,116.7,4.7
+C-3104,Customer_3104,Male,53,Los Angeles,South,2024-02-22,Silver,9,484.8,4.5
+C-2146,Customer_2146,Female,39,New York,Midwest,2024-05-20,Platinum,6,148.87,2.8
+C-2091,Customer_2091,Female,39,Miami,West,2024-06-28,Silver,6,204.77,3.3
+C-3151,Customer_3151,Female,38,Miami,West,2024-03-10,Gold,2,284.78,2.9
+C-2393,Customer_2393,Non-Binary,30,Miami,Northeast,2024-09-08,Gold,2,307.34,3.7
+C-2913,Customer_2913,Male,40,New York,Northeast,2024-10-18,Gold,1,127.23,3.5
+C-2683,Customer_2683,Female,41,Seattle,West,2024-07-14,Bronze,4,198.6,4.6
+C-2311,Customer_2311,Female,36,Miami,West,2024-11-22,Silver,4,168.38,4.8
+C-2360,Customer_2360,Female,27,New York,South,2024-10-28,Gold,1,175.1,4.0
+C-2094,Customer_2094,Male,37,New York,Midwest,2024-02-07,Basic,6,263.2,4.1
+C-3022,Customer_3022,Male,27,Seattle,Midwest,2024-04-13,Gold,1,362.32,4.5
+C-3059,Customer_3059,Female,43,Chicago,West,2024-08-23,Gold,4,206.15,3.6
+C-2377,Customer_2377,Female,36,Chicago,Northeast,2024-01-10,Platinum,7,448.73,4.3
+C-2244,Customer_2244,Male,50,Seattle,South,2024-12-25,Gold,6,214.4,4.4
+C-3113,Customer_3113,Male,55,Houston,Northeast,2024-10-30,Silver,7,397.14,3.3
+C-2088,Customer_2088,Non-Binary,36,Houston,South,2024-04-12,Gold,9,157.6,2.7
+C-2215,Customer_2215,Female,49,Miami,West,2024-04-17,Platinum,8,249.6,5.0
+C-2445,Customer_2445,Female,28,Houston,Northeast,2024-02-02,Gold,9,300.73,3.1
+C-2174,Customer_2174,Female,29,Los Angeles,Midwest,2024-04-03,Gold,3,186.15,4.9
+C-3195,Customer_3195,Female,38,Miami,West,2024-04-29,Bronze,5,308.58,3.3
+C-2426,Customer_2426,Female,26,Seattle,Midwest,2024-10-14,Gold,5,245.66,4.5
+C-3075,Customer_3075,Female,31,Houston,West,2024-08-07,Gold,2,317.47,3.8
+C-2119,Customer_2119,Female,25,Houston,West,2024-01-02,Basic,7,343.33,4.4
+C-2120,Customer_2120,Male,25,New York,South,2024-12-05,Platinum,5,67.0,5.0
+C-2979,Customer_2979,Female,52,Los Angeles,West,2024-06-03,Gold,2,304.45,4.8
+C-3190,Customer_3190,Male,33,New York,Midwest,2024-10-05,Basic,8,251.21,2.7
+C-2001,Customer_2001,Female,26,Chicago,Northeast,2024-09-11,Gold,4,321.59,3.7
+C-2395,Customer_2395,Female,39,New York,West,2024-03-06,Platinum,4,382.46,3.3
+C-2402,Customer_2402,Female,38,New York,Midwest,2024-01-12,Silver,9,488.39,3.5
+C-2405,Customer_2405,Female,23,Miami,Northeast,2024-01-12,Bronze,9,122.11,3.0
+C-2898,Customer_2898,Female,38,Los Angeles,Midwest,2024-09-14,Bronze,1,350.31,3.3
+C-3084,Customer_3084,Female,40,Los Angeles,Midwest,2024-07-03,Gold,1,224.9,3.5
+C-2163,Customer_2163,Female,35,New York,West,2024-05-23,Gold,2,198.92,3.1
+C-2115,Customer_2115,Female,32,New York,West,2024-08-19,Silver,7,165.53,3.3
+C-2671,Customer_2671,Female,24,New York,West,2024-07-17,Gold,7,161.48,3.7
+C-2151,Customer_2151,Male,44,New York,West,2024-11-04,Gold,5,258.49,2.6
+C-2854,Customer_2854,Female,29,Miami,Midwest,2024-08-08,Bronze,9,293.76,4.2
+C-3015,Customer_3015,Female,44,Seattle,West,2024-05-08,Platinum,9,336.17,4.9
+C-2562,Customer_2562,Female,24,Seattle,Midwest,2024-05-08,Gold,4,354.76,3.3
+C-2369,Customer_2369,Male,50,Chicago,Northeast,2024-11-27,Bronze,6,333.28,3.3
+C-2478,Customer_2478,Female,51,New York,Midwest,2024-07-05,Platinum,9,266.36,4.4
+C-3165,Customer_3165,Female,20,Chicago,Northeast,2024-08-22,Bronze,4,199.71,3.7
+C-2533,Customer_2533,Female,36,Seattle,Northeast,2024-05-27,Platinum,2,362.09,3.4
+C-2626,Customer_2626,Female,36,Houston,Midwest,2024-08-22,Silver,7,265.35,5.0
+C-2857,Customer_2857,Female,32,Chicago,Northeast,2024-04-16,Silver,4,309.59,3.0
+C-2073,Customer_2073,Non-Binary,23,New York,Northeast,2024-06-09,Silver,4,597.64,4.1
+C-2921,Customer_2921,Female,43,New York,Northeast,2024-03-22,Silver,2,190.96,3.8
+C-2808,Customer_2808,Female,36,Seattle,South,2024-03-13,Silver,3,440.1,2.9
+C-2259,Customer_2259,Female,32,Miami,West,2024-12-09,Platinum,7,211.61,2.5
+C-2625,Customer_2625,Female,36,Seattle,Northeast,2024-03-15,Bronze,4,423.52,5.0
+C-2235,Customer_2235,Male,36,Chicago,West,2024-09-13,Platinum,6,295.92,4.5
+C-2136,Customer_2136,Female,28,Seattle,South,2024-04-01,Platinum,4,340.7,3.5
+C-2617,Customer_2617,Male,38,Los Angeles,Northeast,2024-11-10,Gold,1,190.62,2.8
+C-2517,Customer_2517,Non-Binary,33,New York,Northeast,2024-10-03,Silver,2,342.28,4.2
+C-2931,Customer_2931,Female,37,New York,West,2024-12-24,Silver,4,441.38,4.1
+C-2837,Customer_2837,Male,49,New York,Northeast,2024-01-15,Bronze,5,320.02,3.6
+C-2843,Customer_2843,Non-Binary,23,New York,West,2024-04-14,Gold,2,69.55,2.4
+C-2803,Customer_2803,Non-Binary,33,Los Angeles,West,2024-02-25,Bronze,4,363.6,3.4
+C-2852,Customer_2852,Female,36,Miami,South,2024-08-29,Gold,1,359.0,3.8
+C-2810,Customer_2810,Female,41,New York,Midwest,2024-10-27,Gold,1,398.55,4.9
+C-2593,Customer_2593,Female,33,New York,Northeast,2024-10-23,Bronze,9,197.31,3.5
+C-3091,Customer_3091,Female,19,Miami,West,2024-08-26,Gold,4,191.97,3.6
+C-2502,Customer_2502,Female,34,Chicago,Midwest,2024-11-07,Gold,3,405.47,4.2
+C-2539,Customer_2539,Female,27,Los Angeles,Midwest,2024-12-01,Gold,7,247.97,4.0
+C-3020,Customer_3020,Female,36,Chicago,South,2024-11-28,Bronze,8,512.8,3.7
+C-2729,Customer_2729,Female,31,Los Angeles,Northeast,2024-02-21,Gold,9,68.34,3.4
+C-2582,Customer_2582,Male,45,Seattle,Midwest,2024-11-03,Bronze,6,215.71,3.9
+C-2344,Customer_2344,Female,24,New York,South,2024-03-18,Platinum,3,94.7,3.9
+C-2997,Customer_2997,Female,35,New York,Northeast,2024-05-24,Gold,8,369.17,4.9
+C-2936,Customer_2936,Non-Binary,22,Los Angeles,South,2024-11-18,Basic,2,271.6,3.6
+C-2294,Customer_2294,Male,28,Houston,Midwest,2024-04-29,Silver,7,362.68,5.0
+C-2365,Customer_2365,Female,52,New York,Northeast,2024-03-26,Silver,9,220.92,4.5
+C-3157,Customer_3157,Female,19,New York,Northeast,2024-11-08,Silver,2,136.55,2.4
+C-2660,Customer_2660,Male,33,Los Angeles,South,2024-03-07,Silver,9,456.6,3.9
+C-2015,Customer_2015,Non-Binary,39,Los Angeles,West,2024-07-08,Silver,9,138.81,3.6
+C-2687,Customer_2687,Female,36,Los Angeles,West,2024-02-11,Gold,4,597.64,3.8
+C-2087,Customer_2087,Male,45,Los Angeles,West,2024-09-20,Silver,1,173.4,1.9
+C-2371,Customer_2371,Male,47,Los Angeles,West,2024-04-23,Silver,6,506.78,4.3
+C-2166,Customer_2166,Male,31,Los Angeles,Midwest,2024-07-16,Gold,7,266.54,5.0
+C-2132,Customer_2132,Female,29,Miami,South,2024-07-08,Platinum,9,309.4,2.9
+C-2336,Customer_2336,Female,34,Los Angeles,South,2024-06-26,Platinum,9,469.8,3.1
+C-2060,Customer_2060,Non-Binary,46,New York,South,2024-11-01,Gold,6,176.3,4.2
+C-2710,Customer_2710,Female,44,Houston,Midwest,2024-06-23,Silver,2,521.72,4.0
+C-2952,Customer_2952,Female,46,Miami,South,2024-10-30,Gold,5,558.7,2.8
+C-2355,Customer_2355,Female,29,Chicago,West,2024-01-09,Gold,3,104.29,3.8
+C-2781,Customer_2781,Female,39,Houston,Northeast,2024-03-22,Silver,1,290.32,5.0
+C-2425,Customer_2425,Female,44,Houston,Northeast,2024-07-28,Gold,4,245.46,3.8
+C-2293,Customer_2293,Female,39,Houston,Northeast,2024-10-06,Silver,7,69.73,3.8
+C-2042,Customer_2042,Female,42,New York,Midwest,2024-07-04,Silver,9,94.68,3.2
+C-3094,Customer_3094,Non-Binary,38,Miami,Midwest,2024-04-08,Bronze,2,131.53,2.7
+C-2330,Customer_2330,Female,28,Seattle,Midwest,2024-04-16,Gold,5,201.6,4.0
+C-2615,Customer_2615,Male,36,New York,West,2024-09-22,Gold,5,257.45,2.0
+C-2430,Customer_2430,Female,38,New York,Midwest,2024-07-14,Gold,1,597.64,4.0
+C-2080,Customer_2080,Male,35,Seattle,South,2024-05-06,Silver,2,244.0,4.5
+C-2694,Customer_2694,Female,36,Miami,South,2024-04-08,Bronze,2,250.14,3.6
+C-2029,Customer_2029,Male,43,New York,Northeast,2024-02-03,Platinum,8,97.09,4.7
+C-2708,Customer_2708,Female,39,New York,South,2024-01-11,Gold,9,597.64,3.9
+C-2893,Customer_2893,Male,51,New York,Northeast,2024-04-06,Basic,8,357.94,3.8
+C-2987,Customer_2987,Female,36,Miami,West,2024-09-01,Platinum,3,202.04,3.8
+C-2961,Customer_2961,Female,34,Los Angeles,Northeast,2024-12-25,Platinum,2,214.2,3.6
+C-2891,Customer_2891,Male,52,Seattle,West,2024-01-16,Gold,7,597.64,4.2
+C-2255,Customer_2255,Male,44,Los Angeles,West,2024-02-29,Gold,1,84.59,3.8
+C-2161,Customer_2161,Male,21,New York,Northeast,2024-07-23,Gold,7,408.7,3.9
+C-2459,Customer_2459,Male,38,Los Angeles,West,2024-12-07,Bronze,5,218.3,5.0
+C-2384,Customer_2384,Female,21,Los Angeles,South,2024-05-27,Silver,3,254.7,3.5
+C-2314,Customer_2314,Female,31,Houston,Midwest,2024-04-05,Gold,7,153.39,3.8
+C-2085,Customer_2085,Male,36,Houston,Northeast,2024-12-08,Bronze,3,383.51,4.9
+C-2575,Customer_2575,Female,46,New York,West,2024-09-12,Platinum,1,178.17,3.9
+C-2763,Customer_2763,Female,47,Houston,West,2024-03-03,Gold,6,111.59,2.3
+C-2137,Customer_2137,Male,61,Houston,Northeast,2024-10-29,Bronze,8,331.05,3.3
+C-2112,Customer_2112,Male,38,Houston,South,2024-01-01,Platinum,9,263.8,3.9
+C-2195,Customer_2195,Female,21,Miami,West,2024-04-05,Silver,9,227.09,3.4
+C-2853,Customer_2853,Male,24,Miami,Northeast,2024-02-06,Platinum,9,322.76,3.3
+C-2179,Customer_2179,Female,29,Chicago,West,2024-05-23,Gold,6,415.76,3.1
+C-2556,Customer_2556,Male,27,Los Angeles,South,2024-06-09,Silver,1,385.1,3.8
+C-2724,Customer_2724,Male,45,Chicago,South,2024-12-19,Gold,8,337.4,5.0
+C-2860,Customer_2860,Female,53,Miami,South,2024-05-21,Silver,3,401.1,2.8
+C-2497,Customer_2497,Male,47,New York,Northeast,2024-07-15,Platinum,8,127.82,4.1
+C-3185,Customer_3185,Male,51,Miami,Northeast,2024-03-07,Silver,6,474.94,3.7
+C-2806,Customer_2806,Male,23,Chicago,Midwest,2024-01-02,Platinum,5,286.67,3.2
+C-2130,Customer_2130,Non-Binary,59,Miami,Midwest,2024-07-28,Silver,1,387.06,1.9
+C-2716,Customer_2716,Male,18,New York,South,2024-01-26,Bronze,9,164.3,3.4
+C-2338,Customer_2338,Male,52,Houston,Midwest,2024-01-27,Gold,9,146.6,3.8
+C-2609,Customer_2609,Female,39,New York,Northeast,2024-11-12,Basic,2,199.0,3.2
+C-2125,Customer_2125,Male,38,Chicago,Northeast,2024-02-13,Gold,1,317.68,2.8
+C-2196,Customer_2196,Male,52,Houston,South,2024-07-07,Bronze,4,111.7,4.3
+C-2227,Customer_2227,Male,51,Houston,West,2024-11-05,Bronze,6,269.33,4.6
+C-2690,Customer_2690,Female,40,Los Angeles,Midwest,2024-03-07,Basic,6,154.67,5.0
+C-2269,Customer_2269,Female,33,Houston,Northeast,2024-05-06,Platinum,3,150.97,4.0
+C-2153,Customer_2153,Female,39,New York,Northeast,2024-05-12,Platinum,8,597.64,3.4
+C-2910,Customer_2910,Female,41,Miami,Midwest,2024-10-21,Basic,7,169.44,2.9
+C-2585,Customer_2585,Female,55,Miami,Northeast,2024-05-18,Gold,6,254.4,3.8
+C-2971,Customer_2971,Female,39,New York,West,2024-03-30,Gold,8,169.46,3.8
+C-2104,Customer_2104,Male,42,New York,South,2024-08-24,Silver,3,160.7,3.7
+C-2594,Customer_2594,Non-Binary,36,New York,Midwest,2024-07-22,Gold,7,90.77,4.8
+C-3134,Customer_3134,Female,39,Miami,Midwest,2024-11-18,Platinum,1,75.33,4.1
+C-2787,Customer_2787,Male,27,Miami,Midwest,2024-11-20,Gold,6,186.95,3.6
+C-2720,Customer_2720,Female,27,Miami,South,2024-12-12,Basic,1,256.5,3.1
+C-2885,Customer_2885,Female,48,Seattle,Northeast,2024-08-22,Gold,9,68.5,4.5
+C-2777,Customer_2777,Female,51,New York,Northeast,2024-11-18,Bronze,5,117.03,3.8
+C-2969,Customer_2969,Female,39,Los Angeles,Northeast,2024-04-21,Platinum,5,256.55,3.3
+C-2895,Customer_2895,Female,55,Seattle,West,2024-06-03,Silver,5,252.71,3.6
+C-2228,Customer_2228,Female,27,New York,South,2024-07-17,Bronze,5,202.9,4.8
+C-3156,Customer_3156,Non-Binary,27,Chicago,South,2024-08-19,Gold,8,309.4,4.1
+C-2302,Customer_2302,Female,43,Miami,Midwest,2024-10-30,Platinum,5,39.11,2.1
+C-2855,Customer_2855,Male,51,Los Angeles,West,2024-02-09,Basic,8,260.97,2.9
+C-2276,Customer_2276,Male,44,Seattle,South,2024-04-26,Gold,9,508.9,4.3
+C-2127,Customer_2127,Female,32,New York,West,2024-07-24,Gold,5,312.46,3.8
+C-2406,Customer_2406,Female,41,Chicago,Midwest,2024-07-17,Platinum,8,337.23,4.1
+C-2776,Customer_2776,Female,30,Chicago,South,2024-03-30,Silver,6,323.1,4.7
+C-2712,Customer_2712,Male,29,Seattle,South,2024-08-28,Gold,9,333.9,3.4
+C-2684,Customer_2684,Non-Binary,43,New York,South,2024-09-25,Gold,2,151.0,4.9
+C-2750,Customer_2750,Female,22,New York,Midwest,2024-08-24,Basic,3,262.44,4.7
+C-3159,Customer_3159,Female,32,Chicago,West,2024-08-05,Gold,5,488.34,4.4
+C-2037,Customer_2037,Female,25,Houston,Northeast,2024-10-04,Platinum,8,106.91,3.5
+C-2140,Customer_2140,Female,44,New York,South,2024-10-25,Platinum,8,80.8,3.7
+C-2304,Customer_2304,Male,46,Chicago,South,2024-05-13,Platinum,6,349.0,5.0
+C-2268,Customer_2268,Female,29,Miami,South,2024-10-12,Silver,8,248.7,4.3
+C-2835,Customer_2835,Female,33,Los Angeles,West,2024-10-16,Silver,8,449.03,3.8
+C-2534,Customer_2534,Female,48,Miami,Midwest,2024-07-10,Platinum,5,352.28,4.8
+C-2546,Customer_2546,Female,26,Chicago,Midwest,2024-06-25,Silver,3,76.35,2.3
+C-2213,Customer_2213,Male,52,Los Angeles,Northeast,2024-11-01,Gold,8,461.34,3.0
+C-2897,Customer_2897,Female,30,Los Angeles,Northeast,2024-03-07,Silver,6,263.07,3.8
+C-2469,Customer_2469,Female,28,Chicago,Northeast,2024-05-03,Platinum,8,164.14,4.8
+C-2199,Customer_2199,Female,58,Miami,West,2024-05-23,Bronze,6,94.98,4.0
+C-3061,Customer_3061,Non-Binary,22,New York,Northeast,2024-10-23,Gold,1,174.73,5.0
+C-2868,Customer_2868,Female,25,Miami,South,2024-04-24,Silver,5,143.9,5.0
+C-2673,Customer_2673,Female,41,New York,Northeast,2024-05-13,Platinum,3,146.83,3.5
+C-2917,Customer_2917,Male,36,Los Angeles,Northeast,2024-01-06,Bronze,1,271.8,4.4
+C-2528,Customer_2528,Female,46,Los Angeles,South,2024-10-11,Gold,1,131.0,4.1
+C-2676,Customer_2676,Male,29,Houston,South,2024-10-13,Silver,9,193.8,3.4
+C-3087,Customer_3087,Male,49,Chicago,West,2024-11-30,Bronze,5,174.72,5.0
+C-2242,Customer_2242,Male,49,Chicago,Midwest,2024-03-21,Basic,6,464.74,4.5
+C-2343,Customer_2343,Female,31,Los Angeles,West,2024-04-21,Platinum,4,580.16,3.9
+C-2550,Customer_2550,Male,46,New York,Midwest,2024-02-23,Platinum,6,273.04,3.4
+C-2387,Customer_2387,Female,28,Chicago,Midwest,2024-08-25,Gold,4,537.67,3.9
+C-3138,Customer_3138,Female,46,New York,Midwest,2024-09-17,Gold,3,117.81,5.0
+C-2967,Customer_2967,Female,23,Miami,West,2024-08-27,Basic,2,196.05,3.2
+C-2207,Customer_2207,Female,42,Houston,West,2024-06-11,Silver,4,159.23,3.6
+C-2296,Customer_2296,Female,24,Chicago,South,2024-03-03,Bronze,6,95.9,3.9
+C-2696,Customer_2696,Female,27,Chicago,South,2024-07-24,Gold,1,213.7,4.7
+C-3072,Customer_3072,Female,36,Chicago,South,2024-01-14,Platinum,4,207.1,3.9
+C-2074,Customer_2074,Female,40,Seattle,Midwest,2024-08-12,Silver,7,373.66,3.8
+C-2606,Customer_2606,Female,36,Miami,Midwest,2024-05-09,Bronze,1,357.34,5.0
+C-2105,Customer_2105,Male,28,Chicago,Northeast,2024-04-08,Gold,1,107.59,4.1
+C-3016,Customer_3016,Female,31,Los Angeles,South,2024-01-23,Gold,4,395.9,3.6
+C-3038,Customer_3038,Male,34,Seattle,Midwest,2024-10-24,Bronze,8,445.7,4.0
+C-3121,Customer_3121,Female,23,New York,Midwest,2024-07-27,Gold,2,164.31,3.3
+C-2017,Customer_2017,Female,43,New York,Northeast,2024-08-29,Bronze,5,270.89,3.8
+C-2092,Customer_2092,Female,31,New York,South,2024-05-28,Gold,2,479.2,4.8
+C-2089,Customer_2089,Male,45,Seattle,Northeast,2024-04-24,Silver,3,425.57,3.1
+C-3071,Customer_3071,Male,36,Houston,West,2024-11-01,Silver,2,552.44,3.8
+C-2909,Customer_2909,Female,21,New York,Northeast,2024-04-07,Gold,6,165.16,5.0
+C-2718,Customer_2718,Female,44,Seattle,Midwest,2024-03-09,Silver,5,139.04,4.9
+C-2103,Customer_2103,Male,40,Chicago,Midwest,2024-04-15,Platinum,2,198.76,3.8
+C-2239,Customer_2239,Female,35,Los Angeles,West,2024-09-27,Platinum,3,248.68,5.0
+C-2069,Customer_2069,Female,42,Chicago,Northeast,2024-07-04,Platinum,4,362.37,2.7
+C-2943,Customer_2943,Female,42,New York,West,2024-07-28,Bronze,7,230.27,3.4
+C-2247,Customer_2247,Female,24,Miami,West,2024-09-17,Platinum,1,269.21,3.5
+C-2939,Customer_2939,Male,37,New York,West,2024-08-29,Gold,4,140.61,4.8
+C-3105,Customer_3105,Female,22,New York,West,2024-01-16,Silver,1,256.03,3.8
+C-2158,Customer_2158,Female,35,Chicago,Midwest,2024-03-27,Platinum,5,277.01,3.0
+C-2480,Customer_2480,Female,36,Miami,South,2024-12-30,Platinum,4,383.4,3.8
+C-2646,Customer_2646,Non-Binary,44,Miami,Midwest,2024-08-29,Gold,2,116.88,2.6
+C-2006,Customer_2006,Female,40,Houston,Midwest,2024-06-21,Gold,7,447.29,4.5
+C-3112,Customer_3112,Female,36,Miami,South,2024-06-16,Basic,1,563.0,3.8
+C-2872,Customer_2872,Male,33,Houston,South,2024-10-29,Bronze,5,127.2,3.6
+C-2966,Customer_2966,Non-Binary,46,Houston,Midwest,2024-01-06,Platinum,7,209.57,3.7
+C-2019,Customer_2019,Male,27,Houston,West,2024-02-12,Silver,5,312.96,2.9
+C-3034,Customer_3034,Non-Binary,33,New York,Midwest,2024-01-12,Gold,6,168.4,3.6
+C-2122,Customer_2122,Male,31,Miami,Midwest,2024-10-11,Gold,9,163.01,5.0
+C-2947,Customer_2947,Female,38,New York,West,2024-08-18,Gold,7,82.62,2.4
+C-2662,Customer_2662,Male,44,New York,Midwest,2024-05-29,Gold,6,462.17,4.0
+C-3074,Customer_3074,Male,33,Miami,Midwest,2024-10-20,Platinum,8,162.21,4.0
+C-2275,Customer_2275,Male,54,New York,West,2024-09-27,Gold,7,343.69,4.9
+C-2434,Customer_2434,Male,44,New York,Midwest,2024-06-18,Silver,7,174.61,2.7
+C-2812,Customer_2812,Female,24,New York,South,2024-01-31,Bronze,3,229.8,5.0
+C-3182,Customer_3182,Female,35,Houston,Midwest,2024-06-19,Gold,7,350.49,5.0
+C-3160,Customer_3160,Male,26,Seattle,Midwest,2024-01-12,Bronze,4,232.9,2.4
+C-2182,Customer_2182,Male,26,New York,Midwest,2024-07-22,Basic,5,220.06,4.4
+C-2185,Customer_2185,Female,52,Miami,Northeast,2024-12-24,Bronze,3,75.81,3.8
+C-2407,Customer_2407,Female,25,Houston,West,2024-01-15,Gold,1,39.92,4.1
+C-2521,Customer_2521,Male,33,Los Angeles,Northeast,2024-02-08,Bronze,1,45.88,4.4
+C-3004,Customer_3004,Non-Binary,58,Chicago,South,2024-08-18,Bronze,4,213.7,3.8
+C-2381,Customer_2381,Male,36,Los Angeles,Northeast,2024-03-21,Gold,3,166.25,3.5
+C-2079,Customer_2079,Female,37,Seattle,West,2024-11-12,Gold,3,254.28,5.0
+C-3010,Customer_3010,Female,37,Miami,Midwest,2024-05-05,Bronze,5,325.9,3.0
+C-2045,Customer_2045,Male,21,Houston,Northeast,2024-03-23,Silver,3,434.55,3.1
+C-2608,Customer_2608,Female,38,New York,South,2024-07-17,Bronze,2,88.4,2.8
+C-3089,Customer_3089,Female,36,Houston,Northeast,2024-10-19,Basic,2,375.22,5.0
+C-3077,Customer_3077,Non-Binary,36,Los Angeles,Northeast,2024-01-12,Platinum,3,597.64,4.5
+C-2959,Customer_2959,Male,32,Miami,West,2024-10-19,Platinum,3,114.8,3.2
+C-2560,Customer_2560,Male,40,Chicago,South,2024-06-17,Bronze,2,400.2,4.3
+C-2847,Customer_2847,Male,36,Miami,West,2024-04-13,Silver,2,271.54,3.7
+C-2691,Customer_2691,Female,36,New York,West,2024-05-15,Gold,5,41.18,2.8
+C-3193,Customer_3193,Male,56,New York,Northeast,2024-05-21,Platinum,4,161.81,3.2
+C-3146,Customer_3146,Female,41,Chicago,Midwest,2024-02-10,Gold,4,136.07,3.7
+C-2437,Customer_2437,Non-Binary,45,Houston,Northeast,2024-03-24,Gold,5,352.72,3.4
+C-2491,Customer_2491,Female,42,Los Angeles,West,2024-09-20,Silver,7,310.8,4.5
+C-3127,Customer_3127,Female,29,Miami,West,2024-02-11,Gold,7,187.86,4.5
+C-2070,Customer_2070,Male,24,New York,Midwest,2024-11-22,Silver,5,259.77,3.6
+C-2809,Customer_2809,Female,30,Houston,Northeast,2024-11-29,Gold,7,141.63,3.8
+C-2012,Customer_2012,Male,31,New York,South,2024-04-06,Bronze,9,307.7,3.6
+C-2145,Customer_2145,Female,49,Los Angeles,Northeast,2024-02-14,Gold,2,238.11,3.4
+C-2918,Customer_2918,Female,34,New York,Midwest,2024-04-14,Basic,1,284.17,3.8
+C-2640,Customer_2640,Female,42,Los Angeles,South,2024-11-09,Silver,1,266.9,2.3
+C-2177,Customer_2177,Female,31,New York,Northeast,2024-01-25,Silver,2,300.05,4.3
+C-2995,Customer_2995,Male,36,Chicago,West,2024-08-19,Bronze,6,512.29,4.7
+C-2441,Customer_2441,Female,45,Los Angeles,Northeast,2024-01-04,Platinum,2,322.97,3.8
+C-2522,Customer_2522,Female,34,Houston,Midwest,2024-11-18,Gold,1,294.72,3.2
+C-3005,Customer_3005,Male,30,New York,Northeast,2024-02-14,Gold,3,382.82,5.0
+C-2144,Customer_2144,Non-Binary,36,Houston,South,2024-08-04,Silver,2,217.9,3.2
+C-2754,Customer_2754,Female,38,Seattle,South,2024-11-24,Gold,6,151.37,3.0
+C-2520,Customer_2520,Female,36,New York,South,2024-07-23,Bronze,3,139.2,4.8
+C-2823,Customer_2823,Male,33,Houston,West,2024-05-19,Platinum,3,278.66,4.0
+C-2429,Customer_2429,Male,34,Chicago,Northeast,2024-04-23,Bronze,3,172.51,4.3
+C-2613,Customer_2613,Non-Binary,44,Miami,Northeast,2024-10-03,Gold,4,190.48,4.3
+C-3033,Customer_3033,Male,42,Chicago,Northeast,2024-02-10,Platinum,5,451.49,3.5
+C-2157,Customer_2157,Male,36,New York,Northeast,2024-07-24,Gold,7,266.49,3.6
+C-2462,Customer_2462,Male,43,Houston,Midwest,2024-11-06,Gold,9,228.75,2.9
+C-2577,Customer_2577,Female,27,Houston,Northeast,2024-03-05,Bronze,5,132.86,5.0
+C-2256,Customer_2256,Female,50,Miami,South,2024-09-22,Platinum,5,156.7,4.2
+C-2980,Customer_2980,Female,48,Los Angeles,South,2024-07-01,Gold,6,215.4,4.6
+C-3007,Customer_3007,Female,60,Los Angeles,South,2024-04-06,Platinum,1,370.85,4.3
+C-2561,Customer_2561,Female,46,Los Angeles,Northeast,2024-08-02,Platinum,4,81.23,3.8
+C-2209,Customer_2209,Female,24,New York,Northeast,2024-12-15,Bronze,2,243.86,2.7
+C-2911,Customer_2911,Non-Binary,30,New York,Northeast,2024-01-31,Platinum,2,499.4,5.0
+C-2002,Customer_2002,Female,39,Houston,Midwest,2024-10-10,Gold,8,396.25,4.5
+C-2270,Customer_2270,Male,39,Seattle,Midwest,2024-04-27,Bronze,6,197.86,4.0
+C-2266,Customer_2266,Male,21,Houston,Midwest,2024-09-23,Gold,1,184.81,3.4
+C-2915,Customer_2915,Female,25,Chicago,West,2024-09-09,Gold,2,256.88,3.6
+C-2231,Customer_2231,Female,33,New York,West,2024-10-23,Silver,8,245.97,3.1
+C-2865,Customer_2865,Female,39,Miami,Northeast,2024-01-03,Bronze,8,228.32,3.9
+C-3067,Customer_3067,Female,41,Los Angeles,West,2024-09-09,Bronze,3,438.26,3.8
+C-3098,Customer_3098,Female,47,New York,Midwest,2024-01-13,Gold,9,256.44,4.5
+C-2399,Customer_2399,Male,25,Chicago,West,2024-12-07,Platinum,4,357.1,3.5
+C-2046,Customer_2046,Female,43,New York,West,2024-12-11,Platinum,7,597.64,2.8
+C-2162,Customer_2162,Male,35,Houston,Midwest,2024-12-24,Bronze,2,157.54,3.5
+C-2992,Customer_2992,Male,33,Houston,South,2024-10-31,Bronze,2,174.0,3.5
+C-2630,Customer_2630,Male,31,Seattle,Midwest,2024-01-25,Silver,5,155.68,4.4
+C-2289,Customer_2289,Female,31,Chicago,Northeast,2024-11-10,Gold,4,209.72,5.0
+C-3060,Customer_3060,Male,25,Seattle,South,2024-06-22,Bronze,1,251.8,3.0
+C-2576,Customer_2576,Male,25,Los Angeles,South,2024-06-10,Gold,4,522.4,4.7
+C-2851,Customer_2851,Female,27,Houston,West,2024-04-08,Gold,2,100.39,3.9
+C-2912,Customer_2912,Female,36,Miami,South,2024-10-05,Silver,9,284.7,5.0
+C-3114,Customer_3114,Male,31,Miami,Midwest,2024-03-13,Platinum,1,345.18,3.6
+C-2933,Customer_2933,Female,25,Seattle,Northeast,2024-04-19,Platinum,5,261.56,5.0
+C-3101,Customer_3101,Male,37,New York,Northeast,2024-02-21,Platinum,3,244.2,3.0
+C-2248,Customer_2248,Female,30,New York,South,2024-07-06,Platinum,5,335.2,4.1
+C-2477,Customer_2477,Male,37,Houston,Northeast,2024-10-14,Bronze,1,301.3,4.0
+C-2086,Customer_2086,Male,23,Chicago,Midwest,2024-12-25,Gold,4,187.84,3.6
+C-2470,Customer_2470,Male,22,New York,Midwest,2024-09-24,Gold,3,124.18,4.3
+C-2226,Customer_2226,Non-Binary,28,Miami,Midwest,2024-05-02,Bronze,8,145.17,4.3
+C-2775,Customer_2775,Female,32,New York,West,2024-06-07,Bronze,4,104.01,4.4
+C-2332,Customer_2332,Female,51,Miami,South,2024-03-06,Basic,3,282.6,5.0
+C-2234,Customer_2234,Female,42,Chicago,Midwest,2024-02-24,Gold,9,216.32,3.2
+C-2589,Customer_2589,Non-Binary,50,Seattle,Midwest,2024-02-03,Gold,9,597.64,4.4
+C-2476,Customer_2476,Female,35,New York,South,2024-03-25,Gold,2,409.1,4.8
+C-2600,Customer_2600,Male,40,Los Angeles,South,2024-07-10,Basic,4,420.2,2.9
+C-2422,Customer_2422,Female,46,Houston,Midwest,2024-07-26,Bronze,2,90.36,2.7
+C-2183,Customer_2183,Male,33,Houston,West,2024-12-01,Basic,1,419.45,3.5
+C-2989,Customer_2989,Male,20,Chicago,Northeast,2024-05-02,Silver,6,121.67,3.7
+C-3001,Customer_3001,Non-Binary,35,New York,Northeast,2024-08-26,Bronze,8,110.86,4.1
+C-3153,Customer_3153,Male,35,Los Angeles,Northeast,2024-01-27,Gold,8,245.1,4.2
+C-3030,Customer_3030,Female,28,Los Angeles,Midwest,2024-01-01,Bronze,1,388.68,3.8
+C-2530,Customer_2530,Male,36,Chicago,Midwest,2024-11-16,Silver,6,378.91,3.4
+C-2487,Customer_2487,Female,30,Houston,West,2024-08-11,Bronze,9,154.63,4.2
+C-2498,Customer_2498,Male,35,Seattle,Midwest,2024-09-17,Basic,2,177.78,3.9
+C-2107,Customer_2107,Female,50,New York,West,2024-08-06,Bronze,9,84.61,3.2
+C-2444,Customer_2444,Male,27,Los Angeles,South,2024-05-28,Platinum,8,220.7,4.5
+C-2647,Customer_2647,Female,51,Los Angeles,West,2024-11-29,Silver,1,448.6,3.7
+C-3037,Customer_3037,Female,29,Los Angeles,Northeast,2024-03-03,Gold,7,182.93,3.4
+C-2727,Customer_2727,Female,36,Houston,West,2024-01-23,Gold,3,120.97,4.2
+C-2191,Customer_2191,Female,41,Miami,West,2024-01-16,Platinum,4,269.44,5.0
+C-2283,Customer_2283,Female,28,Houston,West,2024-06-25,Bronze,8,330.69,4.3
+C-2030,Customer_2030,Non-Binary,24,New York,Midwest,2024-06-28,Gold,7,231.1,5.0
+C-3002,Customer_3002,Female,35,Chicago,Midwest,2024-09-10,Gold,9,275.45,4.1
+C-2101,Customer_2101,Male,29,Chicago,Northeast,2024-06-14,Bronze,4,286.45,4.0
+C-2198,Customer_2198,Female,36,Seattle,Midwest,2024-10-03,Gold,9,185.23,3.1
+C-2496,Customer_2496,Male,43,New York,South,2024-02-01,Bronze,3,95.8,4.3
+C-2648,Customer_2648,Male,62,Chicago,South,2024-11-13,Platinum,3,303.2,4.3
+C-2988,Customer_2988,Female,52,New York,South,2024-11-19,Silver,8,331.7,3.2
+C-2711,Customer_2711,Female,49,Seattle,West,2024-09-18,Silver,9,196.0,3.7
+C-2374,Customer_2374,Female,36,Los Angeles,Midwest,2024-06-15,Bronze,8,258.56,4.1
+C-2679,Customer_2679,Female,37,New York,West,2024-05-15,Bronze,6,381.57,2.9
+C-2567,Customer_2567,Female,35,Los Angeles,West,2024-04-21,Silver,5,128.41,4.7
+C-2848,Customer_2848,Female,48,Chicago,South,2024-07-11,Bronze,1,208.4,3.8
+C-2461,Customer_2461,Female,26,Miami,Northeast,2024-07-10,Gold,9,184.71,4.3
+C-2040,Customer_2040,Male,40,New York,South,2024-01-16,Platinum,5,176.0,4.9
+C-2435,Customer_2435,Male,46,Houston,West,2024-12-14,Platinum,1,210.17,5.0
+C-2974,Customer_2974,Female,30,Los Angeles,Midwest,2024-08-20,Platinum,8,224.73,3.3
+C-3008,Customer_3008,Male,30,Seattle,South,2024-02-15,Gold,7,214.9,3.8
+C-2457,Customer_2457,Male,34,Seattle,Northeast,2024-12-13,Silver,8,142.56,4.0
+C-2261,Customer_2261,Male,36,New York,Northeast,2024-04-12,Platinum,1,209.01,3.6
+C-2036,Customer_2036,Non-Binary,59,New York,South,2024-11-07,Silver,1,302.3,2.9
+C-2828,Customer_2828,Male,24,Los Angeles,South,2024-07-29,Gold,9,175.4,4.2
+C-2310,Customer_2310,Non-Binary,24,Houston,Midwest,2024-06-26,Bronze,8,178.9,3.8
+C-2277,Customer_2277,Male,36,New York,Northeast,2024-07-12,Basic,8,121.88,4.4
+C-2637,Customer_2637,Female,36,Miami,Northeast,2024-10-17,Bronze,1,358.59,5.0
+C-2655,Customer_2655,Female,42,Chicago,West,2024-10-13,Platinum,7,281.19,4.0
+C-2623,Customer_2623,Female,38,Miami,West,2024-12-13,Platinum,9,270.43,4.3
+C-2394,Customer_2394,Male,44,New York,Midwest,2024-06-16,Gold,2,271.5,4.8
+C-2108,Customer_2108,Female,36,New York,South,2024-03-15,Silver,9,370.1,5.0
+C-2350,Customer_2350,Female,38,Houston,Midwest,2024-01-04,Platinum,7,216.74,3.8
+C-2525,Customer_2525,Female,49,Chicago,Northeast,2024-03-13,Bronze,2,319.73,3.8
+C-2785,Customer_2785,Female,58,Los Angeles,Northeast,2024-06-14,Gold,2,182.47,3.5
+C-2048,Customer_2048,Male,40,Chicago,South,2024-12-15,Gold,8,430.7,3.7
+C-2204,Customer_2204,Male,26,Chicago,South,2024-02-06,Silver,2,223.3,3.5
+C-2022,Customer_2022,Female,28,Los Angeles,Midwest,2024-10-25,Gold,4,172.54,3.5
+C-2403,Customer_2403,Female,36,Seattle,West,2024-01-09,Bronze,9,241.69,5.0
+C-3108,Customer_3108,Non-Binary,43,Chicago,South,2024-12-12,Platinum,2,107.3,2.5
+C-3155,Customer_3155,Male,27,Chicago,West,2024-10-11,Platinum,4,186.19,2.4
+C-2990,Customer_2990,Male,23,Chicago,Midwest,2024-08-06,Gold,3,365.13,3.7
+C-2742,Customer_2742,Male,42,Chicago,Midwest,2024-08-14,Gold,3,125.43,3.8
+C-3148,Customer_3148,Female,23,New York,South,2024-11-20,Gold,1,124.7,4.5
+C-2034,Customer_2034,Female,44,Miami,Midwest,2024-02-17,Platinum,5,126.2,3.3
+C-2788,Customer_2788,Female,54,New York,South,2024-09-20,Silver,6,95.7,3.4
+C-2924,Customer_2924,Non-Binary,36,Houston,South,2024-04-03,Silver,4,264.2,4.0
+C-3044,Customer_3044,Female,37,New York,South,2024-11-18,Platinum,7,7.8,3.9
+C-3189,Customer_3189,Female,46,Houston,Northeast,2024-04-20,Platinum,6,447.95,3.8
+C-2580,Customer_2580,Male,28,Houston,South,2024-12-23,Bronze,7,280.1,4.3
+C-2482,Customer_2482,Female,41,Seattle,Midwest,2024-05-23,Platinum,6,251.34,3.8
+C-2932,Customer_2932,Male,21,Houston,South,2024-09-13,Silver,5,123.2,3.6
+C-2357,Customer_2357,Male,23,Chicago,Northeast,2024-03-27,Silver,8,597.64,3.9
+C-2760,Customer_2760,Female,33,New York,South,2024-03-30,Bronze,7,389.4,3.8
+C-2093,Customer_2093,Male,35,Houston,Northeast,2024-04-29,Platinum,8,70.14,4.8
+C-3176,Customer_3176,Male,65,New York,South,2024-04-18,Silver,9,128.2,3.0
+C-2804,Customer_2804,Female,36,Los Angeles,South,2024-05-02,Basic,2,141.7,4.4
+C-2746,Customer_2746,Female,36,Houston,Midwest,2024-01-28,Gold,9,172.48,5.0
+C-2280,Customer_2280,Female,41,New York,South,2024-12-26,Platinum,7,95.7,3.4
+C-2765,Customer_2765,Male,21,New York,Northeast,2024-03-18,Gold,8,144.14,4.6
+C-2605,Customer_2605,Female,34,Seattle,Northeast,2024-03-03,Bronze,8,148.42,3.5
+C-2401,Customer_2401,Female,51,New York,Northeast,2024-01-15,Gold,8,87.57,3.7
+C-2258,Customer_2258,Non-Binary,27,Seattle,Midwest,2024-09-25,Silver,5,185.08,3.6
+C-2945,Customer_2945,Female,26,Chicago,Northeast,2024-08-04,Silver,8,189.67,3.0
+C-3097,Customer_3097,Male,35,Los Angeles,Northeast,2024-09-26,Platinum,4,346.9,3.5
+C-3162,Customer_3162,Female,52,Los Angeles,Midwest,2024-03-05,Gold,2,189.58,3.4
+C-2495,Customer_2495,Female,36,New York,West,2024-11-20,Bronze,3,104.62,5.0
+C-2773,Customer_2773,Male,59,Seattle,Northeast,2024-04-14,Basic,9,188.91,2.7
+C-2551,Customer_2551,Female,39,Chicago,West,2024-06-13,Bronze,9,233.86,3.7
+C-2202,Customer_2202,Female,36,New York,Midwest,2024-04-13,Gold,2,261.55,4.7
+C-2313,Customer_2313,Male,20,Chicago,Northeast,2024-03-16,Gold,7,224.77,3.6
+C-2291,Customer_2291,Male,36,New York,West,2024-07-01,Gold,4,569.49,4.3
+C-2764,Customer_2764,Non-Binary,36,Chicago,South,2024-12-20,Platinum,6,170.8,3.5
+C-3137,Customer_3137,Male,36,Chicago,Northeast,2024-10-03,Bronze,3,236.94,4.4
+C-2950,Customer_2950,Male,36,Chicago,Midwest,2024-07-16,Basic,5,93.49,4.3
+C-2184,Customer_2184,Female,53,Los Angeles,South,2024-10-07,Gold,5,259.6,5.0
+C-3177,Customer_3177,Male,43,New York,Northeast,2024-08-21,Gold,6,250.59,5.0
+C-3069,Customer_3069,Male,41,Houston,Northeast,2024-08-28,Platinum,7,120.72,4.9
+C-3031,Customer_3031,Non-Binary,31,New York,West,2024-02-25,Platinum,2,179.12,4.7
+C-2251,Customer_2251,Male,40,Los Angeles,West,2024-06-20,Gold,5,333.32,3.8
+C-2824,Customer_2824,Female,40,Los Angeles,South,2024-10-27,Gold,1,110.8,4.7
+C-3100,Customer_3100,Female,26,Seattle,South,2024-03-28,Platinum,5,208.2,5.0
+C-2941,Customer_2941,Female,21,Chicago,South,2024-01-14,Bronze,8,215.36,5.0
+C-2392,Customer_2392,Female,42,Seattle,South,2024-10-10,Silver,3,118.5,4.1
+C-3093,Customer_3093,Male,48,Miami,Northeast,2024-08-15,Silver,6,160.59,2.6
+C-3192,Customer_3192,Non-Binary,40,Los Angeles,South,2024-04-21,Gold,5,159.0,3.3
+C-2905,Customer_2905,Female,43,New York,Northeast,2024-07-26,Gold,9,398.1,2.9
+C-2731,Customer_2731,Male,33,Houston,West,2024-03-16,Silver,7,223.97,4.0
+C-2555,Customer_2555,Female,39,Los Angeles,West,2024-02-01,Silver,8,419.46,3.5
+C-2367,Customer_2367,Female,44,New York,West,2024-06-09,Platinum,9,533.61,4.6
+C-2346,Customer_2346,Female,33,Miami,Midwest,2024-01-05,Gold,6,281.37,4.9
+C-2536,Customer_2536,Male,53,Los Angeles,South,2024-07-12,Gold,1,75.3,2.0
+C-2920,Customer_2920,Male,27,Chicago,South,2024-05-17,Bronze,4,373.7,2.9
+C-2212,Customer_2212,Non-Binary,37,Los Angeles,South,2024-04-08,Basic,2,112.5,2.8
+C-2503,Customer_2503,Male,44,Miami,West,2024-09-24,Basic,1,277.87,3.6
+C-2538,Customer_2538,Female,29,New York,Midwest,2024-11-20,Basic,9,142.5,4.7
+C-2176,Customer_2176,Female,36,New York,South,2024-02-16,Platinum,8,334.6,3.3

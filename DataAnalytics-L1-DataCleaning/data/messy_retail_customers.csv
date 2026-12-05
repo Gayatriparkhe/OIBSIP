@@ -1,0 +1,1239 @@
+Customer_ID,Full_Name,Gender,Age,City,Region,Signup_Date,Membership_Tier,Items_Purchased,Total_Spend,Satisfaction_Score
+C-2370,Customer_2370,Non-Binary,47.0,  Chicago,Midwest,2024/11/08,GOLD ,4.0,USD 262.75,3.6
+C-2284,Customer_2284,unknown,41.0,NEW YORK ,South,"Apr 04, 2024",Bronze,8.0, $85.5 ,5.0
+C-2052,Customer_2052,unknown,21.0,chicago,South,22/02/2024,Platinum,3.0, $227.2 ,
+C-2410,Customer_2410,Male,18.0,NEW YORK ,Midwest,2024/06/08,Basic,8.0,USD 410.77,4.0
+C-2866,Customer_2866,N/A,32.0,  Chicago,Midwest,2024-10-09,Bronze,3.0,USD 462.15,2.3
+C-2035,Customer_2035,unknown,23.0,miami ,West,2024/09/16,GOLD ,9.0,126.56,3.4
+C-2566,Customer_2566,Female,13.0,new york,Midwest,2024-05-09,Platinum,1.0,USD 103.37,2.2
+C-2669,Customer_2669,N/A,36.0,chicago,Northeast,"Dec 29, 2024",bronze,2.0,$128.21,3.2
+C-2359,Customer_2359,MALE,31.0,Houston,West,"May 06, 2024",gold,7.0,191.40,4.5
+C-2587,Customer_2587,Non-Binary,32.0,  Chicago,,14/09/2024,Basic,3.0,444.83,3.6
+C-2413,Customer_2413,unknown,21.0,Seattle,Northeast,02-12-2024,Basic,9.0,$331.50,3.9
+C-2962,Customer_2962,F,28.0,Houston,Midwest,16/08/2024,Gold,4.0,USD 150.68,3.2
+C-2894,Customer_2894,Female,56.0,Miami,Midwest,"Mar 17, 2024",silver,8.0,USD 498.62,2.7
+C-3154,Customer_3154,MALE,48.0,Miami,Midwest,"Feb 08, 2024",silver,5.0,USD 237.31,4.9
+C-2838,Customer_2838,female,40.0,New York,Midwest,01-10-2024,platinum ,8.0,USD 273.96,5.0
+C-3064,Customer_3064,N/A,2.0,  Chicago,South,"Apr 08, 2024",Basic,4.0, $294.1 ,
+C-3124,Customer_3124,Female,19.0,miami ,South,"Dec 11, 2024",GOLD ,4.0, $71.5 ,3.2
+C-2102,Customer_2102,unknown,23.0,NEW YORK ,Midwest,23/11/2024,Gold,1.0,,4.2
+C-3003,Customer_3003,Female,58.0,New York,,11-08-2024,silver,7.0,403.18,3.1
+C-2264,Customer_2264,N/A,26.0,New York,South,"Sep 04, 2024",GOLD ,5.0, $148.2 ,3.2
+C-2692,Customer_2692,M,27.0,new york,South,09/04/2024,bronze,2.0, $293.8 ,5.0
+C-2610,Customer_2610,Female,32.0,new york,Midwest,2024/07/09,Platinum,9.0,USD 253.79,3.8
+C-3198,Customer_3198,female,49.0,los angeles ,Midwest,12-31-2024,GOLD ,2.0,USD 140.98,4.1
+C-2142,Customer_2142,male,29.0,Miami,Midwest,27/10/2024,Platinum,5.0,USD 403.22,3.1
+C-2706,Customer_2706,M,28.0,New York,Midwest,2024-10-16,silver,7.0,USD 114.01,5.0
+C-2701,Customer_2701,M,51.0,Houston,Northeast,2024-11-13,bronze,1.0,$377.54,3.3
+C-2833,Customer_2833,f ,50.0,NEW YORK ,Northeast,05-01-2024,Silver,3.0,$562.15,2.9
+C-2901,Customer_2901,Female,55.0,los angeles ,Northeast,2024-02-08,Silver,9.0,$525.21,4.0
+C-2558,Customer_2558,unknown,47.0,Seattle,Midwest,01-30-2024,silver,8.0,USD 541.01,4.2
+C-2317,Customer_2317,MALE,34.0,chicago,Northeast,15/10/2024,Platinum,3.0,$149.72,2.8
+C-2419,Customer_2419,male,51.0,Seattle,West,"Jan 10, 2024",gold,9.0,35.43,3.8
+C-2504,Customer_2504,F,29.0,Seattle,South,"Nov 28, 2024",platinum ,3.0, $97.7 ,3.3
+C-3158,Customer_3158,Male,57.0,Miami,Midwest,01-30-2024,silver,9.0,USD 284.49,3.4
+C-3070,Customer_3070,MALE,39.0,Houston,Midwest,2024/11/01,Gold,1.0,USD 226.35,3.6
+C-2723,Customer_2723,Male,8.0,miami ,West,07-17-2024,Silver,3.0,187.99,2.6
+C-2719,Customer_2719,M,38.0,Miami,West,"Apr 24, 2024",gold,1.0,79.98,4.3
+C-2529,Customer_2529,female,30.0,Miami,Northeast,"Jun 24, 2024",silver,2.0,$265.04,3.7
+C-2229,Customer_2229,female,55.0,los angeles ,Northeast,"Mar 19, 2024",Bronze,2.0,$438.98,3.7
+C-2592,Customer_2592,male ,37.0,new york,South,11/02/2024,gold,8.0, $111.4 ,4.2
+C-2665,Customer_2665,Female,23.0,Houston,Northeast,2024/05/11,silver,5.0,$244.39,3.9
+C-2509,Customer_2509,male,32.0,Houston,Northeast,"Apr 20, 2024",silver,8.0,$202.60,
+C-2511,Customer_2511,M,19.0,Seattle,West,2024-02-20,gold,2.0,261.34,3.9
+C-2114,Customer_2114,unknown,42.0,New York,Midwest,"Dec 08, 2024",Silver,2.0,USD 329.16,2.2
+C-2110,Customer_2110,F,35.0,  Chicago,Midwest,2024/08/14,Silver,4.0,USD 204.91,4.8
+C-3187,Customer_3187,MALE,40.0,NEW YORK ,West,07/03/2024,Bronze,9.0,333.59,3.1
+C-2171,Customer_2171,Female,17.0,Los Angeles,West,2024-11-23,bronze,4.0,397.30,4.1
+C-2129,Customer_2129,MALE,,Los Angeles,Northeast,"Oct 04, 2024",Silver,4.0,$423.14,
+C-2208,Customer_2208,MALE,22.0,Miami,South,08-22-2024,gold,9.0, $134.3 ,3.7
+C-2364,Customer_2364,N/A,39.0,NEW YORK ,South,"Apr 20, 2024",Basic,6.0, $162.9 ,4.4
+C-2028,Customer_2028,M,38.0,Houston,South,01-29-2024,platinum ,9.0, $138.6 ,4.7
+C-3139,Customer_3139,f ,32.0,Houston,West,"Aug 05, 2024",platinum ,4.0,348.36,3.1
+C-2458,Customer_2458,F,39.0,miami ,Midwest,04-28-2024,GOLD ,9.0,USD 232.10,3.6
+C-2916,Customer_2916,f ,29.0,New York,South,2024-09-13,Basic,2.0,,3.1
+C-2273,Customer_2273,Male,13.0,Miami,Northeast,07-04-2024,Platinum,4.0,$150.12,3.4
+C-2688,Customer_2688,unknown,23.0,new york,South,07-14-2024,Gold,6.0, $148.9 ,3.0
+C-2368,Customer_2368,MALE,23.0,HOUSTON,South,02-11-2024,platinum ,2.0, $228.0 ,3.0
+C-2946,Customer_2946,MALE,35.0,new york,Midwest,2024-05-07,bronze,4.0,USD 467.36,1.5
+C-2881,Customer_2881,male ,37.0,Houston,Northeast,2024-08-09,gold,5.0,$310.86,
+C-2398,Customer_2398,Female,,miami ,Midwest,10-05-2024,Basic,9.0,USD 432.95,4.0
+C-2111,Customer_2111,female,32.0,NEW YORK ,West,2024-09-17,Basic,2.0,116.06,4.9
+C-3136,Customer_3136,unknown,46.0,new york,South,2024-03-03,platinum ,4.0, $172.9 ,2.6
+C-2977,Customer_2977,N/A,,Miami,Northeast,12/01/2024,Silver,8.0,$246.92,4.9
+C-2064,Customer_2064,f ,44.0,miami ,South,"Dec 24, 2024",platinum ,5.0, $138.3 ,4.8
+C-3088,Customer_3088,unknown,29.0,HOUSTON,South,07-27-2024,Bronze,9.0, $439.7 ,3.1
+C-2432,Customer_2432,Female,30.0,los angeles ,South,21/03/2024,bronze,2.0, $85.3 ,3.4
+C-2519,Customer_2519,Male,27.0,Houston,West,"May 13, 2024",platinum ,9.0,229.36,3.8
+C-2047,Customer_2047,unknown,19.0,Los Angeles,West,09/10/2024,Silver,8.0,165.08,2.9
+C-3026,Customer_3026,f ,30.0,miami ,Midwest,2024-04-14,Platinum,1.0,USD 301.71,4.0
+C-2390,Customer_2390,f ,40.0,Miami,Midwest,2024/10/05,gold,9.0,USD 588.85,3.6
+C-2206,Customer_2206,f ,40.0,  Chicago,Midwest,2024-07-19,GOLD ,3.0,USD 447.36,3.9
+C-2813,Customer_2813,Female,52.0,miami ,Northeast,12-31-2024,Platinum,6.0,$287.87,3.1
+C-2661,Customer_2661,male ,45.0,  Chicago,Northeast,2024-07-20,silver,3.0,$319.06,2.4
+C-2253,Customer_2253,Female,47.0,HOUSTON,Northeast,03-17-2024,gold,3.0,$331.11,3.9
+C-2658,Customer_2658,M,36.0,los angeles ,Midwest,07-17-2024,Platinum,2.0,USD 309.49,4.0
+C-2489,Customer_2489,unknown,45.0,chicago,Northeast,"Jan 08, 2024",Platinum,8.0,$586.78,3.3
+C-2802,Customer_2802,unknown,,Los Angeles,Midwest,28/08/2024,Gold,4.0,USD 153.71,2.3
+C-2792,Customer_2792,female,43.0,Miami,South,03/08/2024,bronze,4.0, $109.4 ,2.5
+C-2642,Customer_2642,unknown,,HOUSTON,Midwest,23/10/2024,Platinum,6.0,USD 404.27,
+C-2591,Customer_2591,Female,32.0,HOUSTON,West,2024-01-07,silver,6.0,106.24,4.0
+C-2290,Customer_2290,f ,32.0,miami ,Midwest,2024/05/09,Silver,1.0,USD 400.12,3.3
+C-2707,Customer_2707,Female,33.0,new york,West,23/03/2024,Bronze,1.0,157.16,4.6
+C-2960,Customer_2960,Female,26.0,NEW YORK ,South,2024/11/08,silver,8.0, $220.8 ,3.7
+C-2840,Customer_2840,male ,37.0,miami ,South,2024/08/09,Gold,6.0, $162.7 ,
+C-2680,Customer_2680,Female,19.0,HOUSTON,South,2024/07/11,Silver,6.0, $264.2 ,3.3
+C-2190,Customer_2190,N/A,31.0,HOUSTON,Midwest,2024/06/01,Silver,5.0,USD 103.49,5.0
+C-2791,Customer_2791,female,47.0,HOUSTON,West,2024-02-05,silver,6.0,756.66,3.5
+C-2205,Customer_2205,unknown,47.0,  Chicago,Northeast,2024/08/14,GOLD ,9.0,$493.42,4.5
+C-2173,Customer_2173,MALE,44.0,chicago,Northeast,12-21-2024,silver,9.0,$220.36,3.5
+C-2061,Customer_2061,Female,43.0,new york,Northeast,2024-05-27,Bronze,7.0,$318.34,2.6
+C-2796,Customer_2796,MALE,45.0,New York,South,2024-10-11,Silver,5.0, $388.2 ,2.1
+C-2464,Customer_2464,f ,14.0,new york,South,"Sep 16, 2024",Gold,5.0, $107.1 ,3.4
+C-3042,Customer_3042,N/A,22.0,  Chicago,Midwest,30/08/2024,,9.0,USD 249.47,4.0
+C-2147,Customer_2147,unknown,29.0,  Chicago,West,21/11/2024,platinum ,8.0,104.52,3.9
+C-2570,Customer_2570,Male,49.0,los angeles ,Midwest,2024/01/22,Bronze,5.0,USD 122.33,4.7
+C-2595,Customer_2595,Female,23.0,los angeles ,West,2024/09/05,Silver,1.0,220.14,4.5
+C-2783,Customer_2783,F,35.0,Houston,West,11-26-2024,platinum ,9.0,176.41,4.6
+C-2975,Customer_2975,Male,37.0,HOUSTON,West,2024/04/04,Gold,8.0,151.68,4.2
+C-2598,Customer_2598,Non-Binary,32.0,Seattle,Midwest,04-24-2024,Basic,6.0,USD 235.05,5.0
+C-3032,Customer_3032,F,36.0,HOUSTON,South,05/03/2024,Silver,4.0,,3.4
+C-3051,Customer_3051,MALE,21.0,los angeles ,West,2024-06-24,Gold,8.0,72.59,3.6
+C-2541,Customer_2541,f ,30.0,miami ,Northeast,2024-12-18,silver,1.0,$256.23,4.1
+C-2572,Customer_2572,unknown,14.0,chicago,South,08/07/2024,bronze,1.0, $190.6 ,3.5
+C-2689,Customer_2689,Male,43.0,Houston,Northeast,"Feb 25, 2024",platinum ,4.0,$251.96,3.5
+C-3183,Customer_3183,F,33.0,chicago,West,07-09-2024,Silver,2.0,547.94,3.7
+C-2306,Customer_2306,male ,44.0,los angeles ,Midwest,2024-08-18,platinum ,1.0,USD 126.40,4.0
+C-2010,Customer_2010,unknown,14.0,Los Angeles,Midwest,2024/04/24,Silver,2.0,USD 129.79,
+C-2890,Customer_2890,male,21.0,NEW YORK ,Midwest,2024/06/11,bronze,9.0,USD 384.88,3.1
+C-2054,Customer_2054,Female,49.0,HOUSTON,Midwest,"Oct 17, 2024",Bronze,1.0,USD 209.29,2.4
+C-2675,Customer_2675,F,37.0,new york,West,2024/05/08,GOLD ,8.0,121.06,3.9
+C-3053,Customer_3053,female,39.0,  Chicago,Northeast,06-30-2024,silver,9.0,$423.32,4.1
+C-2421,Customer_2421,Female,24.0,new york,Northeast,2024-01-09,gold,4.0,$139.50,5.0
+C-3065,Customer_3065,N/A,,Houston,Northeast,2024/04/22,gold,7.0,$340.40,4.8
+C-2362,Customer_2362,F,29.0,NEW YORK ,,17/04/2024,gold,8.0,USD 467.88,2.8
+C-2041,Customer_2041,f ,18.0,Seattle,Northeast,2024-05-27,Bronze,4.0,$302.79,3.8
+C-2784,Customer_2784,Male,33.0,  Chicago,South,"Feb 22, 2024",Silver,8.0, $151.0 ,4.0
+C-2876,Customer_2876,f ,17.0,Seattle,South,2024-06-01,,9.0, $106.9 ,4.2
+C-3199,Customer_3199,male,54.0,Houston,West,"Apr 15, 2024",gold,5.0,216.09,3.3
+C-2563,Customer_2563,Male,35.0,Houston,West,01-08-2024,platinum ,1.0,176.29,4.2
+C-2842,Customer_2842,unknown,30.0,new york,Midwest,20/07/2024,bronze,2.0,USD 491.32,4.6
+C-2084,Customer_2084,f ,,Seattle,South,"Jun 11, 2024",gold,3.0, $208.5 ,4.7
+C-3078,Customer_3078,Female,32.0,NEW YORK ,Midwest,10-31-2024,Silver,2.0,USD 277.99,3.7
+C-2645,Customer_2645,Male,49.0,Miami,Northeast,2024/11/19,Bronze,8.0,$190.63,3.6
+C-2944,Customer_2944,female,36.0,Los Angeles,South,"May 15, 2024",,4.0, $281.1 ,2.9
+C-2888,Customer_2888,male,23.0,  Chicago,South,08-20-2024,platinum ,5.0, $274.6 ,4.1
+C-2099,Customer_2099,F,27.0,Miami,West,"Oct 06, 2024",Basic,4.0,280.27,3.6
+C-2565,Customer_2565,unknown,31.0,new york,Northeast,2024/02/11,Platinum,4.0,$118.48,4.2
+C-3115,Customer_3115,Female,18.0,HOUSTON,West,2024/12/09,Gold,3.0,180.73,3.1
+C-2397,Customer_2397,male,42.0,new york,Northeast,15/08/2024,GOLD ,4.0,$461.82,4.6
+C-2889,Customer_2889,female,46.0,miami ,Northeast,"Feb 07, 2024",Gold,6.0,$327.26,4.6
+C-2982,Customer_2982,Male,,Los Angeles,Midwest,27/05/2024,silver,8.0,USD 283.85,3.2
+C-2664,Customer_2664,unknown,39.0,NEW YORK ,South,"Mar 30, 2024",Platinum,4.0, $235.3 ,3.2
+,Customer_2071,Male,,Miami,West,2024-11-16,Bronze,8.0,87.36,4.6
+C-2644,Customer_2644,N/A,44.0,Los Angeles,South,"Jun 02, 2024",platinum ,9.0, $353.5 ,4.1
+C-2463,Customer_2463,F,27.0,new york,West,10-24-2024,gold,9.0,380.59,4.8
+C-2999,Customer_2999,F,33.0,NEW YORK ,West,"Dec 02, 2024",Bronze,6.0,301.61,2.2
+C-2740,Customer_2740,F,41.0,New York,South,2024/08/05,bronze,9.0, $206.1 ,2.4
+C-2641,Customer_2641,male,41.0,New York,Northeast,2024-01-08,Silver,7.0,$140.04,3.7
+C-2055,Customer_2055,Female,23.0,New York,West,2024/04/13,GOLD ,4.0,308.57,4.8
+C-2677,Customer_2677,male,17.0,NEW YORK ,Northeast,31/12/2024,Silver,8.0,$211.76,4.4
+C-2666,Customer_2666,Male,31.0,los angeles ,Midwest,2024-07-30,gold,7.0,USD 95.92,4.2
+C-2494,Customer_2494,M,55.0,Los Angeles,Midwest,"May 10, 2024",platinum ,4.0,USD 221.71,5.0
+C-2327,Customer_2327,Male,43.0,chicago,West,10/08/2024,bronze,7.0,241.76,3.1
+C-2152,Customer_2152,MALE,50.0,Seattle,South,11/01/2024,GOLD ,8.0, $219.5 ,4.1
+C-3178,Customer_3178,F,30.0,chicago,Midwest,04-23-2024,platinum ,6.0,USD 250.12,4.2
+C-2098,Customer_2098,male,26.0,new york,,03-06-2024,Gold,1.0,USD 183.75,2.8
+C-2271,Customer_2271,unknown,46.0,new york,West,2024-02-11,Silver,7.0,404.13,3.3
+C-2102,Customer_2102,unknown,23.0,NEW YORK ,Midwest,23/11/2024,Gold,1.0,,4.2
+C-2599,Customer_2599,N/A,24.0,miami ,West,"Oct 20, 2024",Platinum,8.0,318.97,4.6
+C-2455,Customer_2455,female,36.0,miami ,West,2024/03/03,Silver,1.0,162.58,4.0
+C-2559,Customer_2559,F,29.0,Los Angeles,West,"Feb 13, 2024",Silver,2.0,,4.1
+C-2693,Customer_2693,Non-Binary,,HOUSTON,Northeast,12-31-2024,bronze,8.0,$287.67,4.1
+C-2013,Customer_2013,F,-4.0,chicago,Northeast,01-29-2024,Silver,1.0,$440.67,4.1
+C-2281,Customer_2281,male,39.0,Houston,Northeast,2024-06-08,bronze,4.0,$500.23,4.9
+C-2774,Customer_2774,M,37.0,HOUSTON,Midwest,"Sep 10, 2024",Bronze,2.0,USD 187.25,
+C-2834,Customer_2834,M,32.0,New York,Midwest,"May 10, 2024",Gold,6.0,USD 334.89,3.0
+C-2978,Customer_2978,Non-Binary,34.0,Houston,Midwest,07-16-2024,platinum ,1.0,USD 94.99,3.8
+C-2493,Customer_2493,Male,37.0,Houston,Northeast,10-01-2024,,9.0,$25.45,5.0
+C-2014,Customer_2014,male,28.0,miami ,,"Feb 02, 2024",Basic,6.0,USD 201.07,3.4
+C-2632,Customer_2632,female,,NEW YORK ,South,10/02/2024,platinum ,2.0, $82.4 ,5.0
+C-2564,Customer_2564,M,,Seattle,,"Mar 11, 2024",bronze,9.0, $121.4 ,3.5
+C-2180,Customer_2180,male,50.0,new york,South,2024/04/03,bronze,8.0, $437.2 ,2.9
+C-2934,Customer_2934,male,39.0,Miami,Midwest,"Nov 30, 2024",Gold,4.0,USD 456.24,5.0
+C-2021,Customer_2021,unknown,21.0,New York,Northeast,2024-08-12,Bronze,8.0,$246.53,5.0
+C-2721,Customer_2721,male ,22.0,  Chicago,Northeast,2024-02-15,silver,9.0,$525.03,2.9
+C-2778,Customer_2778,M,17.0,chicago,Midwest,10-12-2024,silver,4.0,USD 215.04,3.8
+C-2386,Customer_2386,male ,29.0,New York,Midwest,2024-08-12,Basic,1.0,USD 184.62,3.7
+C-2902,Customer_2902,Non-Binary,27.0,miami ,Midwest,09/08/2024,Bronze,7.0,USD 115.69,3.5
+C-2745,Customer_2745,Non-Binary,25.0,Seattle,Northeast,2024/10/10,Platinum,1.0,$225.28,3.6
+C-2790,Customer_2790,female,38.0,chicago,Midwest,2024/11/19,platinum ,6.0,USD 267.08,3.5
+C-2505,Customer_2505,male,45.0,Los Angeles,Northeast,2024/06/19,Gold,8.0,$147.84,3.8
+C-2375,Customer_2375,unknown,17.0,chicago,West,2024/06/30,platinum ,6.0,317.62,4.1
+C-2547,Customer_2547,N/A,26.0,los angeles ,West,09/06/2024,gold,4.0,178.80,4.9
+C-3027,Customer_3027,MALE,38.0,miami ,West,01/12/2024,GOLD ,2.0,,4.0
+C-2479,Customer_2479,M,43.0,los angeles ,West,"Sep 07, 2024",Bronze,2.0,152.03,
+C-2018,Customer_2018,N/A,0.0,miami ,Midwest,04-16-2024,bronze,1.0,USD 381.05,3.8
+C-2586,Customer_2586,female,,new york,Midwest,2024-04-06,gold,9.0,USD 132.13,2.9
+C-2286,Customer_2286,N/A,28.0,  Chicago,Midwest,2024-10-16,Bronze,6.0,USD 332.47,4.9
+C-2599,Customer_2599,N/A,24.0,miami ,West,"Oct 20, 2024",Platinum,8.0,318.97,4.6
+C-2899,Customer_2899,MALE,8.0,chicago,West,"Apr 06, 2024",Platinum,6.0,394.67,3.9
+C-2307,Customer_2307,N/A,29.0,new york,West,22/02/2024,silver,2.0,115.58,3.2
+C-2116,Customer_2116,MALE,36.0,HOUSTON,South,2024-03-06,silver,5.0, $428.9 ,4.1
+C-2949,Customer_2949,Male,48.0,new york,Northeast,"Feb 05, 2024",GOLD ,7.0,$308.55,2.8
+C-2285,Customer_2285,F,34.0,Miami,Northeast,2024/02/12,Basic,4.0,$38.90,3.1
+C-2514,Customer_2514,male ,30.0,HOUSTON,Midwest,"Nov 12, 2024",Basic,8.0,USD 418.28,2.2
+C-2474,Customer_2474,N/A,23.0,chicago,Midwest,"Jul 03, 2024",bronze,9.0,USD 103.72,4.6
+C-3013,Customer_3013,Female,28.0,new york,Northeast,08-24-2024,Platinum,9.0,$214.86,3.7
+C-2705,Customer_2705,male ,38.0,Los Angeles,Northeast,2024/05/08,platinum ,1.0,$79.96,2.9
+C-2141,Customer_2141,N/A,47.0,new york,Northeast,2024-01-17,bronze,5.0,$189.47,4.4
+C-2907,Customer_2907,Non-Binary,19.0,Seattle,West,14/09/2024,platinum ,9.0,351.41,3.3
+C-2597,Customer_2597,Female,24.0,new york,Northeast,15/06/2024,platinum ,1.0,$439.30,3.1
+C-2800,Customer_2800,MALE,33.0,Miami,South,2024/05/21,GOLD ,9.0, $528.5 ,4.5
+C-2569,Customer_2569,male ,39.0,NEW YORK ,Northeast,"Mar 01, 2024",gold,1.0,$435.68,
+C-3135,Customer_3135,MALE,15.0,miami ,West,2024/02/22,bronze,7.0,550.65,4.5
+C-2704,Customer_2704,Non-Binary,35.0,los angeles ,South,"Jul 14, 2024",platinum ,2.0, $81.5 ,3.5
+C-2415,Customer_2415,Male,49.0,Seattle,West,2024/03/02,gold,9.0,369.85,4.3
+C-3066,Customer_3066,Male,50.0,Miami,Midwest,2024-05-22,bronze,8.0,USD 581.32,3.8
+C-2165,Customer_2165,MALE,5.0,NEW YORK ,Northeast,2024/02/13,Gold,9.0,$252.43,2.6
+C-2380,Customer_2380,F,22.0,  Chicago,South,2024/08/25,bronze,4.0, $327.8 ,3.2
+C-2109,Customer_2109,MALE,39.0,los angeles ,Northeast,"Nov 03, 2024",Silver,5.0,$287.09,3.5
+C-2686,Customer_2686,f ,38.0,Houston,Midwest,2024-01-12,GOLD ,4.0,USD 128.70,5.0
+C-2789,Customer_2789,M,47.0,miami ,,"Jun 28, 2024",bronze,7.0,$184.18,3.4
+C-3021,Customer_3021,female,16.0,Seattle,Northeast,2024-10-25,bronze,2.0,$262.68,
+C-2100,Customer_2100,N/A,45.0,Miami,South,2024/04/28,Basic,8.0, $382.9 ,3.8
+C-2535,Customer_2535,M,40.0,chicago,West,2024/07/30,gold,5.0,160.90,3.7
+C-2265,Customer_2265,MALE,50.0,  Chicago,Northeast,2024/05/29,Bronze,1.0,$175.35,3.0
+C-2510,Customer_2510,Non-Binary,,Los Angeles,Midwest,2024/03/20,GOLD ,7.0,USD 211.86,3.9
+C-2263,Customer_2263,Male,,HOUSTON,West,09-10-2024,Basic,7.0,181.88,4.9
+C-2254,Customer_2254,unknown,23.0,new york,Midwest,"Mar 18, 2024",,7.0,USD 141.32,3.5
+C-2221,Customer_2221,male,20.0,chicago,Northeast,2024-06-16,platinum ,4.0,$299.68,4.2
+C-2412,Customer_2412,female,45.0,chicago,South,08/05/2024,Basic,8.0, $304.2 ,4.6
+C-3119,Customer_3119,female,37.0,los angeles ,West,"Oct 01, 2024",Gold,5.0,119.71,4.3
+C-2217,Customer_2217,Male,29.0,New York,Northeast,13/09/2024,silver,5.0,$123.61,3.1
+C-3058,Customer_3058,female,35.0,Miami,Midwest,07-16-2024,bronze,8.0,USD 175.93,4.3
+C-3102,Customer_3102,Female,31.0,Miami,Midwest,31/08/2024,Gold,5.0,USD 136.54,4.3
+C-2667,Customer_2667,female,19.0,Los Angeles,West,27/04/2024,Gold,3.0,305.01,3.8
+C-2309,Customer_2309,N/A,,chicago,Northeast,"Dec 20, 2024",GOLD ,3.0,$362.75,4.7
+C-2927,Customer_2927,unknown,19.0,Houston,West,11/10/2024,Gold,7.0,338.62,2.9
+C-2524,Customer_2524,N/A,48.0,los angeles ,South,"Aug 12, 2024",platinum ,1.0, $381.1 ,5.0
+C-2024,Customer_2024,Male,53.0,los angeles ,South,"Aug 28, 2024",GOLD ,1.0, $184.6 ,1.9
+C-2953,Customer_2953,male,28.0,New York,Northeast,06-01-2024,Silver,1.0,$165.03,4.8
+C-3025,Customer_3025,N/A,46.0,Miami,Northeast,2024/05/05,Basic,4.0,$644.04,3.2
+C-2279,Customer_2279,Non-Binary,55.0,New York,West,"Aug 21, 2024",Gold,3.0,384.90,3.3
+,Customer_2771,female,31.0,Houston,West,2024-09-17,bronze,8.0,183.82,4.2
+C-2588,Customer_2588,Female,43.0,NEW YORK ,South,03-23-2024,Basic,4.0, $171.2 ,3.7
+C-2187,Customer_2187,male ,49.0,HOUSTON,West,12/02/2024,,2.0,319.80,4.0
+C-2542,Customer_2542,F,36.0,NEW YORK ,Midwest,30/03/2024,Silver,5.0,USD 136.81,
+C-3014,Customer_3014,Female,,  Chicago,Midwest,"Oct 24, 2024",Gold,2.0,USD 208.48,3.8
+C-2996,Customer_2996,MALE,24.0,Seattle,South,2024-09-27,Bronze,4.0, $126.8 ,3.8
+C-3163,Customer_3163,male ,30.0,HOUSTON,West,06-18-2024,Gold,8.0,377.14,4.1
+C-2124,Customer_2124,female,23.0,New York,South,"Dec 04, 2024",Bronze,8.0, $193.8 ,4.3
+C-2699,Customer_2699,Non-Binary,41.0,miami ,West,"Oct 11, 2024",Bronze,2.0,144.30,5.0
+C-2957,Customer_2957,Female,34.0,Los Angeles,Northeast,20/08/2024,silver,7.0,$54.62,5.0
+C-3063,Customer_3063,Male,39.0,miami ,West,05-17-2024,GOLD ,8.0,415.96,3.8
+C-2335,Customer_2335,f ,34.0,miami ,West,2024/06/01,platinum ,1.0,210.18,4.4
+C-2596,Customer_2596,Male,16.0,Seattle,South,2024-10-30,silver,3.0, $254.7 ,4.4
+C-2620,Customer_2620,female,24.0,NEW YORK ,South,2024/04/30,silver,5.0, $152.1 ,3.6
+C-3018,Customer_3018,Non-Binary,62.0,HOUSTON,Midwest,12-07-2024,gold,1.0,USD 263.95,3.5
+C-2935,Customer_2935,male ,54.0,miami ,West,2024/01/01,bronze,3.0,332.37,4.0
+C-2232,Customer_2232,MALE,26.0,HOUSTON,South,06/01/2024,Platinum,6.0, $251.4 ,5.0
+C-2148,Customer_2148,f ,16.0,los angeles ,South,09-24-2024,bronze,5.0, $478.4 ,4.2
+C-2954,Customer_2954,Female,48.0,Los Angeles,Midwest,"May 21, 2024",Gold,1.0,USD 230.67,3.9
+C-2168,Customer_2168,Non-Binary,,NEW YORK ,South,11-25-2024,bronze,3.0, $278.2 ,3.9
+C-2225,Customer_2225,f ,47.0,New York,Northeast,2024/11/06,silver,9.0,$174.66,4.0
+C-3128,Customer_3128,male ,,NEW YORK ,South,09-13-2024,Platinum,8.0, $133.2 ,4.1
+,Customer_2071,Male,,Miami,West,2024-11-16,Bronze,8.0,87.36,4.6
+C-2409,Customer_2409,F,47.0,Seattle,Northeast,"Oct 16, 2024",Bronze,3.0,$155.29,4.6
+C-2634,Customer_2634,Male,33.0,chicago,Midwest,"Jul 08, 2024",GOLD ,4.0,USD 290.77,3.6
+C-2172,Customer_2172,Female,18.0,  Chicago,South,28/01/2024,Basic,7.0, $141.0 ,4.5
+,Customer_2508,male,36.0,los angeles ,South,05-17-2024,platinum ,2.0, $306.9 ,3.9
+C-2169,Customer_2169,male ,33.0,miami ,Northeast,"Mar 09, 2024",Silver,7.0,$258.39,5.0
+C-2238,Customer_2238,Female,56.0,chicago,Midwest,03-17-2024,,4.0,USD 67.06,3.2
+C-2337,Customer_2337,MALE,27.0,chicago,Northeast,17/01/2024,platinum ,6.0,$319.35,3.6
+C-2735,Customer_2735,M,15.0,Los Angeles,West,2024/12/14,Silver,3.0,304.71,3.0
+C-2649,Customer_2649,Female,,new york,Northeast,"Dec 24, 2024",Platinum,4.0,$561.39,2.9
+C-2126,Customer_2126,female,39.0,NEW YORK ,Midwest,2024-09-17,Platinum,3.0,USD 295.61,3.7
+C-2472,Customer_2472,male,5.0,  Chicago,South,28/09/2024,Silver,4.0, $164.3 ,3.2
+C-2475,Customer_2475,N/A,42.0,Seattle,West,2024/08/12,gold,2.0,259.42,3.5
+C-3092,Customer_3092,F,33.0,HOUSTON,South,12/02/2024,gold,3.0, $162.7 ,4.5
+C-2772,Customer_2772,female,23.0,HOUSTON,South,14/02/2024,Silver,2.0, $112.0 ,3.9
+C-2858,Customer_2858,unknown,32.0,Seattle,Midwest,02-22-2024,gold,6.0,USD 211.72,4.0
+C-2043,Customer_2043,MALE,30.0,miami ,West,03-14-2024,Bronze,5.0,342.38,4.2
+C-2797,Customer_2797,Male,28.0,  Chicago,Northeast,10/12/2024,Silver,5.0,$220.60,4.1
+C-3011,Customer_3011,male,42.0,HOUSTON,West,2024-05-16,gold,6.0,298.33,3.1
+C-2133,Customer_2133,MALE,48.0,  Chicago,Northeast,01-21-2024,bronze,7.0,$144.73,2.6
+C-2351,Customer_2351,unknown,39.0,Miami,West,2024-05-10,platinum ,2.0,404.83,4.8
+C-2039,Customer_2039,MALE,46.0,Los Angeles,West,"Feb 28, 2024",bronze,6.0,156.22,2.2
+C-3103,Customer_3103,MALE,19.0,Miami,West,03-17-2024,Silver,3.0,324.00,3.3
+C-2715,Customer_2715,female,12.0,Miami,West,2024/12/31,bronze,9.0,348.58,3.8
+C-2738,Customer_2738,unknown,43.0,  Chicago,Midwest,04-23-2024,gold,5.0,USD 229.47,3.2
+C-3086,Customer_3086,Non-Binary,33.0,los angeles ,Midwest,2024-03-05,bronze,5.0,USD 144.44,4.0
+C-2167,Customer_2167,M,39.0,chicago,West,12/02/2024,Silver,5.0,277.04,4.4
+C-3052,Customer_3052,male ,44.0,Houston,South,22/12/2024,silver,3.0, $136.1 ,2.9
+C-2072,Customer_2072,N/A,27.0,Houston,South,15/05/2024,Platinum,8.0, $304.8 ,4.0
+C-2549,Customer_2549,f ,23.0,Los Angeles,Northeast,"Nov 02, 2024",Silver,2.0,$273.67,3.2
+C-2730,Customer_2730,male,40.0,miami ,Midwest,2024/05/27,,8.0,USD 197.00,4.3
+C-2970,Customer_2970,MALE,32.0,  Chicago,Midwest,2024/07/24,Gold,8.0,USD 166.44,3.7
+C-3164,Customer_3164,male ,26.0,HOUSTON,South,"Mar 31, 2024",Gold,4.0, $276.5 ,4.6
+C-2938,Customer_2938,MALE,19.0,new york,Midwest,07-23-2024,silver,1.0,USD 262.44,3.6
+C-2864,Customer_2864,N/A,32.0,HOUSTON,,"Dec 07, 2024",gold,5.0, $140.1 ,2.7
+C-2005,Customer_2005,F,33.0,Seattle,Northeast,2024/01/22,Silver,4.0,$263.20,2.8
+C-2622,Customer_2622,male,32.0,los angeles ,Midwest,02/04/2024,bronze,9.0,USD 404.07,3.6
+C-3073,Customer_3073,Non-Binary,16.0,  Chicago,Northeast,12-09-2024,platinum ,3.0,$446.42,3.7
+C-2452,Customer_2452,Female,42.0,Los Angeles,South,10/10/2024,platinum ,3.0, $416.7 ,3.4
+C-2400,Customer_2400,N/A,22.0,NEW YORK ,South,2024/09/12,bronze,8.0, $241.9 ,4.5
+C-2770,Customer_2770,Male,,chicago,Midwest,2024/05/21,Silver,9.0,USD 184.16,4.3
+C-2319,Customer_2319,unknown,42.0,Houston,West,"May 29, 2024",bronze,8.0,610.49,3.2
+C-2968,Customer_2968,Female,43.0,Los Angeles,South,02-05-2024,Platinum,6.0, $110.2 ,2.4
+C-2431,Customer_2431,male ,42.0,miami ,West,2024-12-20,gold,4.0,221.68,3.6
+C-2821,Customer_2821,Male,27.0,miami ,Northeast,2024-03-14,silver,8.0,$196.66,4.9
+C-3090,Customer_3090,Female,37.0,Miami,,2024/03/04,Bronze,9.0,,2.7
+C-2095,Customer_2095,f ,25.0,New York,West,2024/05/18,Bronze,6.0,158.12,3.3
+C-2096,Customer_2096,f ,30.0,NEW YORK ,South,2024-10-02,Basic,3.0, $363.5 ,5.0
+C-2352,Customer_2352,female,33.0,new york,South,11/08/2024,gold,5.0, $122.4 ,
+C-2326,Customer_2326,f ,50.0,Houston,Midwest,2024-10-18,gold,2.0,USD 210.05,4.2
+C-2656,Customer_2656,Male,29.0,  Chicago,South,2024-04-10,silver,5.0, $519.5 ,4.1
+C-3150,Customer_3150,Female,38.0,Seattle,Midwest,2024/09/08,Bronze,1.0,USD 232.98,4.7
+C-2768,Customer_2768,unknown,17.0,Houston,South,05-08-2024,Bronze,7.0, $297.8 ,5.0
+C-2059,Customer_2059,male,35.0,  Chicago,West,"Nov 19, 2024",GOLD ,7.0,223.67,3.1
+C-2446,Customer_2446,F,,new york,Midwest,2024-01-13,,3.0,USD 285.56,
+C-2726,Customer_2726,M,31.0,  Chicago,Midwest,2024-01-25,bronze,3.0,USD 425.95,3.3
+C-2278,Customer_2278,unknown,40.0,los angeles ,Midwest,03-13-2024,silver,3.0,USD 614.39,3.6
+C-2025,Customer_2025,MALE,16.0,new york,Northeast,2024/03/07,GOLD ,4.0,$302.76,3.6
+C-2755,Customer_2755,female,28.0,Los Angeles,West,2024/05/06,Bronze,8.0,82.10,4.0
+C-2373,Customer_2373,Non-Binary,39.0,NEW YORK ,Northeast,10-24-2024,Platinum,3.0,$199.32,2.3
+C-2245,Customer_2245,Female,38.0,Miami,Northeast,2024/11/08,Gold,4.0,$520.32,3.5
+C-2026,Customer_2026,female,19.0,miami ,Midwest,2024-12-05,Bronze,3.0,USD 298.32,4.0
+C-2223,Customer_2223,Male,35.0,Seattle,West,08-18-2024,Silver,9.0,331.34,3.4
+C-2732,Customer_2732,Female,30.0,Los Angeles,South,15/10/2024,platinum ,2.0, $186.3 ,4.1
+C-2106,Customer_2106,N/A,,los angeles ,Midwest,2024-03-13,platinum ,-3.0,USD 285.04,4.0
+C-3099,Customer_3099,N/A,30.0,NEW YORK ,West,"Mar 02, 2024",Basic,2.0,124.20,3.4
+C-2131,Customer_2131,female,37.0,NEW YORK ,West,2024-12-09,GOLD ,6.0,298.36,3.3
+,Customer_2154,N/A,18.0,chicago,Midwest,"May 08, 2024",platinum ,9.0,USD 150.28,3.8
+C-2883,Customer_2883,male,40.0,new york,West,11-05-2024,Bronze,2.0,227.83,4.9
+C-2994,Customer_2994,Non-Binary,32.0,HOUSTON,Midwest,"Nov 18, 2024",Bronze,8.0,USD 300.05,3.0
+C-2545,Customer_2545,Male,40.0,Miami,Northeast,2024/05/25,silver,5.0,$146.58,3.8
+C-2728,Customer_2728,F,19.0,  Chicago,South,03-21-2024,Gold,8.0, $356.2 ,3.4
+C-2076,Customer_2076,Male,50.0,New York,South,2024-04-19,bronze,2.0, $248.4 ,4.4
+C-2963,Customer_2963,male ,,New York,West,12-14-2024,Bronze,4.0,304.30,3.1
+C-3083,Customer_3083,Female,25.0,NEW YORK ,West,10-23-2024,bronze,7.0,352.62,4.3
+C-2713,Customer_2713,Non-Binary,34.0,miami ,Northeast,11-02-2024,Basic,5.0,$381.12,3.7
+C-2408,Customer_2408,male,20.0,Miami,South,01-10-2024,GOLD ,7.0, $219.4 ,3.3
+C-3006,Customer_3006,f ,33.0,  Chicago,Midwest,2024-10-24,silver,4.0,USD 371.63,4.4
+C-2447,Customer_2447,unknown,25.0,NEW YORK ,West,14/03/2024,Silver,4.0,279.79,5.0
+C-3152,Customer_3152,male,32.0,chicago,South,30/11/2024,Bronze,3.0, $453.2 ,3.7
+C-2200,Customer_2200,F,52.0,New York,South,2024/06/11,gold,9.0, $198.3 ,3.6
+C-2880,Customer_2880,male,29.0,miami ,South,2024/12/16,Silver,7.0, $397.0 ,4.5
+C-2135,Customer_2135,f ,,new york,West,2024/10/05,,6.0,571.15,3.2
+C-2378,Customer_2378,f ,31.0,chicago,Midwest,07-14-2024,platinum ,5.0,USD 181.09,3.1
+C-2260,Customer_2260,F,18.0,Seattle,South,2024/12/30,gold,4.0, $264.2 ,3.0
+C-2618,Customer_2618,M,29.0,los angeles ,Midwest,09-30-2024,Silver,3.0,USD 156.88,3.1
+C-2004,Customer_2004,Female,15.0,  Chicago,South,"Dec 24, 2024",silver,4.0, $507.0 ,2.9
+C-2524,Customer_2524,N/A,48.0,los angeles ,South,"Aug 12, 2024",platinum ,1.0, $381.1 ,5.0
+C-2211,Customer_2211,M,26.0,Miami,West,2024-07-19,bronze,4.0,"$24,999.99",3.3
+C-2197,Customer_2197,male,42.0,los angeles ,Northeast,04/11/2024,,9.0,$102.96,4.3
+C-2993,Customer_2993,Female,,miami ,Northeast,05-06-2024,bronze,1.0,$281.10,4.4
+C-2501,Customer_2501,M,43.0,new york,Northeast,2024-08-18,Silver,6.0,$354.83,3.5
+C-2604,Customer_2604,F,39.0,Houston,South,"Sep 13, 2024",Silver,2.0, $144.4 ,3.9
+C-2027,Customer_2027,Non-Binary,55.0,Miami,West,18/11/2024,Platinum,6.0,117.76,3.6
+C-2325,Customer_2325,male ,39.0,Los Angeles,Northeast,2024/09/18,bronze,3.0,$203.66,5.0
+C-3169,Customer_3169,Male,38.0,Miami,Northeast,"Dec 10, 2024",platinum ,8.0,$315.04,5.0
+C-2518,Customer_2518,f ,43.0,los angeles ,Midwest,05-15-2024,Bronze,3.0,USD 249.22,2.7
+C-3144,Customer_3144,unknown,49.0,  Chicago,South,"Jan 07, 2024",Silver,3.0, $280.2 ,4.6
+C-2356,Customer_2356,Male,,Seattle,South,2024-01-20,Silver,9.0, $102.9 ,
+C-2062,Customer_2062,Male,12.0,Houston,Midwest,17/05/2024,Silver,7.0,USD 137.03,2.6
+C-2703,Customer_2703,Non-Binary,51.0,Houston,West,10-21-2024,bronze,2.0,304.16,3.3
+C-3186,Customer_3186,F,27.0,Houston,Midwest,2024-04-28,silver,1.0,USD 156.17,2.7
+,Customer_3117,Female,53.0,Miami,Northeast,26/11/2024,Bronze,5.0,$465.21,5.0
+C-2340,Customer_2340,Female,34.0,Los Angeles,South,2024/03/15,Basic,2.0, $349.7 ,3.4
+C-2737,Customer_2737,male ,38.0,  Chicago,Northeast,20/01/2024,platinum ,9.0,$156.37,4.7
+C-2736,Customer_2736,MALE,24.0,chicago,South,2024-07-23,Gold,2.0, $266.8 ,3.9
+C-2652,Customer_2652,unknown,27.0,Houston,South,16/11/2024,Silver,1.0, $153.4 ,3.5
+C-3184,Customer_3184,Non-Binary,30.0,Miami,South,"Aug 03, 2024",GOLD ,3.0, $188.3 ,4.4
+C-3096,Customer_3096,M,37.0,NEW YORK ,South,2024-06-10,Bronze,6.0, $193.0 ,4.5
+C-2527,Customer_2527,f ,47.0,New York,West,25/06/2024,gold,9.0,182.40,3.8
+C-2484,Customer_2484,N/A,25.0,Los Angeles,South,"Mar 15, 2024",GOLD ,8.0, $215.3 ,4.6
+C-2877,Customer_2877,male,31.0,chicago,Northeast,16/09/2024,bronze,3.0,$582.85,3.3
+C-2906,Customer_2906,unknown,,miami ,,2024-07-13,GOLD ,3.0,USD 208.08,3.4
+C-2009,Customer_2009,Female,19.0,  Chicago,Northeast,"Mar 05, 2024",Platinum,1.0,$470.74,3.3
+C-2751,Customer_2751,male,30.0,los angeles ,West,2024-09-01,bronze,3.0,94.75,3.4
+C-2621,Customer_2621,F,46.0,Houston,Northeast,2024-04-26,silver,7.0,$149.29,5.0
+C-3056,Customer_3056,N/A,22.0,miami ,South,2024-05-22,platinum ,3.0, $292.4 ,4.8
+C-2301,Customer_2301,unknown,39.0,Miami,Northeast,2024-08-29,platinum ,7.0,$328.73,4.9
+C-2672,Customer_2672,male ,33.0,New York,,23/07/2024,,9.0, $222.2 ,4.2
+C-2836,Customer_2836,male ,46.0,Seattle,South,2024-04-22,silver,3.0, $257.3 ,2.9
+C-2128,Customer_2128,female,24.0,Seattle,South,02-18-2024,Platinum,5.0, $122.9 ,3.3
+C-2075,Customer_2075,Male,35.0,Houston,West,2024/04/15,Basic,9.0,171.14,4.1
+C-3106,Customer_3106,F,34.0,los angeles ,Midwest,2024-02-11,Silver,2.0,USD 177.75,5.0
+C-2884,Customer_2884,unknown,35.0,Houston,South,"Nov 19, 2024",Gold,7.0, $524.3 ,2.3
+C-2058,Customer_2058,N/A,36.0,  Chicago,Midwest,10-03-2024,platinum ,1.0,USD 383.70,3.2
+C-3040,Customer_3040,Male,51.0,NEW YORK ,South,2024/08/09,GOLD ,1.0, $536.4 ,4.5
+C-2507,Customer_2507,f ,22.0,Houston,West,09/12/2024,Bronze,7.0,626.76,5.0
+C-2844,Customer_2844,unknown,,Los Angeles,South,"Nov 16, 2024",bronze,2.0, $205.2 ,3.2
+C-2298,Customer_2298,Non-Binary,52.0,Los Angeles,Midwest,03-25-2024,,8.0,USD 309.45,3.7
+C-2531,Customer_2531,F,34.0,Seattle,West,2024-05-17,Basic,1.0,276.74,4.0
+C-2218,Customer_2218,Female,,  Chicago,,08-22-2024,Silver,4.0,USD 161.12,2.8
+C-2050,Customer_2050,Female,29.0,Houston,Midwest,2024/12/04,Basic,1.0,USD 270.33,4.6
+C-2923,Customer_2923,f ,20.0,los angeles ,West,11-18-2024,Bronze,7.0,156.38,3.5
+C-2345,Customer_2345,Female,33.0,HOUSTON,Northeast,2024/01/06,Basic,2.0,$177.69,4.5
+C-2485,Customer_2485,Male,32.0,new york,Northeast,2024/09/18,Silver,1.0,$600.92,2.8
+C-2762,Customer_2762,Non-Binary,36.0,  Chicago,Midwest,18/11/2024,silver,5.0,USD 446.06,4.3
+C-2698,Customer_2698,MALE,16.0,Miami,Midwest,12-23-2024,bronze,7.0,USD 572.14,3.4
+C-2557,Customer_2557,unknown,41.0,  Chicago,Northeast,01/12/2024,gold,2.0,$183.40,
+,Customer_3046,MALE,17.0,chicago,Midwest,2024-05-10,Platinum,3.0,USD 399.12,3.1
+C-3055,Customer_3055,Non-Binary,33.0,los angeles ,West,2024/06/10,bronze,9.0,,4.1
+C-2717,Customer_2717,Male,38.0,Seattle,Northeast,28/03/2024,gold,6.0,$236.08,
+C-2873,Customer_2873,male ,31.0,Los Angeles,Northeast,02-26-2024,,2.0,$202.22,4.2
+C-2537,Customer_2537,Female,32.0,new york,Northeast,24/02/2024,Gold,6.0,$483.58,5.0
+C-2267,Customer_2267,male,35.0,New York,West,20/06/2024,,8.0,234.98,4.9
+C-2007,Customer_2007,MALE,,  Chicago,West,10/11/2024,GOLD ,6.0,126.13,3.3
+C-2448,Customer_2448,Male,36.0,Los Angeles,South,11-21-2024,silver,3.0, $139.0 ,3.5
+C-2123,Customer_2123,Female,41.0,Houston,West,12-05-2024,Gold,8.0,407.48,3.7
+C-2682,Customer_2682,f ,29.0,Houston,Midwest,06/11/2024,bronze,3.0,USD 88.01,3.4
+C-2139,Customer_2139,Female,26.0,Houston,West,"Sep 21, 2024",Silver,5.0,164.54,4.1
+C-2164,Customer_2164,Female,45.0,new york,South,"Jul 22, 2024",Basic,1.0, $250.2 ,2.2
+C-2749,Customer_2749,female,57.0,los angeles ,Northeast,"Jan 06, 2024",GOLD ,3.0,$181.68,2.9
+C-3082,Customer_3082,male,,Houston,Midwest,12/01/2024,Basic,4.0,USD 371.38,4.8
+C-3085,Customer_3085,M,37.0,Los Angeles,Northeast,2024/11/26,Platinum,3.0,$382.58,3.4
+C-2044,Customer_2044,male,36.0,chicago,South,"Mar 11, 2024",GOLD ,8.0, $275.7 ,3.4
+C-2782,Customer_2782,N/A,34.0,HOUSTON,Midwest,11/01/2024,Gold,8.0,USD 451.20,4.2
+C-2769,Customer_2769,MALE,32.0,Miami,Northeast,"Jun 16, 2024",platinum ,8.0,$338.59,3.6
+C-2320,Customer_2320,M,42.0,  Chicago,South,2024/12/06,silver,8.0, $306.8 ,3.7
+C-2816,Customer_2816,N/A,15.0,NEW YORK ,South,2024-12-13,,9.0, $83.1 ,4.5
+C-2811,Customer_2811,male,34.0,new york,West,2024-09-25,gold,9.0,224.15,2.9
+C-2841,Customer_2841,male ,49.0,NEW YORK ,Northeast,2024-08-20,Platinum,6.0,$286.57,4.9
+C-2295,Customer_2295,Female,36.0,chicago,West,2024/01/21,silver,3.0,304.94,3.2
+C-2453,Customer_2453,Female,34.0,New York,Northeast,06-19-2024,Bronze,4.0,$158.34,2.9
+C-2695,Customer_2695,N/A,27.0,New York,West,2024/10/26,platinum ,1.0,820.39,4.6
+C-2619,Customer_2619,female,34.0,Houston,West,"Sep 22, 2024",Silver,1.0,208.86,4.8
+C-2700,Customer_2700,MALE,39.0,los angeles ,South,2024/09/07,Gold,5.0, $344.5 ,4.6
+C-2020,Customer_2020,f ,36.0,new york,South,not_available,Bronze,2.0, $207.6 ,2.9
+C-2869,Customer_2869,Non-Binary,44.0,Seattle,Northeast,"Jan 13, 2024",Gold,9.0,$222.04,4.2
+C-3035,Customer_3035,f ,40.0,los angeles ,West,2024/09/20,GOLD ,8.0,237.46,4.5
+C-2709,Customer_2709,male ,16.0,Los Angeles,Northeast,"Nov 30, 2024",silver,9.0,$254.90,4.1
+C-2714,Customer_2714,unknown,46.0,Los Angeles,Midwest,"Oct 06, 2024",gold,5.0,USD 124.39,4.3
+C-3068,Customer_3068,MALE,25.0,chicago,South,09-14-2024,Basic,7.0, $190.0 ,4.7
+C-3131,Customer_3131,f ,52.0,Los Angeles,West,2024-03-23,bronze,7.0,524.67,3.5
+C-2663,Customer_2663,male,40.0,los angeles ,West,07-30-2024,GOLD ,2.0,94.38,3.6
+C-2922,Customer_2922,M,36.0,miami ,Midwest,10/05/2024,bronze,3.0,USD 356.40,4.0
+C-2138,Customer_2138,Female,44.0,chicago,Midwest,09-03-2024,GOLD ,5.0,USD 84.63,4.2
+C-2427,Customer_2427,unknown,,los angeles ,West,22/02/2024,Gold,3.0,253.73,4.5
+C-2867,Customer_2867,female,36.0,New York,West,28/03/2024,silver,9.0,98.27,4.2
+C-2186,Customer_2186,Female,36.0,new york,Midwest,2024-03-17,GOLD ,6.0,USD 176.37,3.9
+C-2428,Customer_2428,f ,25.0,miami ,South,06-14-2024,Silver,4.0, $193.3 ,3.0
+C-2681,Customer_2681,Female,17.0,Seattle,Northeast,2024-11-07,bronze,6.0,$452.81,5.0
+C-3171,Customer_3171,male,36.0,  Chicago,West,2024-10-17,bronze,6.0,149.11,3.4
+C-2579,Customer_2579,unknown,28.0,New York,West,"Nov 12, 2024",silver,8.0,160.94,5.0
+C-2607,Customer_2607,MALE,43.0,new york,West,18/05/2024,bronze,2.0,163.69,4.5
+C-3161,Customer_3161,f ,51.0,New York,Northeast,2024-10-19,bronze,9.0,$183.61,3.4
+C-2523,Customer_2523,M,47.0,HOUSTON,West,12-14-2024,platinum ,7.0,491.23,4.2
+C-2328,Customer_2328,F,35.0,Los Angeles,South,11-29-2024,Bronze,1.0, $360.4 ,3.5
+C-2318,Customer_2318,male,27.0,  Chicago,Midwest,06-27-2024,Platinum,8.0,USD 305.80,2.9
+C-2887,Customer_2887,N/A,32.0,Seattle,West,06/09/2024,silver,3.0,336.63,2.4
+C-2653,Customer_2653,MALE,51.0,los angeles ,Northeast,10-25-2024,Bronze,8.0,$153.66,4.0
+C-2548,Customer_2548,f ,50.0,HOUSTON,South,06-10-2024,Gold,8.0, $135.5 ,2.9
+C-2747,Customer_2747,F,17.0,New York,West,28/02/2024,Bronze,5.0,172.36,4.7
+C-2981,Customer_2981,F,25.0,Miami,Northeast,2024-01-19,Gold,3.0,$129.90,3.0
+C-2499,Customer_2499,female,22.0,miami ,West,"Aug 30, 2024",Gold,9.0,316.34,3.7
+C-2512,Customer_2512,female,34.0,New York,,06/08/2024,,8.0, $250.0 ,
+C-2801,Customer_2801,Non-Binary,44.0,new york,Northeast,2024-01-25,Silver,5.0,$233.83,
+C-2149,Customer_2149,unknown,35.0,NEW YORK ,Northeast,"Feb 01, 2024",Gold,2.0,$98.42,3.7
+C-2965,Customer_2965,Female,44.0,NEW YORK ,Northeast,2024/08/17,bronze,5.0,$304.63,3.5
+C-2986,Customer_2986,Female,30.0,Los Angeles,Midwest,2024-03-07,gold,7.0,USD 613.69,4.2
+C-2552,Customer_2552,MALE,19.0,Miami,South,09/08/2024,platinum ,6.0, $405.2 ,2.5
+C-2780,Customer_2780,female,,Los Angeles,,2024/04/26,Silver,4.0, $20.0 ,5.0
+C-3041,Customer_3041,Male,52.0,Seattle,Northeast,2024-01-19,Platinum,2.0,$138.75,4.0
+C-2366,Customer_2366,Female,54.0,NEW YORK ,Midwest,2024-12-31,gold,6.0,USD 142.40,4.7
+C-3188,Customer_3188,F,27.0,miami ,South,10-16-2024,Basic,3.0, $123.8 ,4.7
+C-2468,Customer_2468,N/A,29.0,new york,South,11-20-2024,bronze,1.0, $379.3 ,3.8
+C-2859,Customer_2859,male,31.0,miami ,West,"May 07, 2024",gold,3.0,72.76,2.4
+C-2832,Customer_2832,Female,20.0,chicago,South,25/06/2024,silver,1.0, $313.6 ,3.8
+,Customer_2973,f ,26.0,new york,Northeast,07-13-2024,Platinum,3.0,$112.09,3.5
+C-2870,Customer_2870,f ,24.0,Miami,Midwest,2024/02/17,Platinum,2.0,USD 373.12,2.4
+C-2233,Customer_2233,unknown,,Seattle,Northeast,03-07-2024,gold,2.0,$137.97,4.2
+C-2904,Customer_2904,Female,36.0,  Chicago,South,"Jun 24, 2024",Silver,2.0, $293.8 ,3.9
+C-2668,Customer_2668,f ,42.0,Houston,South,01-14-2024,Platinum,8.0, $131.2 ,3.0
+C-2829,Customer_2829,F,40.0,Miami,Northeast,"May 17, 2024",bronze,9.0,$79.89,4.4
+C-2433,Customer_2433,Male,42.0,Los Angeles,Northeast,02-24-2024,silver,3.0,$271.64,
+C-2532,Customer_2532,male,33.0,Los Angeles,,18/12/2024,Gold,7.0, $75.9 ,5.0
+C-2159,Customer_2159,male,16.0,Miami,West,"Oct 09, 2024",GOLD ,4.0,172.15,4.0
+C-2316,Customer_2316,male ,39.0,New York,South,2024-11-17,,1.0, $230.9 ,4.0
+C-2257,Customer_2257,Non-Binary,22.0,miami ,Northeast,20/09/2024,GOLD ,5.0,$515.02,4.4
+C-2779,Customer_2779,unknown,31.0,Houston,West,"May 24, 2024",silver,6.0,43.96,3.9
+C-2097,Customer_2097,Non-Binary,13.0,Houston,Northeast,15/09/2024,GOLD ,4.0,$733.64,2.9
+C-3197,Customer_3197,Female,30.0,Seattle,Northeast,12/10/2024,Platinum,4.0,$190.00,4.7
+C-2490,Customer_2490,unknown,42.0,miami ,Midwest,2024/06/05,Silver,7.0,USD 484.98,3.8
+C-2385,Customer_2385,MALE,32.0,New York,Northeast,2024/08/31,silver,8.0,$219.49,4.6
+C-2612,Customer_2612,Female,47.0,new york,South,06/07/2024,Bronze,3.0, $522.0 ,3.5
+C-2178,Customer_2178,male ,44.0,Houston,Midwest,10-02-2024,Platinum,2.0,USD 240.54,4.1
+C-2526,Customer_2526,F,38.0,miami ,Midwest,2024-06-16,Bronze,6.0,USD 243.15,4.3
+C-2329,Customer_2329,N/A,21.0,Miami,Northeast,"Mar 16, 2024",Basic,9.0,$101.97,3.3
+C-2315,Customer_2315,M,40.0,Houston,West,2024/05/13,gold,2.0,106.38,3.4
+C-2416,Customer_2416,N/A,50.0,Seattle,South,2024-03-24,GOLD ,7.0, $252.1 ,5.0
+C-2358,Customer_2358,F,26.0,chicago,Midwest,09-27-2024,Basic,7.0,USD 99.60,4.2
+C-2348,Customer_2348,M,29.0,Miami,South,05-28-2024,platinum ,3.0, $192.3 ,3.6
+C-2937,Customer_2937,unknown,53.0,NEW YORK ,Northeast,31/08/2024,GOLD ,2.0,$137.06,3.9
+C-2299,Customer_2299,f ,50.0,NEW YORK ,West,"Jun 01, 2024",Bronze,9.0,172.00,2.4
+C-2456,Customer_2456,Female,28.0,Los Angeles,South,2024-02-10,Gold,7.0, $367.1 ,4.4
+C-2573,Customer_2573,unknown,41.0,  Chicago,Northeast,11-29-2024,gold,4.0,$178.47,3.5
+C-2059,Customer_2059,male,35.0,  Chicago,West,"Nov 19, 2024",GOLD ,7.0,223.67,3.1
+C-2819,Customer_2819,N/A,31.0,los angeles ,West,"Jul 27, 2024",platinum ,4.0,329.24,5.0
+C-2733,Customer_2733,N/A,39.0,NEW YORK ,Northeast,10-30-2024,gold,1.0,$165.10,2.3
+C-2831,Customer_2831,M,20.0,chicago,West,2024-05-11,,3.0,241.48,3.0
+C-2976,Customer_2976,MALE,39.0,Los Angeles,South,2024-03-14,Basic,1.0, $240.3 ,4.2
+C-2250,Customer_2250,F,47.0,new york,Midwest,2024/08/29,bronze,3.0,USD 232.55,4.5
+C-2818,Customer_2818,Male,46.0,Seattle,Midwest,11-07-2024,gold,6.0,USD 108.55,4.2
+C-2016,Customer_2016,female,30.0,los angeles ,South,2024-03-21,Silver,8.0, $46.1 ,3.0
+C-3028,Customer_3028,Male,34.0,New York,South,03-31-2024,silver,4.0, $229.8 ,3.9
+C-2160,Customer_2160,F,4.0,Houston,South,2024/02/11,silver,5.0, $140.2 ,
+C-2603,Customer_2603,Male,28.0,los angeles ,West,08-29-2024,Silver,8.0,143.84,
+C-2744,Customer_2744,Non-Binary,14.0,new york,,"Jun 29, 2024",Bronze,7.0, $119.7 ,5.0
+C-3167,Customer_3167,Female,24.0,HOUSTON,West,30/05/2024,Platinum,4.0,31.60,3.0
+C-2361,Customer_2361,Female,37.0,HOUSTON,Northeast,2024-05-02,Gold,1.0,$57.09,2.8
+C-2049,Customer_2049,Male,36.0,New York,Northeast,"Sep 01, 2024",bronze,7.0,$300.84,4.8
+C-2203,Customer_2203,male,37.0,Houston,West,08-23-2024,bronze,1.0,201.73,4.7
+C-2331,Customer_2331,unknown,25.0,Los Angeles,West,2024-12-28,,1.0,157.45,5.0
+C-2611,Customer_2611,male ,34.0,chicago,West,2024-01-26,silver,4.0,112.04,4.2
+C-2925,Customer_2925,Male,40.0,Seattle,Northeast,2024/02/18,Bronze,8.0,$267.88,3.9
+C-2113,Customer_2113,F,32.0,  Chicago,Northeast,11-27-2024,silver,8.0,$80.33,3.1
+C-2339,Customer_2339,F,51.0,New York,West,"Aug 23, 2024",Silver,7.0,230.18,4.9
+C-3122,Customer_3122,male,52.0,Miami,Midwest,26/12/2024,bronze,1.0,USD 386.40,4.2
+C-2308,Customer_2308,M,31.0,Houston,South,08-27-2024,Gold,1.0, $572.6 ,3.2
+C-2670,Customer_2670,M,39.0,los angeles ,Midwest,2024/02/03,platinum ,4.0,USD 427.12,4.8
+C-2423,Customer_2423,N/A,51.0,los angeles ,West,04-15-2024,GOLD ,5.0,56.86,4.4
+C-2417,Customer_2417,female,16.0,miami ,Northeast,13/07/2024,bronze,1.0,$62.90,
+C-2972,Customer_2972,MALE,31.0,new york,South,02/06/2024,silver,6.0, $595.5 ,5.0
+C-2411,Customer_2411,Female,56.0,new york,West,2024-08-22,Platinum,3.0,116.79,4.3
+C-3126,Customer_3126,F,37.0,los angeles ,Midwest,2024-12-01,GOLD ,1.0,USD 213.49,5.0
+C-2807,Customer_2807,f ,34.0,los angeles ,West,08/02/2024,Basic,7.0,221.55,5.0
+C-2894,Customer_2894,Female,56.0,Miami,Midwest,"Mar 17, 2024",silver,8.0,USD 498.62,2.7
+C-2659,Customer_2659,M,8.0,NEW YORK ,West,"Jun 25, 2024",bronze,3.0,312.56,4.9
+C-2396,Customer_2396,Female,32.0,Los Angeles,South,2024-02-29,Bronze,5.0, $583.9 ,4.4
+C-2798,Customer_2798,F,34.0,los angeles ,Midwest,02-28-2024,bronze,2.0,USD 308.87,3.1
+C-2460,Customer_2460,f ,30.0,los angeles ,South,2024/06/25,silver,5.0, $476.8 ,4.5
+C-2984,Customer_2984,Female,21.0,NEW YORK ,South,"Jan 03, 2024",Basic,2.0, $247.8 ,4.3
+C-2697,Customer_2697,M,21.0,NEW YORK ,Northeast,17/08/2024,bronze,3.0,$314.21,1.5
+C-2450,Customer_2450,male ,44.0,Los Angeles,Midwest,2024/07/08,Silver,5.0,USD 274.19,3.6
+C-2650,Customer_2650,Male,18.0,  Chicago,Midwest,2024/10/28,Gold,2.0,USD 572.51,2.1
+C-2081,Customer_2081,Female,34.0,miami ,Northeast,2024-12-17,gold,6.0,$96.28,4.1
+C-2657,Customer_2657,male,31.0,Los Angeles,,17/08/2024,bronze,9.0,$415.84,5.0
+C-2216,Customer_2216,f ,28.0,  Chicago,South,2024-03-18,bronze,4.0, $140.8 ,4.3
+C-2636,Customer_2636,male ,47.0,los angeles ,South,2024-10-03,Gold,3.0, $106.8 ,5.0
+C-2031,Customer_2031,male,34.0,New York,West,2024-03-01,Basic,8.0,218.26,2.6
+C-2243,Customer_2243,N/A,38.0,Seattle,West,02-26-2024,silver,1.0,284.83,4.0
+C-3166,Customer_3166,female,22.0,HOUSTON,Midwest,2024-03-29,gold,9.0,USD 221.56,2.9
+C-2210,Customer_2210,N/A,21.0,Miami,Midwest,2024/06/07,Gold,9.0,USD 70.02,
+C-2651,Customer_2651,Female,27.0,Los Angeles,West,2024-08-23,Bronze,3.0,163.99,5.0
+C-2436,Customer_2436,Male,29.0,HOUSTON,South,2024-03-12,bronze,3.0, $447.0 ,3.4
+C-3179,Customer_3179,MALE,31.0,Seattle,West,"Jun 09, 2024",Platinum,8.0,140.94,3.1
+C-3123,Customer_3123,Male,34.0,  Chicago,West,02-18-2024,,2.0,314.02,4.0
+,Customer_2805,M,42.0,HOUSTON,Northeast,2024/03/09,Platinum,2.0,$87.02,4.5
+C-2404,Customer_2404,unknown,,HOUSTON,South,"May 07, 2024",platinum ,2.0, $136.4 ,2.7
+C-2839,Customer_2839,male ,39.0,new york,West,"Jan 27, 2024",silver,6.0,219.17,3.9
+C-2363,Customer_2363,female,36.0,Houston,West,07-28-2024,bronze,7.0,258.35,4.4
+C-2272,Customer_2272,Female,30.0,chicago,South,15/06/2024,GOLD ,6.0, $405.7 ,4.1
+C-2467,Customer_2467,M,59.0,NEW YORK ,West,07/07/2024,platinum ,9.0,226.51,3.4
+C-2440,Customer_2440,Non-Binary,31.0,new york,South,2024/06/03,Platinum,3.0, $252.8 ,4.1
+C-2793,Customer_2793,male,45.0,los angeles ,Northeast,05-01-2024,Gold,2.0,$315.81,
+C-2278,Customer_2278,unknown,40.0,los angeles ,Midwest,03-13-2024,silver,3.0,USD 614.39,3.6
+C-3095,Customer_3095,male,,Miami,West,2024/10/10,silver,1.0,298.51,3.2
+C-3172,Customer_3172,M,32.0,chicago,South,11/11/2024,Bronze,2.0, $295.9 ,2.4
+C-3062,Customer_3062,MALE,36.0,  Chicago,Midwest,12/03/2024,Platinum,6.0,USD 283.23,3.8
+C-2958,Customer_2958,M,13.0,los angeles ,Midwest,06-27-2024,platinum ,3.0,USD 128.43,4.3
+C-2443,Customer_2443,N/A,35.0,Seattle,West,02-23-2024,,3.0,424.07,4.9
+C-2300,Customer_2300,male ,50.0,new york,South,2024/09/16,bronze,3.0, $579.0 ,4.4
+C-2376,Customer_2376,M,21.0,miami ,South,2024-03-09,silver,6.0, $137.1 ,4.5
+C-2678,Customer_2678,F,35.0,los angeles ,Midwest,06-09-2024,Platinum,3.0,USD 94.51,4.6
+C-2820,Customer_2820,female,46.0,HOUSTON,South,2024/02/26,bronze,9.0, $319.4 ,3.7
+C-2624,Customer_2624,F,27.0,New York,South,"Jun 10, 2024",silver,6.0, $139.0 ,4.1
+C-2473,Customer_2473,f ,37.0,chicago,Northeast,05-19-2024,Basic,7.0,$177.06,5.0
+C-2940,Customer_2940,MALE,25.0,miami ,South,2024/07/19,bronze,4.0, $207.5 ,4.6
+C-3116,Customer_3116,Female,37.0,NEW YORK ,South,2024-06-17,GOLD ,9.0, $196.3 ,3.5
+C-2389,Customer_2389,N/A,28.0,Miami,Northeast,"Mar 06, 2024",Silver,2.0,$127.15,2.6
+C-2023,Customer_2023,MALE,30.0,Miami,West,02-23-2024,GOLD ,4.0,93.80,3.6
+C-2928,Customer_2928,male ,35.0,Houston,South,01-18-2024,Platinum,1.0, $200.1 ,5.0
+C-2930,Customer_2930,male,37.0,New York,Midwest,2024/03/18,silver,8.0,USD 293.84,4.5
+C-2424,Customer_2424,male,46.0,  Chicago,South,"Mar 03, 2024",Gold,1.0, $252.4 ,3.7
+C-3012,Customer_3012,male ,24.0,chicago,South,11/04/2024,Basic,5.0, $183.0 ,4.1
+C-2759,Customer_2759,female,37.0,  Chicago,West,"Jul 02, 2024",Basic,7.0,163.55,5.0
+C-2725,Customer_2725,Female,37.0,Houston,Northeast,2024/12/16,gold,3.0,$190.01,3.3
+C-2363,Customer_2363,female,36.0,Houston,West,07-28-2024,bronze,7.0,258.35,4.4
+C-2143,Customer_2143,male,20.0,HOUSTON,West,05-11-2024,Gold,8.0,349.28,3.0
+C-2051,Customer_2051,Male,41.0,Los Angeles,,2024-09-21,Silver,5.0,251.94,3.4
+C-2886,Customer_2886,Male,39.0,Seattle,Midwest,2024-11-06,Silver,4.0,USD 196.16,3.6
+C-2956,Customer_2956,Female,30.0,Miami,South,2024-03-11,Gold,3.0, $328.2 ,4.5
+C-2082,Customer_2082,N/A,45.0,new york,Midwest,18/05/2024,Basic,7.0,USD 125.11,4.5
+C-2483,Customer_2483,f ,28.0,HOUSTON,West,02-01-2024,gold,7.0,234.26,3.1
+C-2322,Customer_2322,Non-Binary,52.0,HOUSTON,Midwest,30/08/2024,Basic,1.0,USD 302.13,4.8
+C-3023,Customer_3023,Non-Binary,38.0,Miami,West,08-10-2024,Gold,1.0,348.46,4.8
+C-2734,Customer_2734,male,40.0,los angeles ,Midwest,"Jul 10, 2024",Bronze,1.0,USD 200.59,4.6
+C-3175,Customer_3175,f ,,chicago,West,2024/02/11,Platinum,2.0,88.99,5.0
+C-2067,Customer_2067,MALE,40.0,miami ,West,03/03/2024,silver,9.0,209.02,3.8
+C-3080,Customer_3080,Female,33.0,chicago,South,2024/07/19,bronze,6.0, $276.5 ,4.6
+C-2574,Customer_2574,male ,35.0,Los Angeles,Midwest,"Feb 14, 2024",GOLD ,9.0,USD 39.31,3.7
+C-2942,Customer_2942,male ,35.0,chicago,Midwest,17/08/2024,Bronze,5.0,USD 193.88,4.5
+C-2418,Customer_2418,N/A,35.0,new york,Midwest,10-24-2024,Silver,9.0,USD 421.76,1.8
+C-2757,Customer_2757,M,26.0,  Chicago,Northeast,20/10/2024,silver,7.0,$196.30,5.0
+C-2065,Customer_2065,male ,31.0,NEW YORK ,Northeast,2024/05/17,Platinum,9.0,$394.57,3.4
+C-2964,Customer_2964,unknown,,  Chicago,South,"Jul 06, 2024",platinum ,7.0, $162.9 ,4.8
+C-2955,Customer_2955,Female,,NEW YORK ,West,2024/10/17,Gold,5.0,289.15,2.8
+C-2743,Customer_2743,Female,28.0,new york,West,02-05-2024,GOLD ,5.0,337.73,4.7
+C-2492,Customer_2492,N/A,24.0,los angeles ,South,03/01/2024,Platinum,9.0, $214.0 ,3.4
+C-2748,Customer_2748,unknown,33.0,New York,South,01-28-2024,bronze,4.0, $120.4 ,5.0
+C-2849,Customer_2849,Female,28.0,Houston,Northeast,"Oct 20, 2024",platinum ,6.0,$214.86,4.9
+C-2066,Customer_2066,f ,45.0,HOUSTON,Midwest,2024-05-02,Bronze,1.0,USD 346.59,4.5
+C-3036,Customer_3036,N/A,41.0,  Chicago,South,2024-05-21,gold,7.0, $200.5 ,5.0
+C-3043,Customer_3043,N/A,39.0,new york,West,03-05-2024,GOLD ,6.0,249.62,4.9
+C-2766,Customer_2766,f ,30.0,new york,Midwest,2024-10-11,GOLD ,8.0,USD 307.28,3.4
+C-2297,Customer_2297,Female,52.0,  Chicago,Northeast,04/12/2024,Basic,6.0,$389.38,4.6
+C-2420,Customer_2420,Female,31.0,  Chicago,South,2024/05/27,bronze,7.0, $212.4 ,4.7
+C-2439,Customer_2439,male ,43.0,miami ,West,"Mar 02, 2024",bronze,8.0,249.90,2.5
+C-2262,Customer_2262,M,16.0,  Chicago,Midwest,27/08/2024,Silver,3.0,USD 174.04,4.4
+C-2741,Customer_2741,female,45.0,Miami,Northeast,2024-09-05,Silver,7.0,$196.16,3.4
+C-2282,Customer_2282,Non-Binary,25.0,chicago,Midwest,06/11/2024,gold,4.0,USD 326.06,4.1
+C-2674,Customer_2674,male,39.0,miami ,Midwest,"Mar 08, 2024",Platinum,5.0,USD 786.14,4.0
+,Customer_2722,Female,40.0,miami ,Midwest,11/08/2024,gold,7.0,USD 309.72,4.1
+C-2189,Customer_2189,Male,36.0,los angeles ,Northeast,"Nov 08, 2024",Bronze,3.0,$162.74,3.4
+C-2850,Customer_2850,N/A,,chicago,Midwest,2024/02/21,Silver,5.0,USD 201.72,3.0
+C-2252,Customer_2252,female,48.0,HOUSTON,South,11/07/2024,Basic,7.0, $151.5 ,3.2
+C-2799,Customer_2799,F,41.0,miami ,West,"Nov 11, 2024",platinum ,7.0,207.30,3.5
+C-3181,Customer_3181,male,28.0,  Chicago,Northeast,2024-10-19,Gold,3.0,$596.87,3.6
+C-2515,Customer_2515,Male,32.0,  Chicago,West,2024/02/29,Platinum,5.0,322.16,4.4
+C-2633,Customer_2633,N/A,28.0,miami ,Northeast,02-03-2024,platinum ,9.0,$101.47,4.4
+C-2488,Customer_2488,f ,25.0,Los Angeles,South,03-11-2024,Bronze,4.0, $219.1 ,3.9
+C-2274,Customer_2274,M,48.0,chicago,Midwest,"Dec 18, 2024",Basic,5.0,USD 196.93,4.2
+C-3017,Customer_3017,N/A,28.0,los angeles ,Northeast,03/12/2024,gold,4.0,$200.11,4.4
+C-3109,Customer_3109,Female,42.0,  Chicago,Northeast,"Dec 27, 2024",Bronze,7.0,$343.95,
+C-2449,Customer_2449,MALE,17.0,HOUSTON,Northeast,"Apr 08, 2024",Basic,4.0,$423.94,4.0
+C-2412,Customer_2412,female,45.0,chicago,South,08/05/2024,Basic,8.0, $304.2 ,4.6
+C-2908,Customer_2908,M,31.0,NEW YORK ,South,09-25-2024,bronze,4.0, $382.4 ,4.1
+C-3047,Customer_3047,F,24.0,new york,West,30/08/2024,platinum ,1.0,397.36,4.3
+C-2991,Customer_2991,MALE,44.0,HOUSTON,West,2024-03-14,Platinum,7.0,215.53,4.5
+C-3081,Customer_3081,F,35.0,miami ,Northeast,2024-04-13,bronze,7.0,$127.76,4.7
+C-2150,Customer_2150,Female,,Seattle,Midwest,2024/03/11,Basic,5.0,USD 120.06,3.8
+C-2219,Customer_2219,unknown,28.0,Los Angeles,West,"Feb 21, 2024",GOLD ,9.0,142.72,4.0
+C-2240,Customer_2240,male,21.0,NEW YORK ,South,2024/10/26,silver,3.0, $178.1 ,4.7
+C-2794,Customer_2794,unknown,37.0,  Chicago,Midwest,"Jan 18, 2024",,4.0,USD 257.34,3.6
+C-2193,Customer_2193,male ,31.0,Los Angeles,Northeast,03-26-2024,GOLD ,7.0,$260.86,3.9
+C-2192,Customer_2192,F,22.0,Seattle,South,30/05/2024,GOLD ,1.0, $242.8 ,5.0
+C-2627,Customer_2627,M,38.0,NEW YORK ,West,01/07/2024,Basic,3.0,163.98,4.1
+C-2639,Customer_2639,M,47.0,Houston,West,"Aug 22, 2024",GOLD ,7.0,367.70,3.1
+C-2643,Customer_2643,Non-Binary,35.0,HOUSTON,West,02-03-2024,Silver,4.0,168.10,3.0
+C-2753,Customer_2753,Non-Binary,,Los Angeles,Northeast,08-14-2024,Gold,6.0,$238.08,3.9
+C-2638,Customer_2638,male ,37.0,los angeles ,Midwest,03-23-2024,silver,7.0,USD 315.81,
+C-2998,Customer_2998,Female,35.0,New York,,10-11-2024,Basic,4.0,USD 502.48,5.0
+C-2756,Customer_2756,Male,43.0,New York,South,2024-06-18,silver,7.0, $234.4 ,
+C-2583,Customer_2583,Female,34.0,chicago,West,04-12-2024,silver,2.0,178.53,3.2
+C-2752,Customer_2752,Female,31.0,chicago,South,01/10/2024,bronze,5.0, $232.4 ,4.5
+C-2628,Customer_2628,M,,Seattle,South,01-11-2024,gold,6.0, $487.1 ,3.4
+C-3145,Customer_3145,MALE,45.0,HOUSTON,Northeast,2024/10/30,gold,6.0,$279.62,3.3
+C-2324,Customer_2324,female,24.0,Houston,South,"Oct 10, 2024",gold,1.0, $342.9 ,3.5
+C-3125,Customer_3125,M,50.0,Miami,Northeast,2024/09/18,silver,8.0,$321.80,3.6
+C-2914,Customer_2914,f ,33.0,new york,Midwest,"Jun 18, 2024",gold,8.0,USD 211.97,4.5
+C-2926,Customer_2926,unknown,3.0,NEW YORK ,Midwest,2024-08-09,platinum ,8.0,USD 342.37,3.3
+C-2438,Customer_2438,Non-Binary,23.0,miami ,Midwest,03-19-2024,silver,9.0,USD 321.70,4.4
+C-3142,Customer_3142,N/A,25.0,Los Angeles,Midwest,12/02/2024,GOLD ,7.0,USD 156.49,2.3
+C-2948,Customer_2948,male,49.0,Los Angeles,South,05-25-2024,Platinum,6.0, $212.2 ,4.2
+C-2342,Customer_2342,MALE,36.0,chicago,Midwest,08/08/2024,Bronze,9.0,USD 270.69,2.7
+C-2003,Customer_2003,Non-Binary,25.0,HOUSTON,West,04-27-2024,Silver,7.0,86.40,3.6
+C-2230,Customer_2230,N/A,36.0,los angeles ,Midwest,2024/03/24,gold,9.0,USD 229.62,3.3
+C-3110,Customer_3110,Female,27.0,HOUSTON,Midwest,2024/07/26,bronze,7.0,USD 294.37,
+C-3191,Customer_3191,unknown,35.0,New York,West,2024-10-21,platinum ,9.0,170.26,3.4
+C-2077,Customer_2077,F,34.0,miami ,Northeast,03/01/2024,silver,2.0,$331.73,3.2
+C-3140,Customer_3140,Female,33.0,HOUSTON,South,2024/11/22,GOLD ,9.0, $146.0 ,3.1
+C-2372,Customer_2372,Female,43.0,Houston,South,30/01/2024,Basic,1.0, $552.2 ,3.1
+C-2181,Customer_2181,Non-Binary,16.0,los angeles ,Northeast,2024-11-02,Gold,1.0,$372.09,4.5
+C-2110,Customer_2110,F,35.0,  Chicago,Midwest,2024/08/14,Silver,4.0,USD 204.91,4.8
+C-2578,Customer_2578,MALE,48.0,  Chicago,Midwest,03-09-2024,silver,4.0,USD 295.71,4.3
+C-3173,Customer_3173,Female,40.0,New York,Northeast,02-27-2024,silver,7.0,$317.45,
+C-2863,Customer_2863,Female,33.0,los angeles ,West,06-03-2024,GOLD ,2.0,357.14,3.9
+C-3057,Customer_3057,f ,19.0,New York,Northeast,22/01/2024,GOLD ,8.0,$186.40,5.0
+C-3048,Customer_3048,F,,  Chicago,South,04-08-2024,Bronze,8.0, $137.9 ,3.7
+C-3050,Customer_3050,Male,28.0,miami ,Midwest,2024/02/14,,6.0,USD 356.90,4.1
+C-2590,Customer_2590,F,28.0,HOUSTON,Midwest,2024/11/26,Basic,5.0,USD 146.35,4.8
+C-2825,Customer_2825,F,39.0,los angeles ,Northeast,2024/06/14,Bronze,3.0,$503.43,3.2
+C-3019,Customer_3019,unknown,54.0,Miami,West,"Oct 03, 2024",GOLD ,9.0,161.96,3.6
+C-2312,Customer_2312,f ,43.0,new york,South,03/02/2024,platinum ,8.0, $289.3 ,3.4
+C-2951,Customer_2951,male,32.0,chicago,West,2024-11-05,platinum ,8.0,381.50,4.0
+C-2038,Customer_2038,M,46.0,new york,Midwest,11-22-2024,GOLD ,1.0,USD 240.53,3.7
+C-2354,Customer_2354,male ,44.0,Houston,Midwest,"Jul 06, 2024",Silver,9.0,USD 212.46,4.5
+C-3132,Customer_3132,Male,31.0,  Chicago,South,14/04/2024,platinum ,3.0, $81.9 ,3.1
+C-2237,Customer_2237,f ,12.0,NEW YORK ,Northeast,04/05/2024,platinum ,4.0,$263.71,4.3
+C-3000,Customer_3000,MALE,,chicago,South,2024/12/26,GOLD ,5.0, $159.9 ,3.4
+C-2500,Customer_2500,male,57.0,Seattle,South,2024/04/10,silver,7.0, $178.2 ,4.9
+C-2554,Customer_2554,female,7.0,Miami,,"Jun 13, 2024",Platinum,2.0,USD 144.07,4.4
+C-2056,Customer_2056,MALE,33.0,Los Angeles,South,2024-11-14,Bronze,5.0, $202.6 ,4.7
+C-2303,Customer_2303,F,36.0,NEW YORK ,West,07-23-2024,Bronze,9.0,174.31,5.0
+C-2287,Customer_2287,Female,43.0,NEW YORK ,West,09/06/2024,GOLD ,5.0,118.24,4.7
+C-2856,Customer_2856,Female,26.0,NEW YORK ,South,2024-11-19,Silver,9.0, $84.3 ,
+C-2220,Customer_2220,male,47.0,miami ,South,2024/08/10,silver,1.0, $117.2 ,4.2
+C-2861,Customer_2861,Female,28.0,new york,Northeast,2024-03-13,gold,5.0,$344.84,2.4
+C-2388,Customer_2388,unknown,49.0,Houston,South,09-05-2024,Basic,7.0, $255.8 ,
+C-2786,Customer_2786,male ,38.0,chicago,Midwest,2024-05-24,Gold,9.0,USD 240.25,4.0
+C-2391,Customer_2391,MALE,28.0,HOUSTON,West,2024-04-16,Bronze,4.0,293.31,2.5
+C-2353,Customer_2353,Male,22.0,new york,Northeast,09-17-2024,gold,2.0,$150.19,2.8
+C-2194,Customer_2194,Male,39.0,Houston,Midwest,"Mar 09, 2024",Platinum,8.0,,4.5
+C-2236,Customer_2236,M,44.0,new york,South,2024-07-23,gold,1.0, $335.9 ,3.4
+C-3045,Customer_3045,male,36.0,NEW YORK ,Northeast,2024/12/29,gold,9.0,$57.55,4.1
+C-2481,Customer_2481,f ,52.0,chicago,Northeast,2024-01-23,platinum ,6.0,$409.50,3.9
+C-2568,Customer_2568,MALE,41.0,los angeles ,South,08-28-2024,silver,7.0, $352.0 ,4.1
+C-2117,Customer_2117,Male,34.0,los angeles ,Northeast,28/05/2024,GOLD ,3.0,$255.74,4.3
+C-2929,Customer_2929,unknown,38.0,chicago,Northeast,"Feb 11, 2024",Silver,3.0,$263.35,3.9
+C-2654,Customer_2654,Non-Binary,23.0,  Chicago,Midwest,"May 08, 2024",Silver,3.0,USD 120.36,3.9
+C-3129,Customer_3129,N/A,40.0,Seattle,Northeast,"Jan 02, 2024",GOLD ,3.0,$322.39,3.4
+C-3143,Customer_3143,Non-Binary,21.0,HOUSTON,West,03-15-2024,GOLD ,5.0,294.51,2.9
+C-2817,Customer_2817,Female,36.0,New York,Northeast,10/02/2024,Silver,9.0,$134.43,4.0
+C-2830,Customer_2830,F,37.0,Seattle,Midwest,2024/04/30,bronze,5.0,USD 388.84,3.3
+C-2121,Customer_2121,Non-Binary,43.0,chicago,Northeast,2024-08-05,gold,1.0,$323.08,4.1
+C-2875,Customer_2875,female,31.0,HOUSTON,West,2024/10/21,Basic,5.0,466.11,5.0
+C-3054,Customer_3054,N/A,33.0,Los Angeles,Midwest,"Nov 25, 2024",gold,7.0,USD 166.44,3.0
+C-2826,Customer_2826,Non-Binary,35.0,Los Angeles,Midwest,2024-12-09,platinum ,5.0,USD 131.91,2.6
+C-2063,Customer_2063,Non-Binary,,miami ,West,02-03-2024,Bronze,8.0,404.64,3.7
+C-3149,Customer_3149,female,37.0,chicago,Northeast,"Jan 14, 2024",Bronze,1.0,$152.73,3.2
+C-2454,Customer_2454,Non-Binary,27.0,miami ,Midwest,"Jun 21, 2024",platinum ,9.0,USD 81.66,4.0
+C-2516,Customer_2516,Female,36.0,Houston,South,2024-11-24,silver,2.0, $206.7 ,4.7
+C-2571,Customer_2571,Female,36.0,new york,West,2024-10-18,bronze,2.0,273.50,3.4
+C-2224,Customer_2224,male ,42.0,Seattle,South,"Aug 21, 2024",Gold,7.0, $301.1 ,4.1
+C-2614,Customer_2614,female,44.0,Miami,Midwest,"Apr 24, 2024",platinum ,3.0,USD 307.60,5.0
+C-2222,Customer_2222,MALE,26.0,NEW YORK ,Midwest,28/01/2024,Bronze,8.0,USD 121.08,3.9
+C-2345,Customer_2345,Female,33.0,HOUSTON,Northeast,2024/01/06,Basic,2.0,$177.69,4.5
+C-3049,Customer_3049,M,31.0,miami ,Northeast,"Dec 28, 2024",Basic,1.0,$547.50,4.8
+C-2466,Customer_2466,male ,21.0,Los Angeles,Midwest,2024-09-04,Gold,9.0,USD 157.14,2.1
+C-2053,Customer_2053,Non-Binary,24.0,  Chicago,Northeast,09-08-2024,platinum ,5.0,$150.75,
+C-3130,Customer_3130,male ,52.0,miami ,Midwest,2024/11/06,Silver,7.0,USD 482.10,3.1
+C-2486,Customer_2486,F,,chicago,Midwest,2024-07-02,Platinum,7.0,USD 105.94,3.8
+C-2171,Customer_2171,Female,17.0,Los Angeles,West,2024-11-23,bronze,4.0,397.30,4.1
+C-2985,Customer_2985,N/A,18.0,Seattle,Northeast,2024/02/24,Silver,1.0,$484.62,4.9
+C-2156,Customer_2156,f ,49.0,Miami,South,2024-12-12,gold,5.0, $106.8 ,3.9
+C-2983,Customer_2983,unknown,31.0,Miami,West,09-21-2024,GOLD ,5.0,138.43,4.4
+C-2601,Customer_2601,Non-Binary,42.0,Seattle,Northeast,2024-13-45,platinum ,1.0,$219.97,4.3
+C-3200,Customer_3200,Male,31.0,los angeles ,South,2024/01/24,gold,7.0, $244.9 ,3.4
+C-2249,Customer_2249,male ,31.0,NEW YORK ,Northeast,"Nov 13, 2024",Silver,5.0,$280.57,4.2
+C-2442,Customer_2442,MALE,36.0,Miami,Midwest,04/06/2024,bronze,9.0,USD 291.72,4.6
+C-3120,Customer_3120,male ,24.0,chicago,South,2024/02/16,bronze,7.0, $671.2 ,3.7
+C-3133,Customer_3133,N/A,35.0,Miami,Northeast,05-20-2024,Bronze,9.0,$261.03,
+C-2543,Customer_2543,MALE,,Houston,West,11-08-2024,Silver,9.0,315.65,3.8
+C-2702,Customer_2702,female,26.0,Los Angeles,Midwest,01/03/2024,Basic,4.0,USD 191.54,3.9
+C-2118,Customer_2118,MALE,,Miami,Midwest,07-17-2024,Basic,9.0,USD 338.66,4.1
+C-2795,Customer_2795,Male,43.0,Miami,,2024/05/07,Platinum,2.0,85.15,
+C-2629,Customer_2629,male,45.0,Miami,Northeast,"Mar 27, 2024",,5.0,$615.20,2.4
+C-2761,Customer_2761,unknown,39.0,Houston,Northeast,2024-07-15,GOLD ,2.0,$59.66,3.9
+C-3147,Customer_3147,Non-Binary,12.0,chicago,West,17/01/2024,bronze,6.0,296.00,4.3
+C-2292,Customer_2292,F,37.0,Houston,South,03/09/2024,Bronze,8.0, $532.9 ,3.9
+C-3076,Customer_3076,Female,44.0,Los Angeles,South,2024-03-08,Bronze,5.0, $677.9 ,4.9
+C-2382,Customer_2382,F,,new york,,28/02/2024,Gold,5.0,USD 297.39,4.7
+C-3196,Customer_3196,female,39.0,Miami,South,2024-08-03,Gold,2.0, $331.1 ,3.9
+C-2871,Customer_2871,N/A,,los angeles ,West,2024-12-27,Platinum,3.0,462.42,3.5
+C-2201,Customer_2201,Female,27.0,Los Angeles,Northeast,2024-06-17,Basic,6.0,$276.10,2.6
+C-2597,Customer_2597,Female,24.0,new york,Northeast,15/06/2024,platinum ,1.0,$439.30,3.1
+C-3039,Customer_3039,Male,,HOUSTON,West,"Sep 24, 2024",platinum ,6.0,195.06,2.8
+C-3174,Customer_3174,MALE,41.0,Miami,Midwest,"Oct 03, 2024",Silver,8.0,USD 68.65,3.3
+C-2571,Customer_2571,Female,36.0,new york,West,2024-10-18,bronze,2.0,273.50,3.4
+C-2758,Customer_2758,male ,22.0,Seattle,Midwest,02-06-2024,GOLD ,7.0,USD 269.47,2.3
+C-3009,Customer_3009,Female,57.0,Seattle,Northeast,"Nov 21, 2024",Basic,3.0,$197.17,4.2
+C-2506,Customer_2506,Female,44.0,Houston,Midwest,2024-02-29,platinum ,8.0,USD 133.85,4.5
+C-2349,Customer_2349,Non-Binary,17.0,los angeles ,Northeast,"Apr 29, 2024",,1.0,$78.21,3.6
+C-3180,Customer_3180,male ,40.0,Seattle,South,2024/02/24,Silver,2.0, $296.9 ,3.8
+C-2391,Customer_2391,MALE,28.0,HOUSTON,West,2024-04-16,Bronze,4.0,293.31,2.5
+C-2341,Customer_2341,N/A,210.0,  Chicago,Northeast,2024-04-23,Platinum,3.0,$106.02,
+C-2616,Customer_2616,N/A,25.0,Miami,South,2024-02-14,Silver,3.0, $283.3 ,3.5
+C-2155,Customer_2155,Female,27.0,Miami,West,2024/07/17,Silver,3.0,89.03,3.9
+C-3141,Customer_3141,Female,27.0,chicago,Northeast,2024-10-24,platinum ,3.0,$199.20,5.0
+C-2814,Customer_2814,Non-Binary,47.0,  Chicago,Midwest,"Aug 08, 2024",Bronze,6.0,USD 218.13,2.6
+C-2078,Customer_2078,unknown,20.0,Miami,Midwest,11-29-2024,GOLD ,7.0,USD 145.86,5.0
+C-2288,Customer_2288,Non-Binary,10.0,Houston,South,04-26-2024,bronze,7.0, $488.0 ,3.7
+C-2323,Customer_2323,Non-Binary,46.0,Los Angeles,West,07-26-2024,GOLD ,8.0,154.74,3.8
+C-2879,Customer_2879,unknown,37.0,HOUSTON,West,"Feb 11, 2024",Basic,7.0,264.99,2.9
+C-2878,Customer_2878,male,44.0,los angeles ,Midwest,10-20-2024,GOLD ,2.0,USD 220.29,3.3
+C-3107,Customer_3107,Non-Binary,32.0,HOUSTON,West,30/11/2024,GOLD ,6.0,390.23,4.6
+C-2083,Customer_2083,unknown,15.0,Houston,West,03-06-2024,Bronze,8.0,290.48,3.0
+C-2846,Customer_2846,f ,36.0,Miami,Midwest,2024-02-23,silver,5.0,USD 355.80,3.2
+C-2465,Customer_2465,Male,35.0,Los Angeles,Northeast,2024/06/30,Bronze,6.0,$221.68,3.1
+C-2862,Customer_2862,Male,38.0,Seattle,Midwest,20/07/2024,Gold,1.0,USD 206.07,3.9
+C-3024,Customer_3024,N/A,32.0,Los Angeles,South,"Nov 09, 2024",silver,5.0, $510.9 ,4.4
+C-2975,Customer_2975,Male,37.0,HOUSTON,West,2024/04/04,Gold,8.0,151.68,4.2
+C-2424,Customer_2424,male,46.0,  Chicago,South,"Mar 03, 2024",Gold,1.0, $252.4 ,3.7
+C-2334,Customer_2334,M,25.0,Miami,Midwest,"May 22, 2024",platinum ,8.0,USD 139.49,3.9
+C-2011,Customer_2011,Non-Binary,51.0,los angeles ,West,2024-04-27,bronze,9.0,309.23,3.6
+C-2739,Customer_2739,Female,24.0,miami ,West,"Mar 11, 2024",Silver,1.0,430.18,4.6
+C-2471,Customer_2471,MALE,45.0,Los Angeles,West,2024-05-05,Silver,9.0,244.76,
+C-2033,Customer_2033,male,48.0,miami ,Northeast,08-27-2024,Basic,3.0,$291.96,3.4
+C-2903,Customer_2903,f ,48.0,  Chicago,West,06-13-2024,,1.0,480.89,4.0
+C-2414,Customer_2414,male,35.0,Seattle,Midwest,"Aug 23, 2024",Gold,8.0,USD 159.67,
+C-2581,Customer_2581,male,40.0,miami ,,2024-12-14,platinum ,8.0,$144.66,4.3
+C-2383,Customer_2383,Female,,miami ,West,12-04-2024,Platinum,3.0,162.58,3.5
+C-2882,Customer_2882,F,35.0,Miami,Midwest,13/09/2024,Silver,3.0,USD 254.92,2.3
+C-3029,Customer_3029,N/A,2.0,Houston,Northeast,"Jan 21, 2024",Bronze,3.0,$107.72,5.0
+C-3170,Customer_3170,N/A,48.0,miami ,Midwest,2024/05/31,Basic,9.0,USD 406.83,2.9
+C-2896,Customer_2896,MALE,43.0,NEW YORK ,South,2024-05-28,silver,9.0, $166.4 ,3.6
+C-3194,Customer_3194,N/A,32.0,los angeles ,Midwest,"Jan 14, 2024",gold,7.0,USD 312.60,4.0
+C-2379,Customer_2379,Female,39.0,  Chicago,West,"Oct 17, 2024",platinum ,2.0,213.14,4.3
+C-2090,Customer_2090,Non-Binary,42.0,NEW YORK ,Midwest,2024/11/25,GOLD ,9.0,USD 141.84,4.8
+C-3168,Customer_3168,f ,44.0,miami ,South,11-01-2024,Platinum,2.0, $159.3 ,2.5
+C-2602,Customer_2602,unknown,31.0,Miami,Midwest,20/12/2024,bronze,1.0,USD 386.76,3.7
+C-2214,Customer_2214,Female,49.0,Seattle,Midwest,"Apr 21, 2024",GOLD ,1.0,USD 594.27,3.1
+C-2333,Customer_2333,unknown,46.0,new york,Northeast,07-26-2024,silver,2.0,$420.43,2.2
+C-2134,Customer_2134,f ,4.0,New York,Midwest,"Mar 09, 2024",Gold,6.0,USD 244.61,3.6
+C-2347,Customer_2347,female,53.0,chicago,West,15/01/2024,Bronze,7.0,443.08,4.3
+C-2919,Customer_2919,N/A,36.0,new york,West,"Jun 03, 2024",silver,9.0,491.38,3.6
+C-2008,Customer_2008,male,49.0,Houston,South,03-06-2024,platinum ,5.0, $286.7 ,4.2
+C-2900,Customer_2900,Male,41.0,chicago,South,2024/08/08,Gold,8.0, $253.1 ,3.5
+C-2321,Customer_2321,f ,28.0,Miami,Northeast,2024-10-01,bronze,8.0,$301.43,3.7
+C-3079,Customer_3079,M,54.0,New York,West,"Mar 03, 2024",platinum ,1.0,176.44,5.0
+C-2188,Customer_2188,unknown,13.0,New York,South,05-31-2024,GOLD ,1.0, $88.9 ,4.3
+C-2635,Customer_2635,F,15.0,Los Angeles,West,2024/05/06,Basic,3.0,335.03,
+C-2553,Customer_2553,Male,41.0,NEW YORK ,Northeast,12-21-2024,Gold,8.0,$406.99,4.1
+C-2305,Customer_2305,Male,36.0,New York,Northeast,2024/10/31,Bronze,3.0,$547.41,5.0
+C-2032,Customer_2032,Female,25.0,HOUSTON,South,31/01/2024,Platinum,4.0, $58.7 ,5.0
+C-2892,Customer_2892,male,30.0,  Chicago,South,10/10/2024,platinum ,6.0, $350.9 ,3.7
+C-2685,Customer_2685,male ,12.0,NEW YORK ,Northeast,2024/01/24,Silver,6.0,$434.06,3.9
+C-3111,Customer_3111,f ,40.0,chicago,West,2024-08-25,GOLD ,9.0,310.71,2.8
+C-2241,Customer_2241,Female,54.0,miami ,Northeast,2024-06-26,GOLD ,1.0,$427.41,3.1
+C-2068,Customer_2068,N/A,46.0,chicago,South,04-17-2024,Silver,9.0, $221.1 ,4.5
+C-2175,Customer_2175,Non-Binary,36.0,NEW YORK ,West,2024/04/23,Gold,5.0,140.48,5.0
+C-2767,Customer_2767,N/A,45.0,Houston,West,27/01/2024,platinum ,7.0,196.93,3.3
+C-2324,Customer_2324,female,24.0,Houston,South,"Oct 10, 2024",gold,1.0, $342.9 ,3.5
+C-2246,Customer_2246,female,42.0,New York,Midwest,2024-03-01,GOLD ,6.0,USD 352.69,3.8
+C-2057,Customer_2057,female,32.0,los angeles ,,18/07/2024,Gold,6.0,$199.11,2.1
+C-2631,Customer_2631,female,36.0,Seattle,West,2024-06-26,platinum ,5.0,215.00,5.0
+C-2584,Customer_2584,Female,41.0,Miami,South,"Nov 17, 2024",Basic,3.0, $116.7 ,4.7
+C-3104,Customer_3104,male,53.0,los angeles ,South,"Feb 22, 2024",Silver,9.0, $484.8 ,4.5
+C-2146,Customer_2146,unknown,39.0,new york,Midwest,2024-05-20,platinum ,6.0,USD 148.87,2.8
+C-2091,Customer_2091,N/A,39.0,Miami,West,2024-06-28,Silver,6.0,204.77,3.3
+C-3151,Customer_3151,female,38.0,Miami,West,2024-03-10,GOLD ,2.0,284.78,2.9
+C-2393,Customer_2393,Non-Binary,30.0,Miami,Northeast,09-08-2024,GOLD ,2.0,$307.34,3.7
+C-2913,Customer_2913,Male,40.0,New York,Northeast,10-18-2024,gold,1.0,$127.23,3.5
+C-2683,Customer_2683,Female,41.0,Seattle,West,07-14-2024,bronze,4.0,198.60,4.6
+C-2311,Customer_2311,unknown,36.0,Miami,West,2024-11-22,silver,4.0,168.38,4.8
+C-2360,Customer_2360,Female,27.0,New York,South,2024/10/28,GOLD ,1.0, $175.1 ,4.0
+C-2094,Customer_2094,male ,37.0,new york,Midwest,"Feb 07, 2024",Basic,6.0,USD 263.20,4.1
+C-3022,Customer_3022,M,27.0,Seattle,Midwest,13/04/2024,gold,1.0,USD 362.32,4.5
+C-3059,Customer_3059,f ,43.0,chicago,West,"Aug 23, 2024",GOLD ,4.0,206.15,3.6
+C-2377,Customer_2377,Female,16.0,chicago,Northeast,01/10/2024,Platinum,7.0,$448.73,4.3
+C-2244,Customer_2244,Male,50.0,Seattle,South,"Dec 25, 2024",GOLD ,6.0, $214.4 ,4.4
+C-3113,Customer_3113,M,55.0,Houston,Northeast,10-30-2024,Silver,7.0,$397.14,3.3
+C-2088,Customer_2088,Non-Binary,175.0,HOUSTON,South,04-12-2024,gold,9.0, $157.6 ,2.7
+C-2215,Customer_2215,female,49.0,miami ,West,2024/04/17,platinum ,8.0,249.60,5.0
+C-2445,Customer_2445,unknown,28.0,Houston,Northeast,2024/02/02,Gold,9.0,$300.73,3.1
+C-2174,Customer_2174,f ,29.0,los angeles ,Midwest,"Apr 03, 2024",GOLD ,3.0,USD 186.15,4.9
+C-3195,Customer_3195,F,38.0,miami ,West,2024/04/29,bronze,5.0,308.58,3.3
+C-2426,Customer_2426,f ,26.0,Seattle,Midwest,2024-10-14,GOLD ,5.0,USD 245.66,4.5
+C-3075,Customer_3075,Female,31.0,HOUSTON,West,2024/08/07,gold,2.0,317.47,3.8
+C-2119,Customer_2119,Female,25.0,Houston,West,"Jan 02, 2024",Basic,7.0,343.33,4.4
+C-2120,Customer_2120,MALE,25.0,New York,South,2024/12/05,Platinum,5.0, $67.0 ,5.0
+C-2979,Customer_2979,unknown,52.0,los angeles ,West,"Jun 03, 2024",Gold,2.0,304.45,4.8
+C-3190,Customer_3190,male ,33.0,New York,Midwest,2024/10/05,Basic,8.0,USD 251.21,2.7
+C-2001,Customer_2001,Female,26.0,  Chicago,Northeast,2024-09-11,,4.0,$321.59,3.7
+C-2395,Customer_2395,Female,39.0,New York,West,2024/03/06,platinum ,4.0,382.46,3.3
+C-2402,Customer_2402,F,38.0,New York,Midwest,01/12/2024,silver,9.0,USD 488.39,3.5
+C-2405,Customer_2405,Female,23.0,Miami,Northeast,2024/01/12,bronze,9.0,$122.11,3.0
+C-2898,Customer_2898,f ,38.0,los angeles ,Midwest,09-14-2024,Bronze,1.0,USD 350.31,3.3
+C-3084,Customer_3084,Female,40.0,los angeles ,,"Jul 03, 2024",,1.0, $224.9 ,3.5
+C-2163,Customer_2163,F,35.0,New York,West,05-23-2024,GOLD ,2.0,198.92,3.1
+C-2115,Customer_2115,Female,32.0,New York,West,2024/08/19,Silver,7.0,165.53,3.3
+C-2671,Customer_2671,N/A,24.0,NEW YORK ,West,2024-07-17,gold,7.0,161.48,3.7
+C-2151,Customer_2151,male,44.0,New York,West,2024-11-04,GOLD ,5.0,258.49,2.6
+C-2854,Customer_2854,female,29.0,miami ,Midwest,"Aug 08, 2024",Bronze,9.0,USD 293.76,4.2
+C-3015,Customer_3015,Female,44.0,Seattle,West,2024/05/08,platinum ,9.0,336.17,4.9
+C-2562,Customer_2562,female,24.0,Seattle,Midwest,05/08/2024,,4.0,USD 354.76,3.3
+C-2369,Customer_2369,male ,50.0,chicago,Northeast,"Nov 27, 2024",bronze,6.0,$333.28,3.3
+C-2544,Customer_2544,F,45.0,chicago,South,"Sep 29, 2024",,5.0,,3.6
+C-2478,Customer_2478,female,51.0,New York,Midwest,07-05-2024,Platinum,9.0,USD 266.36,4.4
+C-3165,Customer_3165,N/A,20.0,  Chicago,Northeast,2024/08/22,Bronze,4.0,$199.71,3.7
+C-2533,Customer_2533,unknown,17.0,Seattle,Northeast,05-27-2024,Platinum,2.0,$362.09,3.4
+C-2626,Customer_2626,F,0.0,HOUSTON,Midwest,2024-08-22,Silver,7.0,USD 265.35,5.0
+C-2693,Customer_2693,Non-Binary,,HOUSTON,Northeast,12-31-2024,bronze,8.0,$287.67,4.1
+C-2513,Customer_2513,Female,13.0,Houston,Northeast,01-30-2024,GOLD ,2.0,-$120.00,4.2
+C-2857,Customer_2857,f ,32.0,  Chicago,Northeast,16/04/2024,Silver,4.0,$309.59,3.0
+C-2073,Customer_2073,Non-Binary,23.0,New York,Northeast,06-09-2024,silver,4.0,$686.45,4.1
+C-2921,Customer_2921,N/A,43.0,new york,Northeast,2024-03-22,silver,2.0,$190.96,
+C-2808,Customer_2808,unknown,36.0,Seattle,South,03-13-2024,silver,3.0, $440.1 ,2.9
+C-2259,Customer_2259,f ,32.0,Miami,West,"Dec 09, 2024",platinum ,7.0,211.61,2.5
+C-2625,Customer_2625,unknown,,Seattle,Northeast,2024/03/15,bronze,4.0,$423.52,5.0
+,Customer_2827,female,47.0,Seattle,,02/11/2024,bronze,7.0,180.87,4.0
+C-2235,Customer_2235,Male,16.0,  Chicago,West,2024/09/13,Platinum,6.0,295.92,4.5
+C-2136,Customer_2136,unknown,28.0,Seattle,South,2024-04-01,Platinum,4.0, $340.7 ,3.5
+C-2617,Customer_2617,MALE,38.0,los angeles ,Northeast,11/10/2024,Gold,1.0,$190.62,2.8
+C-2517,Customer_2517,Non-Binary,33.0,New York,Northeast,10/03/2024,Silver,2.0,$342.28,4.2
+C-2931,Customer_2931,F,37.0,New York,West,2024-12-24,silver,4.0,441.38,4.1
+C-2837,Customer_2837,Male,49.0,NEW YORK ,Northeast,15/01/2024,Bronze,5.0,$320.02,3.6
+C-2843,Customer_2843,Non-Binary,23.0,New York,West,04-14-2024,Gold,2.0,69.55,2.4
+C-2803,Customer_2803,Non-Binary,33.0,Los Angeles,West,02-25-2024,Bronze,4.0,363.60,3.4
+C-2852,Customer_2852,Female,11.0,Miami,South,29/08/2024,gold,1.0, $359.0 ,
+C-2810,Customer_2810,N/A,41.0,new york,Midwest,2024/10/27,Gold,1.0,USD 398.55,4.9
+C-2593,Customer_2593,female,33.0,NEW YORK ,Northeast,10-23-2024,bronze,9.0,$197.31,3.5
+C-3091,Customer_3091,unknown,19.0,miami ,West,2024-08-26,Gold,4.0,191.97,3.6
+C-2502,Customer_2502,F,34.0,  Chicago,Midwest,11/07/2024,gold,3.0,USD 405.47,4.2
+C-2539,Customer_2539,f ,27.0,los angeles ,,"Dec 01, 2024",gold,7.0,247.97,4.0
+C-3020,Customer_3020,N/A,8.0,chicago,South,2024/11/28,Bronze,8.0, $512.8 ,3.7
+C-2729,Customer_2729,F,31.0,Los Angeles,Northeast,"Feb 21, 2024",GOLD ,9.0,$68.34,3.4
+C-2582,Customer_2582,M,45.0,Seattle,Midwest,11/03/2024,Bronze,6.0,USD 215.71,3.9
+C-2344,Customer_2344,F,24.0,New York,South,"Mar 18, 2024",platinum ,3.0, $94.7 ,3.9
+C-2997,Customer_2997,Female,35.0,NEW YORK ,Northeast,24/05/2024,gold,8.0,$369.17,4.9
+C-2936,Customer_2936,Non-Binary,22.0,Los Angeles,South,2024-11-18,Basic,2.0, $271.6 ,3.6
+C-2294,Customer_2294,male,28.0,Houston,Midwest,"Apr 29, 2024",silver,7.0,USD 362.68,5.0
+C-2365,Customer_2365,f ,52.0,New York,Northeast,2024/03/26,Silver,9.0,$220.92,4.5
+C-3157,Customer_3157,Female,19.0,NEW YORK ,Northeast,11/08/2024,silver,2.0,$136.55,2.4
+C-2660,Customer_2660,male,33.0,los angeles ,South,2024/03/07,silver,9.0, $456.6 ,3.9
+C-2015,Customer_2015,Non-Binary,39.0,Los Angeles,West,2024/07/08,silver,9.0,138.81,3.6
+C-2687,Customer_2687,female,11.0,Los Angeles,West,02/11/2024,gold,4.0,665.32,3.8
+C-2087,Customer_2087,male ,45.0,Los Angeles,West,20/09/2024,Silver,1.0,173.40,1.9
+C-2371,Customer_2371,male,47.0,los angeles ,West,2024-04-23,Silver,6.0,506.78,4.3
+C-2166,Customer_2166,Male,31.0,Los Angeles,Midwest,2024-07-16,Gold,7.0,USD 266.54,5.0
+C-2132,Customer_2132,f ,29.0,miami ,South,07/08/2024,Platinum,9.0, $309.4 ,2.9
+C-2336,Customer_2336,f ,34.0,los angeles ,South,2024-06-26,Platinum,9.0, $469.8 ,3.1
+C-2060,Customer_2060,Non-Binary,46.0,new york,South,2024/11/01,GOLD ,6.0, $176.3 ,4.2
+C-2710,Customer_2710,Female,44.0,HOUSTON,Midwest,2024/06/23,Silver,2.0,USD 521.72,4.0
+C-2952,Customer_2952,female,46.0,miami ,South,30/10/2024,GOLD ,5.0, $558.7 ,2.8
+C-2677,Customer_2677,male,17.0,NEW YORK ,Northeast,31/12/2024,Silver,8.0,$211.76,4.4
+C-2355,Customer_2355,Female,29.0,  Chicago,West,2024/01/09,Gold,3.0,104.29,
+C-2781,Customer_2781,F,39.0,Houston,Northeast,2024-03-22,silver,1.0,$290.32,5.0
+C-2425,Customer_2425,unknown,44.0,HOUSTON,Northeast,2024/07/28,Gold,4.0,$245.46,
+C-2293,Customer_2293,f ,39.0,HOUSTON,Northeast,10-06-2024,silver,7.0,$69.73,3.8
+C-2042,Customer_2042,F,42.0,New York,Midwest,07/04/2024,Silver,9.0,USD 94.68,3.2
+C-3094,Customer_3094,Non-Binary,38.0,miami ,Midwest,"Apr 08, 2024",Bronze,2.0,USD 131.53,2.7
+C-2330,Customer_2330,F,28.0,Seattle,Midwest,2024/04/16,GOLD ,5.0,USD 201.60,4.0
+C-2615,Customer_2615,male ,17.0,new york,West,2024/09/22,GOLD ,5.0,257.45,2.0
+C-2430,Customer_2430,N/A,38.0,new york,Midwest,2024/07/14,,1.0,USD 601.60,4.0
+C-2080,Customer_2080,Male,35.0,Seattle,South,2024/05/06,silver,2.0, $244.0 ,4.5
+C-2694,Customer_2694,N/A,14.0,miami ,,"Apr 08, 2024",bronze,2.0,USD 250.14,3.6
+C-2029,Customer_2029,MALE,43.0,NEW YORK ,Northeast,"Feb 03, 2024",platinum ,8.0,$97.09,4.7
+C-2708,Customer_2708,Female,39.0,NEW YORK ,South,01-11-2024,gold,9.0, $626.4 ,3.9
+C-2893,Customer_2893,Male,51.0,NEW YORK ,Northeast,04-06-2024,Basic,8.0,$357.94,
+C-2987,Customer_2987,Female,,miami ,West,09/01/2024,Platinum,3.0,202.04,3.8
+C-2961,Customer_2961,unknown,34.0,Los Angeles,Northeast,2024-12-25,Platinum,2.0,$214.20,3.6
+C-2891,Customer_2891,Male,52.0,Seattle,West,2024-01-16,GOLD ,7.0,"$15,400.00",4.2
+C-2255,Customer_2255,Male,44.0,los angeles ,West,2024/02/29,GOLD ,1.0,84.59,3.8
+C-2161,Customer_2161,M,21.0,NEW YORK ,Northeast,2024-07-23,GOLD ,7.0,$408.70,3.9
+C-2459,Customer_2459,male,38.0,Los Angeles,West,"Dec 07, 2024",bronze,5.0,218.30,5.0
+C-2384,Customer_2384,Female,21.0,los angeles ,South,"May 27, 2024",Silver,3.0, $254.7 ,3.5
+C-2314,Customer_2314,Female,31.0,HOUSTON,Midwest,"Apr 05, 2024",Gold,7.0,USD 153.39,3.8
+C-2085,Customer_2085,M,17.0,Houston,Northeast,2024/12/08,bronze,3.0,$383.51,4.9
+C-2575,Customer_2575,Female,46.0,new york,West,2024/09/12,Platinum,1.0,178.17,3.9
+C-2763,Customer_2763,unknown,47.0,Houston,West,03-03-2024,,6.0,111.59,2.3
+C-2137,Customer_2137,MALE,61.0,Houston,Northeast,29/10/2024,Bronze,8.0,$331.05,3.3
+C-2112,Customer_2112,M,38.0,Houston,South,01/01/2024,Platinum,9.0, $263.8 ,3.9
+C-2195,Customer_2195,unknown,21.0,miami ,West,2024/04/05,Silver,9.0,227.09,3.4
+C-2853,Customer_2853,male ,24.0,Miami,Northeast,02-06-2024,Platinum,9.0,$322.76,3.3
+C-2179,Customer_2179,Female,29.0,  Chicago,West,"May 23, 2024",GOLD ,6.0,415.76,3.1
+C-2556,Customer_2556,Male,27.0,los angeles ,South,2024-06-09,Silver,1.0, $385.1 ,
+C-2724,Customer_2724,male,45.0,  Chicago,South,"Dec 19, 2024",gold,8.0, $337.4 ,5.0
+C-2860,Customer_2860,Female,53.0,miami ,South,2024/05/21,silver,3.0, $401.1 ,2.8
+C-2497,Customer_2497,M,47.0,New York,Northeast,15/07/2024,platinum ,8.0,$127.82,4.1
+C-3185,Customer_3185,M,51.0,Miami,Northeast,2024/03/07,Silver,6.0,$474.94,3.7
+C-2806,Customer_2806,MALE,23.0,  Chicago,Midwest,2024-01-02,Platinum,5.0,USD 286.67,3.2
+C-2130,Customer_2130,Non-Binary,59.0,Miami,Midwest,2024/07/28,silver,1.0,USD 387.06,1.9
+C-2716,Customer_2716,male ,18.0,new york,South,2024-01-26,Bronze,9.0, $164.3 ,3.4
+C-2338,Customer_2338,male,52.0,HOUSTON,Midwest,01-27-2024,Gold,9.0,USD 146.60,
+C-2678,Customer_2678,F,35.0,los angeles ,Midwest,06-09-2024,Platinum,3.0,USD 94.51,4.6
+C-2609,Customer_2609,F,39.0,NEW YORK ,Northeast,"Nov 12, 2024",Basic,2.0,$199.00,3.2
+C-2125,Customer_2125,Male,38.0,  Chicago,Northeast,2024/02/13,Gold,1.0,$317.68,2.8
+C-2196,Customer_2196,MALE,52.0,Houston,South,2024-07-07,Bronze,4.0, $111.7 ,4.3
+C-2227,Customer_2227,male,51.0,Houston,West,11/05/2024,Bronze,6.0,269.33,4.6
+C-2690,Customer_2690,F,40.0,Los Angeles,Midwest,2024/03/07,Basic,6.0,USD 154.67,5.0
+C-2269,Customer_2269,F,33.0,HOUSTON,Northeast,"May 06, 2024",Platinum,3.0,$150.97,4.0
+C-2153,Customer_2153,f ,39.0,NEW YORK ,Northeast,05-12-2024,platinum ,8.0,$795.22,3.4
+C-2910,Customer_2910,Female,41.0,miami ,Midwest,2024/10/21,Basic,7.0,USD 169.44,2.9
+C-2585,Customer_2585,Female,55.0,miami ,Northeast,2024/05/18,Gold,6.0,$254.40,
+C-2971,Customer_2971,f ,39.0,NEW YORK ,West,2024-03-30,Gold,8.0,169.46,3.8
+C-2104,Customer_2104,Male,42.0,new york,South,"Aug 24, 2024",silver,3.0, $160.7 ,3.7
+C-2594,Customer_2594,Non-Binary,17.0,new york,Midwest,"Jul 22, 2024",,7.0,USD 90.77,4.8
+C-3134,Customer_3134,unknown,39.0,miami ,Midwest,"Nov 18, 2024",platinum ,1.0,USD 75.33,4.1
+C-2787,Customer_2787,male,27.0,Miami,,20/11/2024,GOLD ,6.0,186.95,3.6
+C-2720,Customer_2720,f ,27.0,Miami,South,2024/12/12,Basic,1.0, $256.5 ,3.1
+C-2885,Customer_2885,unknown,48.0,Seattle,Northeast,2024/08/22,gold,9.0,$68.50,4.5
+C-2777,Customer_2777,N/A,51.0,NEW YORK ,Northeast,18/11/2024,bronze,5.0,$117.03,3.8
+C-2969,Customer_2969,f ,39.0,los angeles ,Northeast,"Apr 21, 2024",platinum ,5.0,$256.55,3.3
+C-2850,Customer_2850,N/A,,chicago,Midwest,2024/02/21,Silver,5.0,USD 201.72,3.0
+C-2895,Customer_2895,N/A,55.0,Seattle,West,2024/06/03,silver,5.0,252.71,3.6
+C-2228,Customer_2228,unknown,27.0,new york,South,07-17-2024,bronze,5.0, $202.9 ,4.8
+C-3156,Customer_3156,Non-Binary,27.0,chicago,South,2024-08-19,gold,8.0, $309.4 ,4.1
+C-2302,Customer_2302,N/A,43.0,Miami,Midwest,30/10/2024,platinum ,5.0,USD 39.11,2.1
+C-2855,Customer_2855,MALE,51.0,los angeles ,West,2024/02/09,Basic,8.0,260.97,2.9
+C-2276,Customer_2276,male,44.0,Seattle,South,2024-04-26,gold,9.0, $508.9 ,4.3
+C-2127,Customer_2127,female,32.0,new york,West,24/07/2024,GOLD ,5.0,312.46,
+C-2406,Customer_2406,F,41.0,  Chicago,Midwest,2024-07-17,Platinum,8.0,USD 337.23,4.1
+C-2776,Customer_2776,Female,30.0,chicago,South,2024-03-30,silver,6.0, $323.1 ,4.7
+,Customer_2822,male ,43.0,HOUSTON,Midwest,03/12/2024,Gold,3.0,USD 232.94,5.0
+C-2712,Customer_2712,Male,29.0,Seattle,South,28/08/2024,gold,9.0, $333.9 ,3.4
+C-2766,Customer_2766,f ,30.0,new york,Midwest,2024-10-11,GOLD ,8.0,USD 307.28,3.4
+C-2684,Customer_2684,Non-Binary,43.0,new york,South,"Sep 25, 2024",,2.0, $151.0 ,4.9
+C-2750,Customer_2750,female,22.0,New York,Midwest,2024/08/24,Basic,3.0,USD 262.44,4.7
+C-3159,Customer_3159,unknown,32.0,chicago,West,"Aug 05, 2024",GOLD ,5.0,488.34,4.4
+C-2037,Customer_2037,N/A,25.0,HOUSTON,Northeast,10/04/2024,Platinum,8.0,$106.91,3.5
+C-2140,Customer_2140,unknown,44.0,NEW YORK ,South,2024/10/25,Platinum,8.0, $80.8 ,3.7
+C-2304,Customer_2304,MALE,46.0,  Chicago,South,"May 13, 2024",platinum ,6.0, $349.0 ,5.0
+C-2268,Customer_2268,Female,29.0,miami ,South,10-12-2024,Silver,8.0, $248.7 ,4.3
+C-2835,Customer_2835,N/A,33.0,Los Angeles,West,2024/10/16,Silver,8.0,449.03,3.8
+C-2534,Customer_2534,female,48.0,miami ,Midwest,"Jul 10, 2024",Platinum,5.0,USD 352.28,4.8
+C-2546,Customer_2546,N/A,26.0,  Chicago,Midwest,2024-06-25,Silver,3.0,USD 76.35,2.3
+C-2213,Customer_2213,MALE,52.0,Los Angeles,Northeast,11-01-2024,,8.0,$461.34,3.0
+C-2897,Customer_2897,Female,30.0,Los Angeles,Northeast,03/07/2024,Silver,6.0,$263.07,3.8
+C-2469,Customer_2469,Female,28.0,  Chicago,Northeast,"May 03, 2024",Platinum,8.0,$164.14,4.8
+C-2199,Customer_2199,N/A,58.0,miami ,West,"May 23, 2024",Bronze,6.0,94.98,4.0
+C-3061,Customer_3061,Non-Binary,22.0,NEW YORK ,Northeast,2024-10-23,gold,1.0,$174.73,5.0
+C-2868,Customer_2868,N/A,25.0,Miami,South,04-24-2024,silver,5.0, $143.9 ,5.0
+C-2673,Customer_2673,unknown,41.0,NEW YORK ,Northeast,05-13-2024,platinum ,3.0,$146.83,3.5
+C-2917,Customer_2917,male ,16.0,los angeles ,Northeast,01/06/2024,Bronze,1.0,$271.80,4.4
+C-2528,Customer_2528,N/A,46.0,Los Angeles,South,10-11-2024,Gold,1.0, $131.0 ,4.1
+C-2676,Customer_2676,MALE,29.0,Houston,South,2024-10-13,Silver,9.0, $193.8 ,3.4
+C-3087,Customer_3087,male ,49.0,  Chicago,West,30/11/2024,Bronze,5.0,174.72,5.0
+,Customer_2815,N/A,39.0,los angeles ,West,2024/04/07,bronze,2.0,107.85,5.0
+C-2242,Customer_2242,male,49.0,  Chicago,Midwest,21/03/2024,Basic,6.0,USD 464.74,4.5
+C-2343,Customer_2343,F,31.0,Los Angeles,West,04-21-2024,platinum ,4.0,580.16,3.9
+C-2550,Customer_2550,MALE,46.0,new york,Midwest,2024/02/23,platinum ,6.0,USD 273.04,3.4
+C-2387,Customer_2387,Female,28.0,  Chicago,,25/08/2024,,4.0,537.67,3.9
+C-3138,Customer_3138,Female,46.0,NEW YORK ,Midwest,09-17-2024,gold,3.0,USD 117.81,5.0
+C-2967,Customer_2967,unknown,23.0,Miami,West,27/08/2024,Basic,2.0,196.05,3.2
+C-2207,Customer_2207,f ,42.0,HOUSTON,West,06/11/2024,silver,4.0,159.23,3.6
+C-2296,Customer_2296,female,24.0,  Chicago,South,2024-03-03,bronze,6.0, $95.9 ,3.9
+C-2696,Customer_2696,F,27.0,chicago,South,2024-07-24,Gold,1.0, $213.7 ,4.7
+C-3072,Customer_3072,f ,13.0,chicago,South,14/01/2024,platinum ,4.0, $207.1 ,3.9
+C-2074,Customer_2074,f ,40.0,Seattle,Midwest,"Aug 12, 2024",Silver,7.0,USD 373.66,3.8
+C-2606,Customer_2606,female,,miami ,Midwest,2024-05-09,Bronze,1.0,USD 357.34,5.0
+C-2105,Customer_2105,MALE,28.0,  Chicago,Northeast,2024/04/08,GOLD ,1.0,$107.59,4.1
+C-3016,Customer_3016,Female,31.0,Los Angeles,South,2024-01-23,,4.0, $395.9 ,3.6
+C-3038,Customer_3038,MALE,34.0,Seattle,Midwest,10-24-2024,Bronze,8.0,USD 445.70,4.0
+C-3121,Customer_3121,Female,23.0,new york,,2024-07-27,,2.0,$164.31,3.3
+C-2017,Customer_2017,female,43.0,new york,Northeast,29/08/2024,bronze,5.0,$270.89,3.8
+C-2440,Customer_2440,Non-Binary,31.0,new york,South,2024/06/03,Platinum,3.0, $252.8 ,4.1
+C-2092,Customer_2092,F,31.0,NEW YORK ,South,28/05/2024,,2.0, $479.2 ,4.8
+C-2089,Customer_2089,male ,45.0,Seattle,Northeast,"Apr 24, 2024",Silver,3.0,$425.57,3.1
+C-3071,Customer_3071,male ,36.0,Houston,West,2024-11-01,silver,2.0,552.44,
+C-2909,Customer_2909,Female,21.0,NEW YORK ,Northeast,"Apr 07, 2024",gold,6.0,$165.16,5.0
+C-2451,Customer_2451,female,45.0,HOUSTON,West,2024-04-29,gold,120.0,64.18,3.7
+C-2718,Customer_2718,N/A,44.0,Seattle,Midwest,03-09-2024,silver,5.0,USD 139.04,4.9
+C-2103,Customer_2103,male,40.0,chicago,,04-15-2024,platinum ,2.0,198.76,3.8
+C-2239,Customer_2239,N/A,35.0,los angeles ,West,"Sep 27, 2024",Platinum,3.0,248.68,5.0
+C-2069,Customer_2069,female,42.0,  Chicago,Northeast,"Jul 04, 2024",Platinum,4.0,$362.37,2.7
+C-2943,Customer_2943,Female,42.0,NEW YORK ,West,07-28-2024,Bronze,7.0,230.27,3.4
+C-2247,Customer_2247,female,24.0,miami ,West,17/09/2024,platinum ,1.0,269.21,3.5
+C-2939,Customer_2939,M,37.0,New York,West,"Aug 29, 2024",Gold,4.0,140.61,4.8
+C-3105,Customer_3105,F,22.0,new york,,2024/01/16,Silver,1.0,$256.03,3.8
+C-2158,Customer_2158,f ,35.0,  Chicago,Midwest,03-27-2024,Platinum,5.0,USD 277.01,3.0
+C-2480,Customer_2480,N/A,36.0,miami ,South,2024/12/30,platinum ,4.0, $383.4 ,
+C-2839,Customer_2839,male ,39.0,new york,West,"Jan 27, 2024",silver,6.0,219.17,3.9
+C-2646,Customer_2646,Non-Binary,44.0,miami ,Midwest,2024-08-29,GOLD ,2.0,USD 116.88,2.6
+C-2006,Customer_2006,Female,40.0,Houston,Midwest,2024-06-21,gold,7.0,USD 447.29,4.5
+C-3112,Customer_3112,female,,Miami,South,16/06/2024,Basic,1.0, $563.0 ,3.8
+C-2872,Customer_2872,Male,33.0,Houston,South,29/10/2024,bronze,5.0, $127.2 ,3.6
+C-2966,Customer_2966,Non-Binary,46.0,HOUSTON,Midwest,2024-01-06,platinum ,7.0,USD 209.57,3.7
+C-2019,Customer_2019,Male,27.0,Houston,West,"Feb 12, 2024",Silver,5.0,312.96,2.9
+C-3034,Customer_3034,Non-Binary,33.0,NEW YORK ,Midwest,"Jan 12, 2024",GOLD ,6.0,USD 168.40,3.6
+C-2122,Customer_2122,M,31.0,miami ,Midwest,10/11/2024,Gold,9.0,USD 163.01,5.0
+C-2947,Customer_2947,F,38.0,NEW YORK ,West,18/08/2024,Gold,7.0,82.62,2.4
+C-2662,Customer_2662,male ,44.0,New York,Midwest,29/05/2024,GOLD ,6.0,USD 462.17,4.0
+C-3074,Customer_3074,MALE,33.0,Miami,Midwest,"Oct 20, 2024",Platinum,8.0,USD 162.21,4.0
+C-2275,Customer_2275,male,54.0,New York,West,2024/09/27,Gold,7.0,343.69,4.9
+C-2434,Customer_2434,male ,44.0,NEW YORK ,Midwest,"Jun 18, 2024",Silver,7.0,USD 174.61,2.7
+C-2812,Customer_2812,F,24.0,new york,South,31/01/2024,bronze,3.0, $229.8 ,5.0
+C-3182,Customer_3182,F,35.0,HOUSTON,Midwest,19/06/2024,GOLD ,7.0,USD 350.49,5.0
+C-3160,Customer_3160,male,26.0,Seattle,,2024/01/12,bronze,4.0, $232.9 ,2.4
+C-2182,Customer_2182,MALE,26.0,NEW YORK ,Midwest,22/07/2024,Basic,5.0,USD 220.06,4.4
+C-2185,Customer_2185,N/A,52.0,Miami,Northeast,2024/12/24,Bronze,3.0,$75.81,3.8
+C-2407,Customer_2407,N/A,25.0,Houston,West,15/01/2024,gold,1.0,39.92,4.1
+C-2866,Customer_2866,N/A,32.0,  Chicago,Midwest,2024-10-09,Bronze,3.0,USD 462.15,2.3
+C-2521,Customer_2521,male,33.0,los angeles ,Northeast,2024-02-08,Bronze,1.0,$45.88,4.4
+C-3004,Customer_3004,Non-Binary,58.0,chicago,South,"Aug 18, 2024",bronze,4.0, $213.7 ,
+C-2381,Customer_2381,Male,14.0,los angeles ,Northeast,2024-03-21,gold,3.0,$166.25,3.5
+C-2428,Customer_2428,f ,25.0,miami ,South,06-14-2024,Silver,4.0, $193.3 ,3.0
+C-2079,Customer_2079,F,37.0,Seattle,West,"Nov 12, 2024",Gold,3.0,254.28,5.0
+C-3010,Customer_3010,female,37.0,miami ,Midwest,2024/05/05,Bronze,5.0,USD 325.90,3.0
+C-2045,Customer_2045,MALE,21.0,Houston,Northeast,2024/03/23,Silver,3.0,$434.55,3.1
+C-2608,Customer_2608,Female,38.0,NEW YORK ,South,07-17-2024,bronze,2.0, $88.4 ,2.8
+C-3089,Customer_3089,female,36.0,HOUSTON,Northeast,"Oct 19, 2024",Basic,2.0,$375.22,5.0
+,Customer_3118,F,23.0,miami ,Midwest,05-02-2024,bronze,5.0,USD 167.54,3.6
+C-3077,Customer_3077,Non-Binary,,Los Angeles,Northeast,01/12/2024,Platinum,3.0,$642.62,4.5
+C-2959,Customer_2959,male,32.0,miami ,West,"Oct 19, 2024",Platinum,3.0,114.80,3.2
+C-2560,Customer_2560,MALE,40.0,  Chicago,South,2024/06/17,Bronze,2.0, $400.2 ,4.3
+C-2847,Customer_2847,MALE,17.0,miami ,West,13/04/2024,silver,2.0,271.54,3.7
+C-2691,Customer_2691,unknown,15.0,NEW YORK ,West,2024-05-15,,5.0,41.18,2.8
+C-3193,Customer_3193,male ,56.0,new york,Northeast,05-21-2024,platinum ,4.0,$161.81,3.2
+C-3146,Customer_3146,Female,41.0,  Chicago,Midwest,2024-02-10,,4.0,USD 136.07,3.7
+C-2437,Customer_2437,Non-Binary,45.0,HOUSTON,Northeast,24/03/2024,gold,5.0,$352.72,3.4
+C-2491,Customer_2491,Female,42.0,Los Angeles,West,2024-09-20,Silver,7.0,310.80,4.5
+C-2359,Customer_2359,MALE,31.0,Houston,West,"May 06, 2024",gold,7.0,191.40,4.5
+C-3127,Customer_3127,F,29.0,miami ,West,02/11/2024,gold,7.0,187.86,4.5
+C-2070,Customer_2070,MALE,24.0,New York,Midwest,2024/11/22,Silver,5.0,USD 259.77,3.6
+C-2809,Customer_2809,female,30.0,HOUSTON,Northeast,"Nov 29, 2024",,7.0,$141.63,
+C-2012,Customer_2012,male ,31.0,new york,South,04/06/2024,bronze,9.0, $307.7 ,3.6
+C-2145,Customer_2145,Female,49.0,los angeles ,Northeast,2024/02/14,GOLD ,2.0,$238.11,3.4
+C-2918,Customer_2918,Female,34.0,New York,Midwest,04-14-2024,Basic,1.0,USD 284.17,
+C-2640,Customer_2640,female,42.0,los angeles ,South,2024/11/09,silver,1.0, $266.9 ,2.3
+C-2177,Customer_2177,female,31.0,NEW YORK ,Northeast,25/01/2024,silver,2.0,$300.05,4.3
+C-2995,Customer_2995,male ,36.0,  Chicago,West,2024/08/19,Bronze,6.0,512.29,4.7
+C-2441,Customer_2441,Female,45.0,Los Angeles,Northeast,2024-01-04,Platinum,2.0,$322.97,3.8
+C-2522,Customer_2522,Female,34.0,HOUSTON,Midwest,18/11/2024,GOLD ,1.0,USD 294.72,3.2
+C-3005,Customer_3005,MALE,30.0,new york,Northeast,2024/02/14,,3.0,$382.82,5.0
+C-2144,Customer_2144,Non-Binary,,Houston,South,"Aug 04, 2024",silver,2.0, $217.9 ,3.2
+C-2754,Customer_2754,N/A,38.0,Seattle,,"Nov 24, 2024",Gold,6.0,USD 151.37,3.0
+C-2520,Customer_2520,unknown,,new york,South,2024/07/23,Bronze,3.0, $139.2 ,4.8
+C-2823,Customer_2823,male ,33.0,Houston,West,05-19-2024,platinum ,3.0,278.66,4.0
+C-2429,Customer_2429,MALE,34.0,chicago,Northeast,"Apr 23, 2024",Bronze,3.0,$172.51,4.3
+C-2613,Customer_2613,Non-Binary,44.0,Miami,Northeast,10-03-2024,Gold,4.0,$190.48,4.3
+C-3033,Customer_3033,male ,42.0,chicago,Northeast,02-10-2024,Platinum,5.0,$451.49,3.5
+C-2157,Customer_2157,male ,17.0,NEW YORK ,Northeast,24/07/2024,Gold,7.0,$266.49,3.6
+C-2540,Customer_2540,unknown,32.0,los angeles ,,2024/11/04,Gold,6.0,,4.3
+C-2462,Customer_2462,M,43.0,Houston,Midwest,11/06/2024,Gold,9.0,USD 228.75,2.9
+C-2577,Customer_2577,female,27.0,HOUSTON,Northeast,03/05/2024,Bronze,5.0,$132.86,5.0
+C-2256,Customer_2256,f ,50.0,miami ,South,2024-09-22,Platinum,5.0, $156.7 ,4.2
+C-2980,Customer_2980,N/A,48.0,los angeles ,South,2024/07/01,GOLD ,6.0, $215.4 ,4.6
+C-3007,Customer_3007,female,60.0,los angeles ,,04/06/2024,Platinum,1.0,370.85,4.3
+C-2561,Customer_2561,F,46.0,los angeles ,Northeast,2024-08-02,Platinum,4.0,$81.23,
+C-2209,Customer_2209,N/A,24.0,NEW YORK ,Northeast,"Dec 15, 2024",Bronze,2.0,$243.86,2.7
+C-2911,Customer_2911,Non-Binary,30.0,New York,,2024-01-31,Platinum,2.0,499.40,5.0
+C-2002,Customer_2002,Female,39.0,Houston,Midwest,10/10/2024,Gold,8.0,USD 396.25,4.5
+C-2270,Customer_2270,male,39.0,Seattle,Midwest,2024/04/27,Bronze,6.0,USD 197.86,4.0
+C-2266,Customer_2266,male ,21.0,Houston,Midwest,2024-09-23,gold,1.0,USD 184.81,3.4
+C-2915,Customer_2915,Female,25.0,chicago,West,2024/09/09,Gold,2.0,256.88,3.6
+C-2231,Customer_2231,Female,33.0,new york,West,2024-10-23,silver,8.0,245.97,3.1
+C-2241,Customer_2241,Female,54.0,miami ,Northeast,2024-06-26,GOLD ,1.0,$427.41,3.1
+C-2821,Customer_2821,Male,27.0,miami ,Northeast,2024-03-14,silver,8.0,$196.66,4.9
+C-2865,Customer_2865,Female,39.0,Miami,Northeast,2024/01/03,bronze,8.0,$228.32,3.9
+C-3067,Customer_3067,f ,41.0,Los Angeles,West,09/09/2024,bronze,3.0,438.26,
+C-2874,Customer_2874,Male,33.0,Los Angeles,Midwest,"Jun 28, 2024",Gold,7.0,,4.0
+C-3098,Customer_3098,F,47.0,NEW YORK ,Midwest,01-13-2024,Gold,9.0,USD 256.44,4.5
+C-2399,Customer_2399,M,25.0,  Chicago,West,"Dec 07, 2024",platinum ,4.0,357.10,3.5
+C-3121,Customer_3121,Female,23.0,new york,,2024-07-27,,2.0,$164.31,3.3
+C-2046,Customer_2046,female,43.0,new york,,2024-12-11,platinum ,7.0,"$18,500.00",2.8
+C-2162,Customer_2162,M,35.0,Houston,Midwest,24/12/2024,bronze,2.0,USD 157.54,3.5
+C-2992,Customer_2992,MALE,33.0,Houston,South,31/10/2024,bronze,2.0, $174.0 ,3.5
+C-2728,Customer_2728,F,19.0,  Chicago,South,03-21-2024,Gold,8.0, $356.2 ,3.4
+C-2630,Customer_2630,male,31.0,Seattle,Midwest,2024/01/25,silver,5.0,USD 155.68,4.4
+C-2289,Customer_2289,N/A,31.0,chicago,Northeast,"Nov 10, 2024",Gold,4.0,$209.72,5.0
+C-3060,Customer_3060,M,25.0,Seattle,South,2024/06/22,Bronze,1.0, $251.8 ,3.0
+C-3179,Customer_3179,MALE,31.0,Seattle,West,"Jun 09, 2024",Platinum,8.0,140.94,3.1
+C-2576,Customer_2576,MALE,25.0,Los Angeles,South,2024-06-10,GOLD ,4.0, $522.4 ,4.7
+C-2851,Customer_2851,unknown,27.0,HOUSTON,West,2024-04-08,GOLD ,2.0,100.39,3.9
+C-2912,Customer_2912,unknown,10.0,miami ,South,10/05/2024,silver,9.0, $284.7 ,5.0
+C-3114,Customer_3114,male,31.0,miami ,Midwest,"Mar 13, 2024",platinum ,1.0,USD 345.18,3.6
+C-2933,Customer_2933,female,25.0,Seattle,Northeast,04-19-2024,Platinum,5.0,$261.56,5.0
+C-3101,Customer_3101,M,37.0,new york,Northeast,2024-02-21,platinum ,3.0,$244.20,3.0
+C-2248,Customer_2248,N/A,30.0,New York,South,07-06-2024,platinum ,5.0, $335.2 ,4.1
+C-2477,Customer_2477,MALE,37.0,HOUSTON,Northeast,14/10/2024,Bronze,1.0,$301.30,4.0
+C-2086,Customer_2086,male,23.0,chicago,Midwest,2024-12-25,Gold,4.0,USD 187.84,3.6
+C-2470,Customer_2470,male ,22.0,new york,Midwest,2024/09/24,,3.0,USD 124.18,4.3
+C-2226,Customer_2226,Non-Binary,28.0,Miami,Midwest,2024-05-02,bronze,8.0,USD 145.17,4.3
+C-2775,Customer_2775,unknown,32.0,New York,West,2024/06/07,Bronze,4.0,104.01,4.4
+C-2332,Customer_2332,N/A,51.0,miami ,South,03/06/2024,Basic,3.0, $282.6 ,5.0
+C-2234,Customer_2234,female,42.0,  Chicago,Midwest,"Feb 24, 2024",GOLD ,9.0,USD 216.32,3.2
+C-2589,Customer_2589,Non-Binary,50.0,Seattle,,"Feb 03, 2024",Gold,9.0,$603.60,4.4
+C-2476,Customer_2476,unknown,35.0,New York,South,2024-03-25,GOLD ,2.0, $409.1 ,4.8
+C-2600,Customer_2600,Male,40.0,Los Angeles,South,2024/07/10,Basic,4.0, $420.2 ,2.9
+C-2422,Customer_2422,Female,46.0,HOUSTON,Midwest,26/07/2024,Bronze,2.0,USD 90.36,2.7
+C-2183,Customer_2183,M,33.0,HOUSTON,West,12-01-2024,Basic,1.0,419.45,3.5
+C-2989,Customer_2989,Male,20.0,  Chicago,Northeast,"May 02, 2024",silver,6.0,$121.67,3.7
+C-3001,Customer_3001,Non-Binary,35.0,New York,Northeast,2024-08-26,bronze,8.0,$110.86,4.1
+C-2050,Customer_2050,Female,29.0,Houston,Midwest,2024/12/04,Basic,1.0,USD 270.33,4.6
+C-3153,Customer_3153,MALE,35.0,los angeles ,Northeast,01-27-2024,Gold,8.0,$245.10,4.2
+C-3030,Customer_3030,N/A,28.0,los angeles ,Midwest,2024/01/01,Bronze,1.0,USD 388.68,3.8
+C-2530,Customer_2530,M,,  Chicago,Midwest,2024/11/16,silver,6.0,USD 378.91,3.4
+C-2487,Customer_2487,N/A,30.0,HOUSTON,West,08/11/2024,bronze,9.0,154.63,4.2
+C-2498,Customer_2498,MALE,35.0,Seattle,Midwest,09-17-2024,Basic,2.0,USD 177.78,3.9
+C-2107,Customer_2107,female,50.0,NEW YORK ,West,08/06/2024,Bronze,9.0,84.61,3.2
+C-2444,Customer_2444,MALE,27.0,Los Angeles,South,"May 28, 2024",platinum ,8.0, $220.7 ,4.5
+C-2647,Customer_2647,N/A,51.0,Los Angeles,West,29/11/2024,silver,1.0,448.60,3.7
+C-3037,Customer_3037,unknown,29.0,Los Angeles,Northeast,03/03/2024,GOLD ,7.0,$182.93,3.4
+C-2727,Customer_2727,female,,HOUSTON,West,23/01/2024,GOLD ,3.0,120.97,4.2
+C-2191,Customer_2191,unknown,41.0,miami ,West,2024-01-16,platinum ,4.0,269.44,5.0
+C-2283,Customer_2283,unknown,28.0,Houston,West,06-25-2024,Bronze,8.0,330.69,4.3
+C-2030,Customer_2030,Non-Binary,24.0,New York,Midwest,2024/06/28,gold,7.0,USD 231.10,5.0
+C-2170,Customer_2170,Female,30.0,NEW YORK ,Midwest,2024/01/26,Basic,6.0,,4.7
+C-3002,Customer_3002,unknown,35.0,chicago,Midwest,09/10/2024,GOLD ,9.0,USD 275.45,4.1
+C-2101,Customer_2101,male,29.0,chicago,Northeast,2024-06-14,bronze,4.0,$286.45,4.0
+C-2198,Customer_2198,Female,,Seattle,Midwest,10-03-2024,Gold,9.0,USD 185.23,3.1
+C-2496,Customer_2496,male,43.0,new york,South,2024-02-01,bronze,3.0, $95.8 ,4.3
+C-2648,Customer_2648,male,62.0,  Chicago,South,11-13-2024,platinum ,3.0, $303.2 ,4.3
+C-2988,Customer_2988,Female,52.0,new york,South,11-19-2024,silver,8.0, $331.7 ,3.2
+C-2045,Customer_2045,MALE,21.0,Houston,Northeast,2024/03/23,Silver,3.0,$434.55,3.1
+C-2711,Customer_2711,N/A,49.0,Seattle,West,2024-09-18,silver,9.0,196.00,3.7
+C-2374,Customer_2374,F,,Los Angeles,Midwest,"Jun 15, 2024",Bronze,8.0,USD 258.56,4.1
+C-2679,Customer_2679,Female,37.0,NEW YORK ,West,"May 15, 2024",bronze,6.0,381.57,2.9
+C-2567,Customer_2567,Female,35.0,Los Angeles,West,21/04/2024,Silver,5.0,128.41,4.7
+C-2848,Customer_2848,Female,48.0,chicago,South,07-11-2024,Bronze,1.0, $208.4 ,3.8
+C-2461,Customer_2461,f ,26.0,Miami,Northeast,2024-07-10,,9.0,$184.71,4.3
+C-2040,Customer_2040,male,40.0,New York,South,2024/01/16,platinum ,5.0, $176.0 ,4.9
+C-2435,Customer_2435,male,46.0,HOUSTON,West,2024/12/14,Platinum,1.0,210.17,5.0
+C-2974,Customer_2974,f ,30.0,los angeles ,Midwest,"Aug 20, 2024",Platinum,8.0,USD 224.73,3.3
+C-3008,Customer_3008,M,30.0,Seattle,South,02-15-2024,GOLD ,7.0, $214.9 ,3.8
+C-2457,Customer_2457,MALE,34.0,Seattle,Northeast,13/12/2024,silver,8.0,$142.56,4.0
+C-2261,Customer_2261,M,36.0,new york,Northeast,2024-04-12,Platinum,1.0,$209.01,3.6
+C-2036,Customer_2036,Non-Binary,59.0,NEW YORK ,South,2024-11-07,Silver,1.0, $302.3 ,2.9
+C-2828,Customer_2828,M,24.0,los angeles ,South,07-29-2024,gold,9.0, $175.4 ,4.2
+C-2310,Customer_2310,Non-Binary,24.0,HOUSTON,Midwest,2024/06/26,bronze,8.0,USD 178.90,3.8
+C-2277,Customer_2277,male,15.0,NEW YORK ,Northeast,07/12/2024,Basic,8.0,$121.88,4.4
+C-2637,Customer_2637,female,,miami ,Northeast,17/10/2024,Bronze,1.0,$358.59,5.0
+C-2655,Customer_2655,F,42.0,  Chicago,West,2024/10/13,Platinum,7.0,281.19,4.0
+C-2623,Customer_2623,Female,38.0,Miami,West,12-13-2024,Platinum,9.0,270.43,4.3
+,Customer_2845,male,53.0,Los Angeles,,2024/01/14,Gold,8.0,$201.72,3.5
+C-2394,Customer_2394,M,44.0,NEW YORK ,Midwest,"Jun 16, 2024",Gold,2.0,USD 271.50,4.8
+C-2108,Customer_2108,N/A,,New York,South,03-15-2024,Silver,9.0, $370.1 ,5.0
+C-2350,Customer_2350,Female,38.0,Houston,Midwest,2024/01/04,platinum ,7.0,USD 216.74,3.8
+C-2525,Customer_2525,Female,49.0,chicago,Northeast,2024/03/13,Bronze,2.0,$319.73,
+C-2785,Customer_2785,Female,58.0,Los Angeles,Northeast,2024/06/14,Gold,2.0,$182.47,3.5
+C-2048,Customer_2048,male,40.0,chicago,South,12-15-2024,GOLD ,8.0, $430.7 ,3.7
+C-2204,Customer_2204,MALE,26.0,  Chicago,South,"Feb 06, 2024",silver,2.0, $223.3 ,3.5
+C-2022,Customer_2022,N/A,28.0,Los Angeles,Midwest,25/10/2024,Gold,4.0,USD 172.54,3.5
+C-2403,Customer_2403,Female,,Seattle,West,01-09-2024,bronze,9.0,241.69,5.0
+C-3108,Customer_3108,Non-Binary,43.0,  Chicago,South,12-12-2024,Platinum,2.0, $107.3 ,2.5
+C-3155,Customer_3155,Male,27.0,  Chicago,West,2024/10/11,Platinum,4.0,186.19,2.4
+C-2990,Customer_2990,MALE,23.0,  Chicago,Midwest,2024/08/06,Gold,3.0,USD 365.13,3.7
+C-2742,Customer_2742,M,42.0,  Chicago,Midwest,14/08/2024,Gold,3.0,USD 125.43,3.8
+C-3148,Customer_3148,unknown,23.0,NEW YORK ,South,11-20-2024,GOLD ,1.0, $124.7 ,4.5
+C-2034,Customer_2034,unknown,44.0,Miami,Midwest,"Feb 17, 2024",Platinum,5.0,USD 126.20,3.3
+C-2788,Customer_2788,N/A,54.0,New York,South,09-20-2024,Silver,6.0, $95.7 ,3.4
+C-2924,Customer_2924,Non-Binary,36.0,Houston,South,"Apr 03, 2024",silver,4.0, $264.2 ,4.0
+C-3044,Customer_3044,f ,37.0,new york,South,"Nov 18, 2024",Platinum,7.0, $7.8 ,3.9
+C-3189,Customer_3189,F,46.0,HOUSTON,Northeast,"Apr 20, 2024",Platinum,6.0,$447.95,
+C-2580,Customer_2580,male ,28.0,HOUSTON,South,2024/12/23,Bronze,7.0, $280.1 ,4.3
+C-2482,Customer_2482,Female,41.0,Seattle,Midwest,23/05/2024,Platinum,6.0,USD 251.34,
+C-2932,Customer_2932,M,21.0,HOUSTON,South,13/09/2024,Silver,5.0, $123.2 ,3.6
+C-2357,Customer_2357,Male,23.0,  Chicago,Northeast,27/03/2024,silver,8.0,$603.27,3.9
+C-2760,Customer_2760,Female,33.0,New York,South,2024/03/30,Bronze,7.0, $389.4 ,3.8
+C-2093,Customer_2093,male ,35.0,HOUSTON,Northeast,04-29-2024,platinum ,8.0,$70.14,4.8
+C-3176,Customer_3176,male ,65.0,New York,South,2024-04-18,silver,9.0, $128.2 ,3.0
+C-2804,Customer_2804,f ,,Los Angeles,South,"May 02, 2024",Basic,2.0, $141.7 ,4.4
+C-2746,Customer_2746,unknown,13.0,HOUSTON,Midwest,2024-01-28,,9.0,USD 172.48,5.0
+C-2280,Customer_2280,N/A,41.0,NEW YORK ,South,2024/12/26,platinum ,7.0, $95.7 ,3.4
+C-2765,Customer_2765,MALE,21.0,New York,Northeast,2024/03/18,GOLD ,8.0,$144.14,4.6
+C-2605,Customer_2605,f ,34.0,Seattle,Northeast,2024/03/03,Bronze,8.0,$148.42,3.5
+C-2610,Customer_2610,Female,32.0,new york,Midwest,2024/07/09,Platinum,9.0,USD 253.79,3.8
+C-2401,Customer_2401,female,51.0,New York,Northeast,2024-01-15,gold,8.0,$87.57,3.7
+C-2258,Customer_2258,Non-Binary,27.0,Seattle,Midwest,09-25-2024,silver,5.0,USD 185.08,3.6
+C-2945,Customer_2945,f ,26.0,  Chicago,Northeast,2024/08/04,Silver,8.0,$189.67,3.0
+C-3097,Customer_3097,male,35.0,Los Angeles,Northeast,26/09/2024,platinum ,4.0,$346.90,3.5
+C-3162,Customer_3162,Female,52.0,los angeles ,Midwest,03/05/2024,,2.0,USD 189.58,3.4
+C-2495,Customer_2495,female,,new york,West,2024/11/20,Bronze,3.0,104.62,5.0
+C-2773,Customer_2773,M,59.0,Seattle,Northeast,04-14-2024,Basic,9.0,$188.91,2.7
+C-2551,Customer_2551,unknown,39.0,  Chicago,West,2024-06-13,Bronze,9.0,233.86,3.7
+C-2202,Customer_2202,Female,,new york,Midwest,13/04/2024,Gold,2.0,USD 261.55,4.7
+C-2313,Customer_2313,male,20.0,chicago,Northeast,03-16-2024,GOLD ,7.0,$224.77,3.6
+C-2291,Customer_2291,male ,12.0,New York,West,2024-07-01,GOLD ,4.0,569.49,4.3
+C-2764,Customer_2764,Non-Binary,,chicago,South,"Dec 20, 2024",Platinum,6.0, $170.8 ,3.5
+C-3137,Customer_3137,Male,36.0,chicago,Northeast,10/03/2024,Bronze,3.0,$236.94,4.4
+C-2950,Customer_2950,MALE,17.0,chicago,Midwest,2024/07/16,Basic,5.0,USD 93.49,4.3
+C-2184,Customer_2184,N/A,53.0,los angeles ,South,"Oct 07, 2024",Gold,5.0, $259.6 ,5.0
+C-3177,Customer_3177,MALE,43.0,new york,Northeast,21/08/2024,GOLD ,6.0,$250.59,5.0
+C-3069,Customer_3069,Male,41.0,Houston,Northeast,"Aug 28, 2024",platinum ,7.0,$120.72,4.9
+C-3031,Customer_3031,Non-Binary,31.0,NEW YORK ,West,2024-02-25,Platinum,2.0,179.12,4.7
+C-2251,Customer_2251,M,40.0,los angeles ,West,2024-06-20,GOLD ,5.0,333.32,
+C-2824,Customer_2824,N/A,40.0,los angeles ,South,"Oct 27, 2024",Gold,1.0, $110.8 ,4.7
+C-3100,Customer_3100,female,26.0,Seattle,South,2024/03/28,platinum ,5.0, $208.2 ,5.0
+C-2941,Customer_2941,unknown,21.0,  Chicago,,2024-01-14,bronze,8.0,$215.36,5.0
+C-2392,Customer_2392,F,42.0,Seattle,South,10/10/2024,Silver,3.0, $118.5 ,4.1
+C-3093,Customer_3093,MALE,48.0,miami ,Northeast,08-15-2024,silver,6.0,$160.59,2.6
+C-3192,Customer_3192,Non-Binary,40.0,los angeles ,South,21/04/2024,GOLD ,5.0, $159.0 ,3.3
+C-2905,Customer_2905,female,43.0,New York,Northeast,2024/07/26,Gold,9.0,$398.10,2.9
+C-2731,Customer_2731,Male,33.0,Houston,West,2024-03-16,Silver,7.0,223.97,4.0
+C-2555,Customer_2555,N/A,39.0,los angeles ,West,2024/02/01,silver,8.0,419.46,3.5
+C-2367,Customer_2367,N/A,44.0,NEW YORK ,West,06/09/2024,platinum ,9.0,533.61,4.6
+C-2346,Customer_2346,female,33.0,miami ,Midwest,2024-01-05,GOLD ,6.0,USD 281.37,4.9
+C-2536,Customer_2536,male,53.0,los angeles ,South,2024-07-12,Gold,1.0, $75.3 ,2.0
+C-2856,Customer_2856,Female,26.0,NEW YORK ,South,2024-11-19,Silver,9.0, $84.3 ,
+C-2920,Customer_2920,M,27.0,chicago,South,2024/05/17,bronze,4.0, $373.7 ,2.9
+C-2212,Customer_2212,Non-Binary,37.0,Los Angeles,South,04/08/2024,Basic,2.0, $112.5 ,2.8
+C-2503,Customer_2503,male ,44.0,miami ,West,09-24-2024,Basic,1.0,277.87,3.6
+C-2538,Customer_2538,f ,29.0,NEW YORK ,Midwest,11-20-2024,Basic,9.0,USD 142.50,4.7
+C-2381,Customer_2381,Male,14.0,los angeles ,Northeast,2024-03-21,gold,3.0,$166.25,3.5
+C-2176,Customer_2176,female,9.0,new york,South,2024-02-16,platinum ,8.0, $334.6 ,3.3
